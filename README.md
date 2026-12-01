@@ -40,7 +40,7 @@ counterpart.
   changes and removals, newest run first (the last 12 runs are kept in
   `data/delta-history.json`). These are the same numbers the Wednesday and
   Sunday run reports lead with — one delta, three readers.
-- **Beyond the watch (Coverage)** — a static coverage-audit view (audited
+- **Beyond the watch (Coverage)** — reached from the **Areas** tab's "Coverage audit" switch (since Dec 1, 2026 the bottom bar holds 5 tabs) — a static coverage-audit view (audited
   Nov 18, 2026): a schematic map of the watched ZIPs plus the 13
   adjacent ZIPs checked for the same in-band new construction the footprint
   misses — prompted by Lennar's Cobb plan at Monarch Landing, Needville
@@ -170,6 +170,10 @@ docs/                                design, scoring, platform and build docs
 
 ## Documentation
 
+- [App profile](docs/APP-PROFILE.md) — how HomeBase applies the shared
+  **Pocket App System** (`docs/frontend-system/`): zones, tokens, views, how
+  to add a view, field or filter, and the `ui-check` phone audit to run before
+  pushing. Latest UI review: [docs/UI-REVIEW-2026-12.md](docs/UI-REVIEW-2026-12.md).
 - [Design spec](docs/DESIGN.md) — the Meridian Dark theme: colour tokens,
   typography, layout, component contracts, score visualisation, and the
   accessibility rules the app is built to.

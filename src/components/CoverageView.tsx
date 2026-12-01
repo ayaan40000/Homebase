@@ -512,7 +512,7 @@ export default function CoverageView() {
     <div className="coverage-view-inner">
       <header className="view-header">
         <h2 className="view-title">Beyond the watch</h2>
-        <span className="view-header-meta mono">Coverage audit · Nov 18, 2026 · updated Nov 18, 2026 — four ZIPs added to the watch</span>
+        <span className="view-header-meta mono">Audit of Nov 18, 2026 · four ZIPs added</span>
       </header>
       <p className="areas-intro">
         The watch scanned seven ZIPs when this audit ran. A “Richmond” flyer for Lennar’s Cobb

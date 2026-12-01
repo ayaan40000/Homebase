@@ -26,6 +26,7 @@ const ANCHOR = 301000
 const PAGE_SIZE = 20
 
 type View = 'home' | 'explore' | 'changes' | 'schools' | 'areas' | 'coverage'
+const VIEWS: View[] = ['home', 'explore', 'changes', 'schools', 'areas', 'coverage']
 
 function sortHomes(list: Home[], sort: Filters['sort']): Home[] {
   const arr = [...list]
@@ -154,21 +155,6 @@ const TABS: Array<{ view: View; label: string; icon: React.ReactNode }> = [
       </svg>
     ),
   },
-  {
-    view: 'coverage',
-    label: 'Coverage',
-    icon: (
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path
-          d="M12 21s-6.5-5.4-6.5-10.4a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21z"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinejoin="round"
-        />
-        <circle cx="12" cy="10.6" r="2.3" stroke="currentColor" strokeWidth="1.8" />
-      </svg>
-    ),
-  },
 ]
 
 export default function App() {
@@ -240,12 +226,27 @@ export default function App() {
     }
   }, [selected, drawerOpen])
 
-  const switchView = (next: View) => {
+  const switchView = (next: View, fromHistory = false) => {
     if (next === viewRef.current) return
     scrollMem.current[viewRef.current] = window.scrollY
     pendingScroll.current = scrollMem.current[next] ?? 0
     setView(next)
+    if (!fromHistory && window.location.hash !== `#${next}`) {
+      window.history.pushState(null, '', `#${next}`)
+    }
   }
+
+  // Deep links: #explore, #areas, #coverage … open that view; Back returns.
+  useEffect(() => {
+    const fromHash = () => {
+      const h = window.location.hash.slice(1) as View
+      switchView(VIEWS.includes(h) ? h : 'home', true)
+    }
+    fromHash()
+    window.addEventListener('popstate', fromHash)
+    return () => window.removeEventListener('popstate', fromHash)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   const commitFilters = (f: Filters) => {
     setFilters(f)
@@ -317,6 +318,18 @@ export default function App() {
     }
   }
 
+  // Areas ⇄ Coverage audit: one tab, two sections (bottom bar stays at 5 tabs).
+  const areasSwitch = (
+    <div className="seg-switch" role="group" aria-label="Areas sections">
+      <button type="button" aria-pressed={view === 'areas'} onClick={() => switchView('areas')}>
+        Area scores
+      </button>
+      <button type="button" aria-pressed={view === 'coverage'} onClick={() => switchView('coverage')}>
+        Coverage audit
+      </button>
+    </div>
+  )
+
   return (
     <div className="app">
       <nav className="shell-nav" aria-label="Primary">
@@ -329,8 +342,8 @@ export default function App() {
               key={t.view}
               type="button"
               className="tab-btn"
-              aria-current={view === t.view ? 'page' : undefined}
-              data-active={view === t.view}
+              aria-current={view === t.view || (t.view === 'areas' && view === 'coverage') ? 'page' : undefined}
+              data-active={view === t.view || (t.view === 'areas' && view === 'coverage')}
               onClick={() => switchView(t.view)}
             >
               {t.icon}
@@ -453,6 +466,7 @@ export default function App() {
 
         {view === 'coverage' && (
           <div className="view view-coverage">
+            {areasSwitch}
             <CoverageView />
           </div>
         )}
@@ -465,6 +479,7 @@ export default function App() {
 
         {view === 'areas' && (
           <div className="view view-areas">
+            {areasSwitch}
             <header className="view-header">
               <h2 className="view-title">Areas</h2>
               <span className="view-header-meta mono">Book scores · Ch 20B</span>

@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-01 — Phone app polish: 5 tabs, deep links, readable labels
+
+- The bottom bar has **5 tabs**. Coverage ("Beyond the watch") now sits under
+  **Areas**, behind an "Area scores | Coverage audit" switch, and the Areas tab
+  stays lit for both.
+- Every view has a deep link (`#explore`, `#changes`, `#schools`, `#areas`,
+  `#coverage`), and Back moves between views instead of leaving the app.
+- The KPI strip no longer snaps flush against the screen edge. Its labels are
+  sentence case at 12px instead of 10px monospace capitals, and every small
+  label is now 11px or larger.
+- Home-screen app tags: `viewport-fit=cover` (iPhone safe areas now apply),
+  `color-scheme: dark`, Apple and Android standalone tags. Also press states,
+  16px inputs, and reduced motion is respected everywhere.
+- New shared frontend system (`docs/frontend-system/`), app profile
+  (`docs/APP-PROFILE.md`), UI review (`docs/UI-REVIEW-2026-12.md`), a
+  `ui-check` phone audit and a Claude Code skill. Service worker cache bumped
+  to `homebase-v3`. No data or scoring changes.
+
 ## 2026-11-27 — New logo: the Meridian Dial
 
 The app has a new mark, the **"Meridian Dial"**. It's a brass instrument ring whose

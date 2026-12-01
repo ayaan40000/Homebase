@@ -137,13 +137,22 @@ owner's explicit decision after a coverage audit — **77471** (Rosenberg),
 ## App
 
 Vite + React 19 + TypeScript, single static site, Meridian Dark theme.
-Views (bottom tab bar): **Home** (pulse header + Top 5 hero), **Explore**
+Views (bottom tab bar, **5 tabs max**): **Home** (pulse header + Top 5 hero), **Explore**
 (cards/table, search, area + quick filters, sorts — including Book Match),
 **Changes** (the run delta, newest first), **Schools** (charter panel with
 cycle-data deadlines), **Areas** (Book area scores; an area with zero
-in-band homes says so in words), **Coverage** ("Beyond the watch" — the
-Nov 18, 2026 audit of 13 adjacent ZIPs; the four added ZIPs now render as
-watched). Cards show "Watching since … · checked …" from `firstSeen` /
+in-band homes says so in words) with a second section, **Coverage audit**
+("Beyond the watch" — the Nov 18, 2026 audit of 13 adjacent ZIPs; the four
+added ZIPs now render as watched), behind the Areas switch since Dec 1, 2026.
+Every view deep-links (`#explore`, `#coverage`, …) and Back works.
+
+**Frontend system:** the UI follows the shared Pocket App System in
+`docs/frontend-system/` (same folder in every dashboard repo). How HomeBase
+applies it — zones, tokens, views, how to add a view/field/filter, the
+build-and-check commands — is `docs/APP-PROFILE.md`; latest review
+`docs/UI-REVIEW-2026-12.md`. Before pushing a UI change: `npm run build`
+then `node docs/frontend-system/ui-check.cjs` must end `ui-check: all passed`
+(alongside `check_consistency.py`). Cards show "Watching since … · checked …" from `firstSeen` /
 `lastVerified`; the footer carries the coverage stamp from
 `data/coverage.json` (which sources completed, DOM and Flood fill counts).
 

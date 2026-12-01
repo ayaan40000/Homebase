@@ -1,0 +1,12 @@
+{
+  "serve": "dist",
+  "base": "/Homebase/",
+  "views": [
+    { "name": "home", "click": ".shell-nav .tab-btn >> nth=0" },
+    { "name": "explore", "click": ".shell-nav .tab-btn >> nth=1" },
+    { "name": "changes", "click": ".shell-nav .tab-btn >> nth=2" },
+    { "name": "schools", "click": ".shell-nav .tab-btn >> nth=3" },
+    { "name": "areas", "click": ".shell-nav .tab-btn >> nth=4" },
+    { "name": "coverage", "click": [".shell-nav .tab-btn >> nth=4", ".seg-switch button >> nth=1"] }
+  ]
+}
