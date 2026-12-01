@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 — Fix: squashed Changes rows and spilled KPI labels on phones
+
+- **Changes:** price-change rows ("$284,990 → $269,990 · −$15,000 (−5.3%)") squeezed the address down to a few pixels. The detail now drops to its own line under the address when it doesn't fit.
+- **Home:** the KPI labels "Under $301K anchor" and "Top deal score" ran outside their tiles. On phones the tiles now take their natural width, and the strip scrolls.
+- `ui-check` (the shared phone audit) now also fails on squashed text, words broken a letter per line, and text running outside its box, and it opens pages no tab reaches (`extraViews`). The shared docs say how to keep long values from breaking layouts, and the new-dashboard starter's list rows and tables now wrap long values. The home detail sheet is now audited too. CSS only, so no data or scoring changed. Service worker cache bumped to `homebase-v4`.
+
 ## 2026-12-01 — Phone app polish: 5 tabs, deep links, readable labels
 
 - The bottom bar has **5 tabs**. Coverage ("Beyond the watch") now sits under

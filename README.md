@@ -173,7 +173,8 @@ docs/                                design, scoring, platform and build docs
 - [App profile](docs/APP-PROFILE.md) — how HomeBase applies the shared
   **Pocket App System** (`docs/frontend-system/`): zones, tokens, views, how
   to add a view, field or filter, and the `ui-check` phone audit to run before
-  pushing. Latest UI review: [docs/UI-REVIEW-2026-12.md](docs/UI-REVIEW-2026-12.md).
+  pushing. The audit covers every tab, the Coverage audit and the home detail
+  sheet, and it fails on squashed, broken or spilled text. Latest UI review: [docs/UI-REVIEW-2026-12.md](docs/UI-REVIEW-2026-12.md).
 - [Design spec](docs/DESIGN.md) — the Meridian Dark theme: colour tokens,
   typography, layout, component contracts, score visualisation, and the
   accessibility rules the app is built to.

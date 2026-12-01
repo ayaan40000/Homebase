@@ -1,6 +1,6 @@
 // HomeBase service worker — network-first so a fresh board always wins when
 // online; the cache is only an offline fallback. Bump CACHE when the shell changes.
-const CACHE = 'homebase-v3';
+const CACHE = 'homebase-v4';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

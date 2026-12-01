@@ -7,7 +7,7 @@ first, then the system's `README.md` and `MAINTAINING.md`, then this file.
 layout specs.
 
 - **Live:** https://ayaan40000.github.io/Homebase/ (case-sensitive, base path `/Homebase/`).
-- **Stack:** Vite + React 19 + TypeScript. Build with `npm run build` (runs `tools/make-icons.mjs`, then `tsc -b`, then `vite build`, output in `dist/`). GitHub Actions builds the Rust scorer, scores the listings, builds and deploys. The service worker is `public/sw.js`. **Bump `CACHE` (currently `homebase-v3`) when the shell changes.**
+- **Stack:** Vite + React 19 + TypeScript. Build with `npm run build` (runs `tools/make-icons.mjs`, then `tsc -b`, then `vite build`, output in `dist/`). GitHub Actions builds the Rust scorer, scores the listings, builds and deploys. The service worker is `public/sw.js`. **Bump `CACHE` (currently `homebase-v4`) when the shell changes.**
 - **Identity, "Meridian Dark":** dark only (`color-scheme: dark`, status bar `black`). Brass and teal on a blue-black base, with Space Grotesk for titles, Inter for text and JetBrains Mono for numbers and codes. The one memorable element is the meridian score ring and the brass-to-teal meridian line.
 
 ## Zones
@@ -43,6 +43,11 @@ open. The router is in `App.tsx`: `VIEWS`, `switchView()` (pushes
 - **A new view:** add it to the `View` type and `VIEWS` in `App.tsx`. If it is a peer of an existing tab, make it a section of that tab (like Coverage under Areas). Only replace a tab if the owner agrees, because the bar is full. Add a `scrollMem` key, a `{view === 'x' && …}` block using `.view` with a `.view-header` (title plus a short mono meta line), and bump the cache.
 - **A field on every home:** add it to `data/listings.json` through the canonical pipeline (never by hand), to `src/lib/types.ts`, and then to the detail view first. The card face (`HomeCard.tsx`) only gets it if it changes a decision, and missing values render "Not listed".
 - **A filter or sort:** extend `Filters` and `QUICK_LABELS` / `SORT_LABELS` in `App.tsx` and the filter sheet in `ControlDeck.tsx`. The active-filter chips and the count update automatically.
+
+## Layout rules learned the hard way
+
+- **A value beside a title must be able to wrap or drop a line.** `.change-detail` used `flex: none`, so long price-change text crushed the address (fixed Dec 1, 2026). Rows like this use `flex-wrap: wrap`, with a `flex-basis` on the title side.
+- KPI tiles on phones are `flex: none` (natural width), so a longer label never spills.
 
 ## Checks before push
 
