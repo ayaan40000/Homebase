@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-02",
  "method": "Ranked by Composite Home Score desc; tie-break lower price, then lower DOM (null DOM last); 'flip'-flagged listings excluded (none in current data).",
  "top5": [
   {
@@ -22,7 +22,7 @@
    "flags": [
     "new"
    ],
-   "reason": "Composite 73.4 (Deal 63.5): $130/sqft; built 2010."
+   "reason": "Composite 73.3 (Deal 63.5): $130/sqft; built 2010."
   },
   {
    "rank": 2,
