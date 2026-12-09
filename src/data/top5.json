@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-09",
  "method": "Ranked by Composite Home Score desc; tie-break lower price, then lower DOM (null DOM last); 'flip'-flagged listings excluded (none in current data).",
  "top5": [
   {
@@ -12,20 +12,43 @@
    "baths": 2.5,
    "sqft": 2301,
    "year": 2010,
-   "dom": null,
+   "dom": 19,
    "ppsf": 130,
    "url": "https://www.har.com/homedetail/3322-aegean-dr-missouri-city-tx-77459/8533169",
    "composite_home_score": 73.4,
    "deal_score": 63.5,
-   "est_monthly_piti_usd": 2271.42,
-   "front_end_ratio_pct": 27.26,
+   "est_monthly_piti_usd": 2306.34,
+   "front_end_ratio_pct": 27.68,
    "flags": [
     "new"
    ],
-   "reason": "Composite 73.4 (Deal 63.5): $130/sqft; built 2010."
+   "reason": "Composite 73.4 (Deal 63.5): $130/sqft; DOM 19; built 2010."
   },
   {
    "rank": 2,
+   "address": "4611 Monarch Blue Ln, Fresno 77545",
+   "area": "Fresno",
+   "subdivision": "Andover Farms Sec 5",
+   "price": 295500,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2504,
+   "year": 2008,
+   "dom": 27,
+   "ppsf": 118,
+   "url": "https://www.har.com/homedetail/4611-monarch-blue-ln-fresno-tx-77545/2390934",
+   "composite_home_score": 72.0,
+   "deal_score": 65.3,
+   "est_monthly_piti_usd": 2338.29,
+   "front_end_ratio_pct": 28.06,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "reason": "Composite 72.0 (Deal 65.3): $118/sqft; price-cut flag; DOM 27; built 2008."
+  },
+  {
+   "rank": 3,
    "address": "1531 Noble Park Dr, Missouri City 77459",
    "area": "Missouri City",
    "subdivision": "Sienna Sec 44",
@@ -34,40 +57,17 @@
    "baths": 2.5,
    "sqft": 2198,
    "year": 2024,
-   "dom": null,
+   "dom": 196,
    "ppsf": 136,
    "url": "https://www.har.com/homedetail/1531-noble-park-dr-missouri-city-tx-77459/16567608",
-   "composite_home_score": 71.7,
-   "deal_score": 60.8,
-   "est_monthly_piti_usd": 2279.55,
-   "front_end_ratio_pct": 27.35,
+   "composite_home_score": 70.5,
+   "deal_score": 58.8,
+   "est_monthly_piti_usd": 2408.14,
+   "front_end_ratio_pct": 28.9,
    "flags": [
     "new"
    ],
-   "reason": "Composite 71.7 (Deal 60.8): $136/sqft; built 2024."
-  },
-  {
-   "rank": 3,
-   "address": "16919 Midnight Dawn Dr, Richmond, TX 77407",
-   "area": "Richmond",
-   "subdivision": "Withers Ridge",
-   "price": 259900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 2110,
-   "year": 2006,
-   "dom": 18,
-   "ppsf": 123,
-   "url": "https://www.har.com/homedetail/16919-midnight-dawn-dr-richmond-tx-77407/2531668",
-   "composite_home_score": 70.3,
-   "deal_score": 74.4,
-   "est_monthly_piti_usd": 1832.31,
-   "front_end_ratio_pct": 21.99,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; price-cut flag; DOM 18; built 2006."
+   "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024."
   },
   {
    "rank": 4,
@@ -94,26 +94,26 @@
   },
   {
    "rank": 5,
-   "address": "3802 Cloudbluff Ln, Richmond, TX 77469",
+   "address": "6646 Elks Trce, Richmond 77406",
    "area": "Richmond",
-   "subdivision": "Sunrise Meadow Sec 1",
-   "price": 270000,
-   "beds": null,
-   "baths": null,
-   "sqft": 2178,
-   "year": 2006,
-   "dom": 49,
-   "ppsf": 124,
-   "url": "https://www.har.com/homedetail/3802-cloudbluff-ln-richmond-tx-77469/9797806",
-   "composite_home_score": 69.4,
-   "deal_score": 73.0,
-   "est_monthly_piti_usd": 1920.96,
-   "front_end_ratio_pct": 23.05,
+   "subdivision": "Deer Run Meadows Sec 1",
+   "price": 299000,
+   "beds": 5,
+   "baths": 3.5,
+   "sqft": 2913,
+   "year": 2021,
+   "dom": 24,
+   "ppsf": 103,
+   "url": "https://www.har.com/homedetail/6646-elks-trce-richmond-tx-77406/16079905",
+   "composite_home_score": 70.3,
+   "deal_score": 74.4,
+   "est_monthly_piti_usd": 2233.84,
+   "front_end_ratio_pct": 26.81,
    "flags": [
-    "price-cut",
-    "incomplete"
+    "new",
+    "price-cut"
    ],
-   "reason": "Composite 69.4 (Deal 73.0): $124/sqft; price-cut flag; DOM 49; built 2006."
+   "reason": "Composite 70.3 (Deal 74.4): $103/sqft; price-cut flag; DOM 24; built 2021."
   }
  ]
 }

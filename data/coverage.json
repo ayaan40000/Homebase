@@ -1,12 +1,12 @@
 {
- "runDate": "2026-12-02",
+ "runDate": "2026-12-09",
  "sources": {
-  "HAR": "Mid-week light refresh: full sweep of all 11 ZIPs in the $250K-$300K SFH band, list-date desc, list view — 535 cards read (77469: 94, 77406: 38, 77407: 42, 77477: 12, 77489: 50, 77450: 44, 77429: 52, 77471: 72, 77459: 50, 77545: 32, 77461: 49), no bot block or captcha. Detail pages opened for 23 listings absent from the sweep: 10 confirmed sold, 2 now for rent, 5 not for sale / off market, 2 active but out of band, 4 verified still for sale (1 FSBO active, 3 pending). No new discovery this run — 9 genuinely-new sweep rows held for Sunday screening.",
-  "Zillow": "Best-effort / detail-only this run. Detail checks for 6 Zillow-sourced listings absent from the HAR sweep: 18227 Brightwood Park Ln and 6819/6906 Papillon Ln off market; 5215 Santa Cruz Bay, 6518 Little Yellow Ct and 6902 Papillon Ln pending. No Zillow page was sign-in-gated.",
-  "Redfin": "Detail check for the 1 Redfin-sourced listing absent from the HAR sweep: 3330 Brushy Marsh Dr (Richmond 77406) still for sale $299,000, FSBO, DOM 155."
+  "HAR": "Mid-week light refresh: full sweep of all 11 ZIPs in the $250K-$300K SFH band, list-date desc, list view — 530 cards read (77469: 98, 77406: 36, 77407: 41, 77477: 14, 77489: 46, 77450: 42, 77429: 52, 77471: 67, 77459: 55, 77545: 34, 77461: 45), no bot block or captcha. Detail pages opened for 49 listings: all 26 sweep-flagged price/status changes confirmed, and 23 absent from the sweep — 17 confirmed sold, 4 not for sale, 1 active but out of band (cut below $250K), 1 verified still for sale (FSBO). No new discovery this run — 36 genuinely-new sweep rows held for Sunday screening.",
+  "Zillow": "Best-effort / detail-only this run. Detail checks for 6 Zillow-sourced listings: 17014 Morning Dusk Dr and 5815 Acacia Rose Ct confirmed pending; 5215 Santa Cruz Bay and 6518 Little Yellow Ct sign-in-gated, resolved on HAR (both sold Nov 30); 6902 Papillon Ln and 9219 Summer Valley Ln showed Off market only, resolved on HAR (both sold).",
+  "Redfin": "Detail check for the 1 Redfin-sourced listing absent from the HAR sweep: 3330 Brushy Marsh Dr (Richmond 77406) still for sale $299,000, FSBO, DOM 163."
  },
- "listings": 236,
- "domFilled": 91,
+ "listings": 220,
+ "domFilled": 129,
  "floodFilled": 3,
- "summary": "Mid-week refresh Dec 2, 2026 · HAR sweep 535 cards, all 11 ZIPs, no block · 23 detail checks (10 sold, 2 for rent, 5 off-market, 2 out of band, 4 verified for sale) · 236 listings · DOM 91/236 · Flood 3/236"
+ "summary": "Mid-week refresh Dec 9, 2026 · HAR sweep 530 cards, all 11 ZIPs, no block · 49 detail checks (26 flags confirmed, 17 sold, 4 not for sale, 1 out of band, 1 verified for sale) · 220 listings · DOM 129/220 · Flood 3/220"
 }
