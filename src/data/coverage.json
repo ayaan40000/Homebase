@@ -1,12 +1,12 @@
 {
- "runDate": "2026-12-09",
+ "runDate": "2026-12-16",
  "sources": {
-  "HAR": "Mid-week light refresh: full sweep of all 11 ZIPs in the $250K-$300K SFH band, list-date desc, list view — 530 cards read (77469: 98, 77406: 36, 77407: 41, 77477: 14, 77489: 46, 77450: 42, 77429: 52, 77471: 67, 77459: 55, 77545: 34, 77461: 45), no bot block or captcha. Detail pages opened for 49 listings: all 26 sweep-flagged price/status changes confirmed, and 23 absent from the sweep — 17 confirmed sold, 4 not for sale, 1 active but out of band (cut below $250K), 1 verified still for sale (FSBO). No new discovery this run — 36 genuinely-new sweep rows held for Sunday screening.",
-  "Zillow": "Best-effort / detail-only this run. Detail checks for 6 Zillow-sourced listings: 17014 Morning Dusk Dr and 5815 Acacia Rose Ct confirmed pending; 5215 Santa Cruz Bay and 6518 Little Yellow Ct sign-in-gated, resolved on HAR (both sold Nov 30); 6902 Papillon Ln and 9219 Summer Valley Ln showed Off market only, resolved on HAR (both sold).",
-  "Redfin": "Detail check for the 1 Redfin-sourced listing absent from the HAR sweep: 3330 Brushy Marsh Dr (Richmond 77406) still for sale $299,000, FSBO, DOM 163."
+  "HAR": "Mid-week light refresh: full sweep of all 11 ZIPs in the $250K-$300K SFH band, list-date desc, list view \u2014 524 cards read (77477: 13, 77489: 46, 77450: 45, 77429: 48, 77406: 35, 77407: 38, 77469: 100, 77471: 64, 77459: 56, 77545: 34, 77461: 45), no bot block or captcha, every ZIP complete on one page. 224 of 232 canonical listings matched the sweep. Detail pages opened for 27 listings: all 18 sweep-flagged price/status changes confirmed, 1 sqft flag resolved (1734 Revolution Way is 1,372 sqft, sweep card wrong), and 8 absent from the sweep \u2014 3 verified still for sale (14231 Golden Wheat Ln, 3330 Brushy Marsh Dr FSBO, 6806 Painted Lady Dr cut to $286,990), 3 not for sale, 1 relisted below band at $229,990, 1 sold Dec 15. No new discovery this run \u2014 12 genuinely-new sweep rows held for Sunday screening. This publish also carries the unpublished Dec 13 Sunday full scan (25 added, 13 removed), so the delta baseline is the Dec 9 publish.",
+  "Zillow": "Best-effort / detail-only this run. Detail checks for 3 Zillow-sourced listings, all loaded with no sign-in gate: 5514 Dovish Brook Ln $287,990 Active (cut $5K Dec 15), 5531 Dovish Brook Ln $266,990 Active (cut $3K Dec 15), 5819 Madison Trail Dr $254,370 Pending, DOM 95.",
+  "Redfin": "Detail checks for the 3 Redfin-sourced listings absent from the HAR sweep: 14231 Golden Wheat Ln still for sale $289,990, DOM 12; 3330 Brushy Marsh Dr still for sale $299,000, FSBO, DOM 169; 6806 Painted Lady Dr still for sale, cut to $286,990, DOM 4."
  },
- "listings": 220,
- "domFilled": 129,
+ "listings": 227,
+ "domFilled": 164,
  "floodFilled": 3,
- "summary": "Mid-week refresh Dec 9, 2026 · HAR sweep 530 cards, all 11 ZIPs, no block · 49 detail checks (26 flags confirmed, 17 sold, 4 not for sale, 1 out of band, 1 verified for sale) · 220 listings · DOM 129/220 · Flood 3/220"
+ "summary": "Mid-week refresh Dec 16, 2026 \u00b7 HAR sweep 524 cards, all 11 ZIPs, no block \u00b7 27 detail checks (18 flags confirmed, 3 absent verified for sale, 3 not for sale, 1 below band, 1 sold) \u00b7 227 listings \u00b7 DOM 164/227 \u00b7 Flood 3/227"
 }

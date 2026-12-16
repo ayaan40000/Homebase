@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-16",
  "method": "Ranked by Composite Home Score desc; tie-break lower price, then lower DOM (null DOM last); 'flip'-flagged listings excluded (none in current data).",
  "top5": [
   {
@@ -26,29 +26,6 @@
   },
   {
    "rank": 2,
-   "address": "4611 Monarch Blue Ln, Fresno 77545",
-   "area": "Fresno",
-   "subdivision": "Andover Farms Sec 5",
-   "price": 295500,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2504,
-   "year": 2008,
-   "dom": 27,
-   "ppsf": 118,
-   "url": "https://www.har.com/homedetail/4611-monarch-blue-ln-fresno-tx-77545/2390934",
-   "composite_home_score": 72.0,
-   "deal_score": 65.3,
-   "est_monthly_piti_usd": 2338.29,
-   "front_end_ratio_pct": 28.06,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "reason": "Composite 72.0 (Deal 65.3): $118/sqft; price-cut flag; DOM 27; built 2008."
-  },
-  {
-   "rank": 3,
    "address": "1531 Noble Park Dr, Missouri City 77459",
    "area": "Missouri City",
    "subdivision": "Sienna Sec 44",
@@ -70,30 +47,7 @@
    "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024."
   },
   {
-   "rank": 4,
-   "address": "5219 Santa Cruz Bay, Richmond 77469",
-   "area": "Richmond",
-   "subdivision": "Esperanza, Needville Area",
-   "price": 268990,
-   "beds": 4,
-   "baths": 3.0,
-   "sqft": 2233,
-   "year": 2026,
-   "dom": 24,
-   "ppsf": 120,
-   "url": "https://www.har.com/homedetail/5219-santa-cruz-bay-richmond-tx-77469/17687857",
-   "composite_home_score": 70.3,
-   "deal_score": 74.4,
-   "est_monthly_piti_usd": 1912.09,
-   "front_end_ratio_pct": 22.95,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "reason": "Composite 70.3 (Deal 74.4): $120/sqft; price-cut flag; DOM 24; built 2026."
-  },
-  {
-   "rank": 5,
+   "rank": 3,
    "address": "6646 Elks Trce, Richmond 77406",
    "area": "Richmond",
    "subdivision": "Deer Run Meadows Sec 1",
@@ -114,6 +68,53 @@
     "price-cut"
    ],
    "reason": "Composite 70.3 (Deal 74.4): $103/sqft; price-cut flag; DOM 24; built 2021."
+  },
+  {
+   "rank": 4,
+   "address": "195 Copper Stream Ln, Richmond 77406",
+   "area": "Richmond",
+   "subdivision": "Rivers Edge",
+   "price": 299900,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2443,
+   "year": 2008,
+   "dom": 12,
+   "ppsf": 123,
+   "url": "https://www.har.com/homedetail/195-copper-stream-richmond-tx-77406/10094448",
+   "composite_home_score": 70.3,
+   "deal_score": 74.4,
+   "est_monthly_piti_usd": 2245.91,
+   "front_end_ratio_pct": 26.95,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; price-cut flag; DOM 12; built 2008."
+  },
+  {
+   "rank": 5,
+   "address": "9714 Stratton Ridge Dr, Richmond 77406",
+   "area": "Richmond",
+   "subdivision": "Creekside Ranch Sec 2",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2392,
+   "year": 2017,
+   "dom": 33,
+   "ppsf": 125,
+   "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
+   "composite_home_score": 70.1,
+   "deal_score": 74.1,
+   "est_monthly_piti_usd": 2263.46,
+   "front_end_ratio_pct": 27.16,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "reason": "Composite 70.1 (Deal 74.1): $125/sqft; price-cut flag; DOM 33; built 2017. — flagged 'Under Contract — verify status' in the source, so confirm availability first.",
+   "status_caution": "Under Contract — verify status (source highlight)"
   }
  ]
 }
