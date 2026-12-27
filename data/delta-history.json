@@ -1,6 +1,781 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-27",
  "runs": [
+  {
+   "generated": "2026-12-27",
+   "previousCount": 225,
+   "currentCount": 252,
+   "added": [
+    {
+     "address": "20119 Benton Springs Ln, Richmond 77407",
+     "url": "https://www.redfin.com/TX/Richmond/20119-Benton-Springs-Ln-77407/home/32620496",
+     "price": 299990
+    },
+    {
+     "address": "19914 Nandina Knl, Richmond 77407",
+     "url": "https://www.redfin.com/TX/Richmond/19914-Nandina-Knl-77407/home/32640588",
+     "price": 289900
+    },
+    {
+     "address": "1915 Mossy Point Ct, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/1915-Mossy-Point-Ct-77469/home/32627842",
+     "price": 250000
+    },
+    {
+     "address": "5303 Rivers Edge Dr, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/5303-Rivers-Edge-Dr-77469/home/167682744",
+     "price": 253000
+    },
+    {
+     "address": "1819 Turtle Bluff Ln, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/1819-Turtle-Bluff-Ln-77469/home/176294643",
+     "price": 299900
+    },
+    {
+     "address": "5519 Twilight Thicket Ln, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/5519-Twilight-Thicket-Ln-77469/home/204763450",
+     "price": 295990
+    },
+    {
+     "address": "5110 Oakbriar Ln, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/5110-Oakbriar-Ln-77469/home/32634083",
+     "price": 255000
+    },
+    {
+     "address": "8219 Rustic Pine Trl, Richmond 77469",
+     "url": "https://www.zillow.com/homedetails/8219-Rustic-Pine-Trl-Richmond-TX-77469/464924439_zpid/",
+     "price": 298990
+    },
+    {
+     "address": "3402 Water Lilly Way, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/3402-Water-Lilly-Way-77469/home/169855543",
+     "price": 290000
+    },
+    {
+     "address": "5311 Rushing Brook Ln, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/5311-Rushing-Brook-Ln-77469/home/182932282",
+     "price": 285000
+    },
+    {
+     "address": "2011 Beach Bluff Rd, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/2011-Beach-Bluff-Rd-77469/home/109807960",
+     "price": 285000
+    },
+    {
+     "address": "5518 Dovish Brook Ln, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/5518-Dovish-Brook-Ln-77469/home/204763467",
+     "price": 264990
+    },
+    {
+     "address": "11311 Elizabeth Brook Dr, Richmond 77406",
+     "url": "https://www.redfin.com/TX/Richmond/11311-Elizabeth-Brook-Dr-77406/home/32649456",
+     "price": 279000
+    },
+    {
+     "address": "8322 Vacek Crossing Way, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/8322-Vacek-Crossing-Way-77469/home/197950287",
+     "price": 299990
+    },
+    {
+     "address": "6430 Indigo Cliff Dr, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/6430-Indigo-Cliff-Dr-77469/home/169847597",
+     "price": 265000
+    },
+    {
+     "address": "6806 Amber Cliff Ln, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/6806-Amber-Cliff-Ln-77469/home/176294640",
+     "price": 269900
+    },
+    {
+     "address": "11127 E Lakes Gable Dr, Richmond 77406",
+     "url": "https://www.redfin.com/TX/Richmond/11127-E-Lake-Gables-Dr-77406/home/32649509",
+     "price": 299990
+    },
+    {
+     "address": "1613 Jean Meadow Dr, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/1613-Jean-Meadow-Dr-77471/home/197957746",
+     "price": 291900
+    },
+    {
+     "address": "2415 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2415-Barndoor-Bnd-77471/home/207445915",
+     "price": 259990
+    },
+    {
+     "address": "2407 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2407-Barndoor-Bnd-77471/home/207445925",
+     "price": 263990
+    },
+    {
+     "address": "2419 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2419-Barndoor-Bnd-77471/home/207445572",
+     "price": 251990
+    },
+    {
+     "address": "2402 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2402-Barndoor-Bnd-77471/home/207445916",
+     "price": 262990
+    },
+    {
+     "address": "2427 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2427-Barndoor-Bnd-77471/home/207445964",
+     "price": 268990
+    },
+    {
+     "address": "2423 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2423-Barndoor-Bnd-77471/home/207445763",
+     "price": 299990
+    },
+    {
+     "address": "2410 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2410-Barndoor-Bnd-77471/home/207445774",
+     "price": 298990
+    },
+    {
+     "address": "2406 Barndoor Bnd, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/2406-Barndoor-Bnd-77471/home/207446149",
+     "price": 255490
+    },
+    {
+     "address": "6818 Tractor Path, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/6818-Tractor-Path-77471/home/207446048",
+     "price": 257990
+    },
+    {
+     "address": "6822 Tractor Path, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/6822-Tractor-Path-77471/home/207446195",
+     "price": 287990
+    },
+    {
+     "address": "6826 Tractor Path, Rosenberg 77471",
+     "url": "https://www.redfin.com/TX/Rosenberg/6826-Tractor-Path-77471/home/207446271",
+     "price": 294990
+    },
+    {
+     "address": "1903 Dover Heights Ln, Fresno 77545",
+     "url": "https://www.redfin.com/TX/Fresno/1903-Dover-Heights-Ln-77545/home/109793198",
+     "price": 269900
+    },
+    {
+     "address": "11127 Caddo Maple Way, Needville 77461",
+     "url": "https://www.redfin.com/TX/Needville/11127-Caddo-Maple-Way-77461/home/204842012",
+     "price": 284990
+    },
+    {
+     "address": "11111 August Sunset Dr, Needville 77461",
+     "url": "https://www.redfin.com/TX/Needville/11111-August-Sunset-Dr-77461/home/204682673",
+     "price": 284990
+    }
+   ],
+   "removed": [
+    {
+     "address": "2023 Heath Ridge Ln, Richmond 77469",
+     "url": "https://www.har.com/homedetail/2023-heath-ridge-ln-richmond-tx-77469/13500681",
+     "price": 282999
+    },
+    {
+     "address": "5506 Dovish Brook Ln, Richmond, TX 77469",
+     "url": "https://www.har.com/homedetail/5506-dovish-brook-ln-richmond-tx-77469/17684984",
+     "price": 275990
+    },
+    {
+     "address": "3802 Cloudbluff Ln, Richmond, TX 77469",
+     "url": "https://www.har.com/homedetail/3802-cloudbluff-ln-richmond-tx-77469/9797806",
+     "price": 257500
+    },
+    {
+     "address": "16919 Midnight Dawn Dr, Richmond, TX 77407",
+     "url": "https://www.har.com/homedetail/16919-midnight-dawn-dr-richmond-tx-77407/2531668",
+     "price": 259900
+    },
+    {
+     "address": "6118 Wildflower Fields Ct, Richmond 77469",
+     "url": "https://www.har.com/homedetail/6118-wildflower-fields-ct-richmond-tx-77469/17583570",
+     "price": 284990
+    }
+   ],
+   "priceChanged": [
+    {
+     "address": "2422 Heath Ridge Ln, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/2422-heath-ridge-ln-rosenberg-tx-77469/13725204",
+     "from": 270500,
+     "to": 269500,
+     "change": -1000,
+     "pct": -0.37
+    },
+    {
+     "address": "718 Rock Creek Ct, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/718-rock-creek-dr-rosenberg-tx-77469/2398737",
+     "from": 300000,
+     "to": 295000,
+     "change": -5000,
+     "pct": -1.67
+    }
+   ],
+   "statusChanged": [
+    {
+     "address": "8211 Rustic Pine Trl, Richmond, TX 77469",
+     "url": "https://www.har.com/homedetail/8211-rustic-pine-trl-richmond-tx-77469/17686338",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "1015 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1015-cedar-place-ln-missouri-city-tx-77459/17641394",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6646 Elks Trce, Richmond 77406",
+     "url": "https://www.har.com/homedetail/6646-elks-trce-richmond-tx-77406/16079905",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6919 Papillon Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/6919-papillon-ln-needville-tx-77461/17674605",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "9714 Stratton Ridge Dr, Richmond 77406",
+     "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
+     "from": "active",
+     "to": "under-contract"
+    }
+   ]
+  },
+  {
+   "generated": "2026-12-23",
+   "previousCount": 227,
+   "currentCount": 225,
+   "added": [
+    {
+     "address": "2930 Eden Trails Ln, Richmond 77406",
+     "url": "https://www.har.com/homedetail/2930-eden-trails-ln-richmond-tx-77406/12163758",
+     "price": 289000
+    },
+    {
+     "address": "3226 Calla Lily Trl, Richmond 77406",
+     "url": "https://www.har.com/homedetail/3226-calla-lily-trl-richmond-tx-77406/15226686",
+     "price": 300000
+    },
+    {
+     "address": "18822 Fulvetta Haven Way, Richmond 77407",
+     "url": "https://www.har.com/homedetail/18822-fulvetta-haven-way-richmond-tx-77407/14450924",
+     "price": 299900
+    },
+    {
+     "address": "8019 Thorncroft Manor Ln, Richmond 77407",
+     "url": "https://www.har.com/homedetail/8019-thorncroft-manor-ln-richmond-tx-77407/2439262",
+     "price": 298000
+    },
+    {
+     "address": "8022 Pinebrook Arbor Court, Richmond 77407",
+     "url": "https://www.har.com/homedetail/8022-pinebrook-arbor-ct-richmond-tx-77407/15224535",
+     "price": 299900
+    },
+    {
+     "address": "1703 Goose Island Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/1703-goose-island-dr-rosenberg-tx-77469/15141552",
+     "price": 295000
+    },
+    {
+     "address": "2422 Heath Ridge Ln, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/2422-heath-ridge-ln-rosenberg-tx-77469/13725204",
+     "price": 270500
+    },
+    {
+     "address": "4636 Bartagrass Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/4636-bartagrass-dr-rosenberg-tx-77469/16217616",
+     "price": 295000
+    },
+    {
+     "address": "4917 Lemon Grove Ln, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/4917-lemon-grove-ln-rosenberg-tx-77469/17664421",
+     "price": 299990
+    },
+    {
+     "address": "5235 Santa Cruz Bay, Richmond 77469",
+     "url": "https://www.har.com/homedetail/5235-santa-cruz-bay-dr-richmond-tx-77469/17759541",
+     "price": 269990
+    },
+    {
+     "address": "718 Rock Creek Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/718-rock-creek-dr-rosenberg-tx-77469/2398737",
+     "price": 300000
+    },
+    {
+     "address": "8015 Eagle Creek Dr, Richmond 77469",
+     "url": "https://www.har.com/homedetail/8015-eagle-creek-dr-richmond-tx-77469/16953696",
+     "price": 299990
+    },
+    {
+     "address": "4910 Culver Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/4910-culver-dr-rosenberg-tx-77471/12168572",
+     "price": 299900
+    },
+    {
+     "address": "842 Willow Grove Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/842-willow-grove-dr-rosenberg-tx-77471/17638317",
+     "price": 299590
+    },
+    {
+     "address": "2602 Fawn Mountain Dr, Fresno 77545",
+     "url": "https://www.har.com/homedetail/2602-fawn-mountain-dr-fresno-tx-77545/12360656",
+     "price": 275000
+    },
+    {
+     "address": "6803 Painted Lady Dr, Needville 77461",
+     "url": "https://www.har.com/homedetail/6803-painted-lady-dr-needville-tx-77461/17754016",
+     "price": 295990
+    }
+   ],
+   "removed": [
+    {
+     "address": "5839 Madison Trail Drive, Richmond 77469",
+     "url": "https://www.har.com/homedetail/5839-madison-trail-dr-richmond-tx-77469/17547671",
+     "price": 254230
+    },
+    {
+     "address": "5650 Pleasant Falls Dr, Richmond, TX 77407",
+     "url": "https://www.har.com/homedetail/5650-pleasant-falls-dr-richmond-tx-77407/14779485",
+     "price": 298000
+    },
+    {
+     "address": "10031 Lilac Croft Ln, Richmond 77406",
+     "url": "https://www.har.com/homedetail/10031-lilac-croft-ln-richmond-tx-77406/14843192",
+     "price": 289900
+    },
+    {
+     "address": "19914 Nandina Knl, Richmond, TX 77407",
+     "url": "https://www.har.com/homedetail/19914-nandina-knl-richmond-tx-77407/7990325",
+     "price": 299999
+    },
+    {
+     "address": "5523 Twilight Thicket Ln, Richmond 77469",
+     "url": "https://www.redfin.com/TX/Richmond/5523-Twilight-Thicket-Ln-77469/home/204763448",
+     "price": 265990
+    },
+    {
+     "address": "5807 Cherry Meadows St, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/5807-cherry-meadows-st-rosenberg-tx-77469/17661750",
+     "price": 294990
+    },
+    {
+     "address": "7502 Monarch Forest Ln, Richmond 77469",
+     "url": "https://www.har.com/homedetail/7502-monarch-forest-ln-rosenberg-tx-77469/15548566",
+     "price": 290000
+    },
+    {
+     "address": "8334 Vacek Crossing Way, Richmond 77469",
+     "url": "https://www.har.com/homedetail/8334-vacek-crossing-way-richmond-tx-77469/17061290",
+     "price": 288000
+    },
+    {
+     "address": "7526 Tipton Meadow Way, Richmond 77469",
+     "url": "https://www.har.com/homedetail/7526-tipton-meadow-way-richmond-tx-77469/17349163",
+     "price": 254900
+    },
+    {
+     "address": "8422 Green Paseo Pl, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/8422-green-paseo-pl-rosenberg-tx-77469/13719988",
+     "price": 289900
+    },
+    {
+     "address": "19139 Mission Manor Ln, Richmond 77407",
+     "url": "https://www.har.com/homedetail/19139-mission-manor-ln-richmond-tx-77407/2439092",
+     "price": 299900
+    },
+    {
+     "address": "6226 Mason Way, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6226-mason-rosenberg-tx-77471/14436131",
+     "price": 300000
+    },
+    {
+     "address": "3227 Fairhaven Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/3227-fairhaven-ln-rosenberg-tx-77471/15467114",
+     "price": 299900
+    },
+    {
+     "address": "6803 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6803-canyon-breeze-dr-rosenberg-tx-77471/17664487",
+     "price": 259990
+    },
+    {
+     "address": "1006 Cove Crest Trl, Fresno 77545",
+     "url": "https://www.har.com/homedetail/1006-cove-crest-trl-fresno-tx-77545/10650954",
+     "price": 260000
+    },
+    {
+     "address": "8059 George Crest Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/8059-four-corners-rd-needville-tx-77461/17664075",
+     "price": 254990
+    },
+    {
+     "address": "6710 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6710-sleepy-orange-ct-needville-tx-77461/17658133",
+     "price": 272990
+    },
+    {
+     "address": "3034 Cronus Way, Fresno 77545",
+     "url": "https://www.har.com/homedetail/3034-cronus-way-fresno-tx-77545/17567657",
+     "price": 254995
+    }
+   ],
+   "priceChanged": [
+    {
+     "address": "5531 Dovish Brook Ln, Richmond 77469",
+     "url": "https://www.zillow.com/homedetails/5531-Dovish-Brook-Ln-Richmond-TX-77469/465538090_zpid/",
+     "from": 266990,
+     "to": 261990,
+     "change": -5000,
+     "pct": -1.87
+    },
+    {
+     "address": "8211 Rustic Pine Trl, Richmond, TX 77469",
+     "url": "https://www.har.com/homedetail/8211-rustic-pine-trl-richmond-tx-77469/17686338",
+     "from": 265990,
+     "to": 260990,
+     "change": -5000,
+     "pct": -1.88
+    },
+    {
+     "address": "5530 Dovish Brook Ln, Richmond 77469",
+     "url": "https://www.har.com/homedetail/5530-dovish-brook-ln-richmond-tx-77469/17690220",
+     "from": 285990,
+     "to": 280990,
+     "change": -5000,
+     "pct": -1.75
+    },
+    {
+     "address": "4712 Rosemary Creek Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/4712-rosemary-creek-dr-rosenberg-tx-77469/17664047",
+     "from": 289990,
+     "to": 299990,
+     "change": 10000,
+     "pct": 3.45
+    },
+    {
+     "address": "5514 Dovish Brook Ln, Richmond 77469",
+     "url": "https://www.zillow.com/homedetails/5514-Dovish-Brook-Ln-Richmond-TX-77469/466257088_zpid/",
+     "from": 287990,
+     "to": 282990,
+     "change": -5000,
+     "pct": -1.74
+    },
+    {
+     "address": "8003 Vacek Meadows Loop, Richmond 77469",
+     "url": "https://www.har.com/homedetail/7951-vacek-meadows-loop-richmond-tx-77469/16088151",
+     "from": 299000,
+     "to": 289000,
+     "change": -10000,
+     "pct": -3.34
+    },
+    {
+     "address": "6530 White Tail Ct, Richmond 77406",
+     "url": "https://www.har.com/homedetail/6530-white-tail-ct-richmond-tx-77406/16079890",
+     "from": 275000,
+     "to": 260000,
+     "change": -15000,
+     "pct": -5.45
+    },
+    {
+     "address": "6855 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.zillow.com/homedetails/6855-Canyon-Breeze-Dr-Rosenberg-TX-77471/465519249_zpid/",
+     "from": 279990,
+     "to": 264990,
+     "change": -15000,
+     "pct": -5.36
+    },
+    {
+     "address": "1015 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1015-cedar-place-ln-missouri-city-tx-77459/17641394",
+     "from": 284690,
+     "to": 279690,
+     "change": -5000,
+     "pct": -1.76
+    },
+    {
+     "address": "1018 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1018-cedar-place-ln-missouri-city-tx-77459/17647928",
+     "from": 262840,
+     "to": 259840,
+     "change": -3000,
+     "pct": -1.14
+    },
+    {
+     "address": "2606 Starry Sky Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2606-starry-sky-ln-rosenberg-tx-77471/17682978",
+     "from": 288990,
+     "to": 264990,
+     "change": -24000,
+     "pct": -8.3
+    },
+    {
+     "address": "6843 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6843-canyon-breeze-dr-rosenberg-tx-77471/17666706",
+     "from": 279990,
+     "to": 274990,
+     "change": -5000,
+     "pct": -1.79
+    },
+    {
+     "address": "2603 Magnolia Meadow Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2603-magnolia-meadow-ln-rosenberg-tx-77471/17657854",
+     "from": 269990,
+     "to": 264990,
+     "change": -5000,
+     "pct": -1.85
+    },
+    {
+     "address": "1003 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1003-cedar-place-ln-missouri-city-tx-77459/17647575",
+     "from": 289990,
+     "to": 279990,
+     "change": -10000,
+     "pct": -3.45
+    },
+    {
+     "address": "1027 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1027-cedar-place-ln-missouri-city-tx-77459/17630256",
+     "from": 284790,
+     "to": 279790,
+     "change": -5000,
+     "pct": -1.76
+    },
+    {
+     "address": "1947 Seville Mnr, Fresno 77545",
+     "url": "https://www.har.com/homedetail/1947-seville-mnr-fresno-tx-77545/13535715",
+     "from": 272900,
+     "to": 264900,
+     "change": -8000,
+     "pct": -2.93
+    },
+    {
+     "address": "6723 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6723-sleepy-orange-ct-needville-tx-77461/17733219",
+     "from": 293990,
+     "to": 295990,
+     "change": 2000,
+     "pct": 0.68
+    },
+    {
+     "address": "6914 Papillon Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/6914-papillon-ln-needville-tx-77461/17674602",
+     "from": 277990,
+     "to": 272990,
+     "change": -5000,
+     "pct": -1.8
+    },
+    {
+     "address": "8043 George Crest Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/8043-four-corners-rd-needville-tx-77461/17729926",
+     "from": 266990,
+     "to": 259990,
+     "change": -7000,
+     "pct": -2.62
+    },
+    {
+     "address": "12703 Sunny Fields Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/12703-sunny-fields-ln-needville-tx-77461/17426777",
+     "from": 297990,
+     "to": 284990,
+     "change": -13000,
+     "pct": -4.36
+    },
+    {
+     "address": "6926 Papillon Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/6926-papillon-ln-needville-tx-77461/17674608",
+     "from": 260990,
+     "to": 256990,
+     "change": -4000,
+     "pct": -1.53
+    },
+    {
+     "address": "6706 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6706-sleepy-orange-ct-needville-tx-77461/17690593",
+     "from": 272990,
+     "to": 270990,
+     "change": -2000,
+     "pct": -0.73
+    },
+    {
+     "address": "6919 Papillon Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/6919-papillon-ln-needville-tx-77461/17674605",
+     "from": 262900,
+     "to": 257900,
+     "change": -5000,
+     "pct": -1.9
+    },
+    {
+     "address": "8023 George Crest Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/8023-four-corners-rd-needville-tx-77461/17685585",
+     "from": 269990,
+     "to": 259990,
+     "change": -10000,
+     "pct": -3.7
+    },
+    {
+     "address": "6918 Papillon Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/6918-papillon-ln-needville-tx-77461/17674604",
+     "from": 259990,
+     "to": 254990,
+     "change": -5000,
+     "pct": -1.92
+    },
+    {
+     "address": "8055 George Crest Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/8055-four-corners-rd-needville-tx-77461/17664057",
+     "from": 270990,
+     "to": 264990,
+     "change": -6000,
+     "pct": -2.21
+    },
+    {
+     "address": "12627 Sunny Fields Ln, Needville 77461",
+     "url": "https://www.har.com/homedetail/12627-sunny-fields-ln-needville-tx-77461/17426776",
+     "from": 289990,
+     "to": 294990,
+     "change": 5000,
+     "pct": 1.72
+    },
+    {
+     "address": "5020 Rosemary Creek Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/5020-rosemary-creek-rosenberg-tx-77469/17664422",
+     "from": 299990,
+     "to": 294990,
+     "change": -5000,
+     "pct": -1.67
+    },
+    {
+     "address": "2639 Sunset Bluff Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2639-sunset-bluff-ln-rosenberg-tx-77471/17688849",
+     "from": 299990,
+     "to": 284990,
+     "change": -15000,
+     "pct": -5.0
+    },
+    {
+     "address": "11115 Wild Senna Way, Needville 77461",
+     "url": "https://www.redfin.com/TX/Needville/11115-Wild-Senna-Way-77461/home/207247099",
+     "from": 279990,
+     "to": 272990,
+     "change": -7000,
+     "pct": -2.5
+    }
+   ],
+   "statusChanged": [
+    {
+     "address": "5819 Madison Trail Dr, Richmond 77469",
+     "url": "https://www.zillow.com/homedetails/5819-Madison-Trail-Dr-Richmond-TX-77469/465205016_zpid/",
+     "from": "pending",
+     "to": "under-contract"
+    },
+    {
+     "address": "11138 Overland Trail Dr, Richmond 77406",
+     "url": "https://www.har.com/homedetail/11138-overland-trail-dr-richmond-tx-77406/2408561",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "4712 Rosemary Creek Dr, Rosenberg 77469",
+     "url": "https://www.har.com/homedetail/4712-rosemary-creek-dr-rosenberg-tx-77469/17664047",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "5834 Madison Trail Dr, Richmond 77469",
+     "url": "https://www.har.com/homedetail/5834-madison-trail-dr-richmond-tx-77469/17727500",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "5412 Kindred St, Rosenberg 77471",
+     "url": "http://har.com/homedetail/5412-kindred-st-rosenberg-tx-77471/17582412",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "2606 Starry Sky Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2606-starry-sky-ln-rosenberg-tx-77471/17682978",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "1335 Kane Ct, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/1335-kane-ct-rosenberg-tx-77471/10817358",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "2106 Damasi Ln, Fresno 77545",
+     "url": "https://www.har.com/homedetail/2106-damasi-ln-missouri-city-tx-77459/16221646",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "1710 Revolution Way, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1710-revolution-way-missouri-city-tx-77459/17427593",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "1003 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1003-cedar-place-ln-missouri-city-tx-77459/17647575",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "1719 Manchester Crossing Dr, Fresno 77545",
+     "url": "https://www.har.com/homedetail/1719-manchester-crossing-dr-fresno-tx-77545/2404777",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "6711 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6711-sleepy-orange-ct-needville-tx-77461/17688003",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6627 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6627-sleepy-orange-ct-needville-tx-77461/17644872",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6618 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6618-sleepy-orange-ct-needville-tx-77461/17626644",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "195 Copper Stream Ln, Richmond 77406",
+     "url": "https://www.har.com/homedetail/195-copper-stream-richmond-tx-77406/10094448",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "9714 Stratton Ridge Dr, Richmond 77406",
+     "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
+     "from": "under-contract",
+     "to": "active"
+    },
+    {
+     "address": "26339 Riley Glen Dr, Richmond 77406",
+     "url": "https://www.har.com/homedetail/26339-riley-glen-richmond-tx-77406/12353258",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "8110 Saragosa Blue Ln, Richmond 77407",
+     "url": "https://www.har.com/homedetail/8110-saragosa-blue-richmond-tx-77407/2439888",
+     "from": "active",
+     "to": "under-contract"
+    }
+   ]
+  },
   {
    "generated": "2026-12-16",
    "previousCount": 220,

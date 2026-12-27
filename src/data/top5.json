@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-27",
  "method": "Ranked by Composite Home Score desc; tie-break lower price, then lower DOM (null DOM last); 'flip'-flagged listings excluded (none in current data).",
  "top5": [
   {
@@ -12,17 +12,17 @@
    "baths": 2.5,
    "sqft": 2301,
    "year": 2010,
-   "dom": 19,
+   "dom": 33,
    "ppsf": 130,
    "url": "https://www.har.com/homedetail/3322-aegean-dr-missouri-city-tx-77459/8533169",
-   "composite_home_score": 73.4,
-   "deal_score": 63.5,
+   "composite_home_score": 76.8,
+   "deal_score": 69.2,
    "est_monthly_piti_usd": 2306.34,
    "front_end_ratio_pct": 27.68,
    "flags": [
     "new"
    ],
-   "reason": "Composite 73.4 (Deal 63.5): $130/sqft; DOM 19; built 2010."
+   "reason": "Composite 76.8 (Deal 69.2): $130/sqft; DOM 33; built 2010."
   },
   {
    "rank": 2,
@@ -44,30 +44,31 @@
    "flags": [
     "new"
    ],
-   "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024."
+   "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
+   "status_caution": "Under Contract \u2014 verify status (source highlight)"
   },
   {
    "rank": 3,
-   "address": "6646 Elks Trce, Richmond 77406",
+   "address": "718 Rock Creek Ct, Rosenberg 77469",
    "area": "Richmond",
-   "subdivision": "Deer Run Meadows Sec 1",
-   "price": 299000,
+   "subdivision": "Bonbrook Plantation South Sec 1",
+   "price": 295000,
    "beds": 5,
-   "baths": 3.5,
-   "sqft": 2913,
-   "year": 2021,
-   "dom": 24,
-   "ppsf": 103,
-   "url": "https://www.har.com/homedetail/6646-elks-trce-richmond-tx-77406/16079905",
+   "baths": 3.0,
+   "sqft": 2758,
+   "year": 2006,
+   "dom": 23,
+   "ppsf": 107,
+   "url": "https://www.har.com/homedetail/718-rock-creek-dr-rosenberg-tx-77469/2398737",
    "composite_home_score": 70.3,
    "deal_score": 74.4,
-   "est_monthly_piti_usd": 2233.84,
-   "front_end_ratio_pct": 26.81,
+   "est_monthly_piti_usd": 2205.4,
+   "front_end_ratio_pct": 26.46,
    "flags": [
     "new",
     "price-cut"
    ],
-   "reason": "Composite 70.3 (Deal 74.4): $103/sqft; price-cut flag; DOM 24; built 2021."
+   "reason": "Composite 70.3 (Deal 74.4): $107/sqft; DOM 23; built 2006."
   },
   {
    "rank": 4,
@@ -79,7 +80,7 @@
    "baths": 2.5,
    "sqft": 2443,
    "year": 2008,
-   "dom": 12,
+   "dom": 15,
    "ppsf": 123,
    "url": "https://www.har.com/homedetail/195-copper-stream-richmond-tx-77406/10094448",
    "composite_home_score": 70.3,
@@ -90,7 +91,8 @@
     "new",
     "price-cut"
    ],
-   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; price-cut flag; DOM 12; built 2008."
+   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; DOM 15; built 2008. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
+   "status_caution": "Under Contract \u2014 verify status (source highlight)"
   },
   {
    "rank": 5,
@@ -102,19 +104,19 @@
    "baths": 2.5,
    "sqft": 2392,
    "year": 2017,
-   "dom": 33,
+   "dom": 34,
    "ppsf": 125,
    "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
-   "composite_home_score": 70.1,
-   "deal_score": 74.1,
+   "composite_home_score": 70.0,
+   "deal_score": 73.9,
    "est_monthly_piti_usd": 2263.46,
    "front_end_ratio_pct": 27.16,
    "flags": [
     "new",
     "price-cut"
    ],
-   "reason": "Composite 70.1 (Deal 74.1): $125/sqft; price-cut flag; DOM 33; built 2017. — flagged 'Under Contract — verify status' in the source, so confirm availability first.",
-   "status_caution": "Under Contract — verify status (source highlight)"
+   "reason": "Composite 70.0 (Deal 73.9): $125/sqft; DOM 34; built 2017. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
+   "status_caution": "Under Contract \u2014 verify status (source highlight)"
   }
  ]
 }

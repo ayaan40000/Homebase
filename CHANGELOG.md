@@ -1,44 +1,13 @@
 # Changelog
 
-## 2026-12-01 — Fix: squashed Changes rows and spilled KPI labels on phones
+## 2026-12-27 — Sunday scan published same day (owner-approved exception)
 
-- **Changes:** price-change rows ("$284,990 → $269,990 · −$15,000 (−5.3%)") squeezed the address down to a few pixels. The detail now drops to its own line under the address when it doesn't fit.
-- **Home:** the KPI labels "Under $301K anchor" and "Top deal score" ran outside their tiles. On phones the tiles now take their natural width, and the strip scrolls.
-- `ui-check` (the shared phone audit) now also fails on squashed text, words broken a letter per line, and text running outside its box, and it opens pages no tab reaches (`extraViews`). The shared docs say how to keep long values from breaking layouts, and the new-dashboard starter's list rows and tables now wrap long values. The home detail sheet is now audited too. CSS only, so no data or scoring changed. Service worker cache bumped to `homebase-v4`.
-
-## 2026-12-01 — Phone app polish: 5 tabs, deep links, readable labels
-
-- The bottom bar has **5 tabs**. Coverage ("Beyond the watch") now sits under
-  **Areas**, behind an "Area scores | Coverage audit" switch, and the Areas tab
-  stays lit for both.
-- Every view has a deep link (`#explore`, `#changes`, `#schools`, `#areas`,
-  `#coverage`), and Back moves between views instead of leaving the app.
-- The KPI strip no longer snaps flush against the screen edge. Its labels are
-  sentence case at 12px instead of 10px monospace capitals, and every small
-  label is now 11px or larger.
-- Home-screen app tags: `viewport-fit=cover` (iPhone safe areas now apply),
-  `color-scheme: dark`, Apple and Android standalone tags. Also press states,
-  16px inputs, and reduced motion is respected everywhere.
-- New shared frontend system (`docs/frontend-system/`), app profile
-  (`docs/APP-PROFILE.md`), UI review (`docs/UI-REVIEW-2026-12.md`), a
-  `ui-check` phone audit and a Claude Code skill. Service worker cache bumped
-  to `homebase-v3`. No data or scoring changes.
-
-## 2026-11-27 — New logo: the Meridian Dial
-
-The app has a new mark, the **"Meridian Dial"**. It's a brass instrument ring whose
-needle is a roof pointing north, with a teal hub and a teal north tick, on the
-Meridian Dark blue-black. It replaces the brass house/H icon.
-
-- `public/icons/icon.svg`, `icon-maskable.svg`, the new `favicon.svg` (a simplified
-  cut for browser tabs) and `mark.svg` (shown beside the HOMEBASE wordmark in the
-  Home header).
-- `tools/make-icons.mjs` now draws the dial for the generated PNGs (192, 512 and
-  512 maskable), which are also listed in the manifest. They are still built at
-  `prebuild` and not committed.
-- Service worker cache bumped to `homebase-v2`. Logo masters and usage notes
-  are in `docs/brand/`.
-- No data, scoring or scope changes.
+Owner approved publishing the Dec 27, 2026 Sunday scan immediately instead of
+waiting for the Wednesday publish run, after the Dec 23 mid-week publish failed
+(bulk push interrupted; live site stayed on Dec 16 data). Shortlist 225 → 252
+(+32 new, −5 removed), 2 price cuts, 5 homes moved to under-contract. Top 5
+regenerated from the Dec 27 scored data, led by 3322 Aegean Dr, Missouri City
+(Composite 76.8).
 
 ## 2026-11-26 — Deploy retry step (fix for run #38 failure)
 
