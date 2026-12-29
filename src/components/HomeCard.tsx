@@ -14,6 +14,7 @@ import {
 import ScoreRing from './ScoreRing'
 import ScoreBar from './ScoreBar'
 import RatioStrip from './RatioStrip'
+import { useFocusTrap } from '../lib/useFocusTrap'
 
 export default function HomeCard({
   home,
@@ -121,6 +122,8 @@ export function HomeDetail({
   onClose: () => void
 }) {
   const backRef = useRef<HTMLButtonElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
+  useFocusTrap(true, panelRef)
   const [breakdownOpen, setBreakdownOpen] = useState(false)
   const [bookOpen, setBookOpen] = useState(false)
   const s = home.scores
@@ -143,6 +146,7 @@ export function HomeDetail({
   return (
     <div className="detail-backdrop" onClick={onClose}>
       <div
+        ref={panelRef}
         className="detail-panel"
         role="dialog"
         aria-modal="true"
@@ -286,8 +290,8 @@ export function HomeDetail({
                   /20
                 </p>
                 <ul className="book-notes">
-                  {home.bookMatch.notes.map((n) => (
-                    <li key={n}>{n}</li>
+                  {home.bookMatch.notes.map((n, i) => (
+                    <li key={`${i}-${n}`}>{n}</li>
                   ))}
                 </ul>
                 <p className="estimate-line">
@@ -377,8 +381,8 @@ export function HomeDetail({
 
           {(home.highlights.length > 0 || home.inspector) && (
             <section aria-label="Highlights and inspector notes">
-              {home.highlights.map((h) => (
-                <p key={h} className="highlight-line">
+              {home.highlights.map((h, i) => (
+                <p key={`${i}-${h}`} className="highlight-line">
                   {h}
                 </p>
               ))}

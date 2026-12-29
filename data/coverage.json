@@ -1,12 +1,12 @@
 {
- "runDate": "2026-12-16",
+ "runDate": "2026-12-27",
  "sources": {
-  "HAR": "Mid-week light refresh: full sweep of all 11 ZIPs in the $250K-$300K SFH band, list-date desc, list view \u2014 524 cards read (77477: 13, 77489: 46, 77450: 45, 77429: 48, 77406: 35, 77407: 38, 77469: 100, 77471: 64, 77459: 56, 77545: 34, 77461: 45), no bot block or captcha, every ZIP complete on one page. 224 of 232 canonical listings matched the sweep. Detail pages opened for 27 listings: all 18 sweep-flagged price/status changes confirmed, 1 sqft flag resolved (1734 Revolution Way is 1,372 sqft, sweep card wrong), and 8 absent from the sweep \u2014 3 verified still for sale (14231 Golden Wheat Ln, 3330 Brushy Marsh Dr FSBO, 6806 Painted Lady Dr cut to $286,990), 3 not for sale, 1 relisted below band at $229,990, 1 sold Dec 15. No new discovery this run \u2014 12 genuinely-new sweep rows held for Sunday screening. This publish also carries the unpublished Dec 13 Sunday full scan (25 added, 13 removed), so the delta baseline is the Dec 9 publish.",
-  "Zillow": "Best-effort / detail-only this run. Detail checks for 3 Zillow-sourced listings, all loaded with no sign-in gate: 5514 Dovish Brook Ln $287,990 Active (cut $5K Dec 15), 5531 Dovish Brook Ln $266,990 Active (cut $3K Dec 15), 5819 Madison Trail Dr $254,370 Pending, DOM 95.",
-  "Redfin": "Detail checks for the 3 Redfin-sourced listings absent from the HAR sweep: 14231 Golden Wheat Ln still for sale $289,990, DOM 12; 3330 Brushy Marsh Dr still for sale $299,000, FSBO, DOM 169; 6806 Painted Lady Dr still for sale, cut to $286,990, DOM 4."
+  "HAR": "Sunday full scan Dec 27, 2026: 509 SFH cards across all 11 ZIPs in the $250K-$300K band (cooldown until 11:23 AM CT, then complete \u2014 every ZIP covered).",
+  "Zillow": "358 rows across 11 ZIPs, but sign-in-gated full-range views: captured via $10K price buckets, subset coverage only for 77469/77471/77459/77461 \u2014 NOT complete for those ZIPs.",
+  "Redfin": "583 rows across all 11 ZIPs in the $250K-$300K SFH band."
  },
- "listings": 227,
- "domFilled": 164,
+ "listings": 252,
+ "domFilled": 250,
  "floodFilled": 3,
- "summary": "Mid-week refresh Dec 16, 2026 \u00b7 HAR sweep 524 cards, all 11 ZIPs, no block \u00b7 27 detail checks (18 flags confirmed, 3 absent verified for sale, 3 not for sale, 1 below band, 1 sold) \u00b7 227 listings \u00b7 DOM 164/227 \u00b7 Flood 3/227"
+ "summary": "Sunday scan Dec 27, 2026 \u00b7 HAR 509 cards, all 11 ZIPs complete \u00b7 Redfin 583 rows \u00b7 Zillow 358 rows, sign-in-gated ($10K buckets; subsets for 77469/77471/77459/77461) \u00b7 1,021 merged unique addresses, 64 detail pages checked \u00b7 252 listings (225+32-5) \u00b7 DOM 250/252 \u00b7 Flood 3/252"
 }

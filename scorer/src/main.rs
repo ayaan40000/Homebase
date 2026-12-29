@@ -102,13 +102,28 @@ fn momentum(flags: &[String], dom: Option<f64>) -> f64 {
 
 /// Parse "$39/mo" style HOA strings. Returns (monthly_usd, unknown).
 fn parse_hoa(hoa: &str) -> (f64, bool) {
-    let digits: String = hoa
-        .chars()
-        .filter(|c| c.is_ascii_digit() || *c == '.')
-        .collect();
+    // First amount only: "$39/mo HOA, $500/yr pool" must not concatenate
+    // into 39500. Commas inside the amount ("$2,200/yr") are grouping.
+    let mut digits = String::new();
+    let mut seen_digit = false;
+    for c in hoa.chars() {
+        if c.is_ascii_digit() {
+            digits.push(c);
+            seen_digit = true;
+        } else if seen_digit && (c == ',' || c == '.') {
+            if c == '.' {
+                digits.push(c);
+            }
+        } else if seen_digit {
+            break;
+        }
+    }
+    // Period belongs to the first amount's own segment: in
+    // "$39/mo HOA, $500/yr pool" the /yr must not divide the $39.
+    let first_segment = hoa.split(", ").next().unwrap_or(hoa);
     match digits.parse::<f64>() {
         Ok(n) if hoa.contains('$') => {
-            if hoa.contains("/yr") || hoa.contains("year") {
+            if first_segment.contains("/yr") || first_segment.contains("year") {
                 (n / 12.0, false)
             } else {
                 (n, false)
@@ -116,6 +131,82 @@ fn parse_hoa(hoa: &str) -> (f64, bool) {
         }
         _ => (0.0, true),
     }
+}
+
+/// Level monthly payment; zero-rate loans divide evenly instead of
+/// producing NaN (pow == 1 makes the annuity formula 0/0).
+fn monthly_payment(loan: f64, monthly_rate: f64, months: f64) -> f64 {
+    if loan <= 0.0 {
+        return 0.0;
+    }
+    if monthly_rate == 0.0 {
+        return loan / months;
+    }
+    let pow = (1.0 + monthly_rate).powf(months);
+    loan * monthly_rate * pow / (pow - 1.0)
+}
+
+fn weights_error(w: &Weights) -> Option<String> {
+    let positive = [
+        ("anchor_price_usd", w.anchor_price_usd),
+        ("anchor_31pct_usd", w.anchor_31pct_usd),
+        ("income_usd", w.income_usd),
+        ("mortgage_term_months", w.mortgage_term_months),
+    ];
+    for (name, v) in positive {
+        if !v.is_finite() || v <= 0.0 {
+            return Some(format!("weights {name} must be positive, got {v}"));
+        }
+    }
+    if !w.mortgage_rate_pct.is_finite() || w.mortgage_rate_pct < 0.0 {
+        return Some("weights mortgage_rate_pct must be >= 0".into());
+    }
+    if w.down_payment_usd < 0.0 || !w.down_payment_usd.is_finite() {
+        return Some("weights down_payment_usd must be >= 0".into());
+    }
+    for (name, v) in [
+        ("insurance_monthly_usd", w.insurance_monthly_usd),
+        ("homestead_exemption_usd", w.homestead_exemption_usd),
+    ] {
+        if !v.is_finite() || v < 0.0 {
+            return Some(format!("weights {name} must be >= 0, got {v}"));
+        }
+    }
+    if w.areas.is_empty() {
+        return Some("weights areas must not be empty".into());
+    }
+    // Area configs feed scores directly: an out-of-range access score or
+    // negative tax/rent would silently distort every listing in the area.
+    for (area, c) in &w.areas {
+        let ranged = [
+            ("school_access_0_10", c.school_access_0_10, 0.0, 10.0),
+            ("highway_access", c.highway_access, 0.0, 100.0),
+            ("grocer_access", c.grocer_access, 0.0, 100.0),
+            ("area_deal_score_book", c.area_deal_score_book, 0.0, 100.0),
+        ];
+        for (name, v, lo, hi) in ranged {
+            if !v.is_finite() || v < lo || v > hi {
+                return Some(format!(
+                    "weights areas.{area}.{name} must be within {lo}..{hi}, got {v}"
+                ));
+            }
+        }
+        for (name, v) in [
+            ("total_tax_rate_pct", c.total_tax_rate_pct),
+            ("school_tax_rate_pct", c.school_tax_rate_pct),
+            ("median_rent_usd_mo", c.median_rent_usd_mo),
+        ] {
+            if !v.is_finite() || v < 0.0 {
+                return Some(format!("weights areas.{area}.{name} must be >= 0, got {v}"));
+            }
+        }
+        if c.school_tax_rate_pct > c.total_tax_rate_pct {
+            return Some(format!(
+                "weights areas.{area}.school_tax_rate_pct exceeds total_tax_rate_pct"
+            ));
+        }
+    }
+    None
 }
 
 fn main() -> ExitCode {
@@ -126,17 +217,20 @@ fn main() -> ExitCode {
     let mut i = 1;
     while i < args.len() {
         match args[i].as_str() {
-            "--in" => {
+            "--in" | "--out" | "--weights" => {
+                let flag = args[i].clone();
                 i += 1;
-                in_path = args.get(i).cloned().unwrap_or(in_path);
-            }
-            "--out" => {
-                i += 1;
-                out_path = args.get(i).cloned().unwrap_or(out_path);
-            }
-            "--weights" => {
-                i += 1;
-                weights_path = args.get(i).cloned().unwrap_or(weights_path);
+                match args.get(i) {
+                    Some(v) => match flag.as_str() {
+                        "--in" => in_path = v.clone(),
+                        "--out" => out_path = v.clone(),
+                        _ => weights_path = v.clone(),
+                    },
+                    None => {
+                        eprintln!("{flag} needs a path argument");
+                        return ExitCode::FAILURE;
+                    }
+                }
             }
             other => {
                 eprintln!("unknown argument: {other}");
@@ -160,6 +254,11 @@ fn main() -> ExitCode {
             return ExitCode::FAILURE;
         }
     };
+
+    if let Some(e) = weights_error(&w) {
+        eprintln!("{e}");
+        return ExitCode::FAILURE;
+    }
 
     let raw = match fs::read_to_string(&in_path) {
         Ok(s) => s,
@@ -185,7 +284,7 @@ fn main() -> ExitCode {
 
     let monthly_rate = w.mortgage_rate_pct / 100.0 / 12.0;
     let n = w.mortgage_term_months;
-    let pow = (1.0 + monthly_rate).powf(n);
+    let mut seen_urls = std::collections::HashSet::new();
 
     let mut scored: Vec<Value> = Vec::with_capacity(listings.len());
     for listing in &listings {
@@ -205,6 +304,46 @@ fn main() -> ExitCode {
         let sqft = get_f(listing, "sqft");
         let dom = get_f(listing, "dom");
         let flood = get_f(listing, "flood");
+        // Bad inputs must fail loudly: price 0 / negative sqft / flood
+        // outside 1..10 would otherwise emit NaN-or-null ratios and
+        // silently wrong scores into the published bundle.
+        let url = listing.get("url").and_then(|v| v.as_str()).unwrap_or("");
+        let invalid = if url.is_empty() {
+            Some("listing without a url".to_string())
+        } else if !seen_urls.insert(url.to_string()) {
+            Some(format!("duplicate listing url: {url}"))
+        } else if !price.is_finite() || price <= 0.0 {
+            Some(format!("{url}: price must be positive, got {price}"))
+        } else if sqft.map_or(false, |v| !v.is_finite() || v <= 0.0) {
+            Some(format!("{url}: sqft must be positive when present"))
+        } else if dom.map_or(false, |v| !v.is_finite() || v < 0.0) {
+            Some(format!("{url}: dom must be >= 0 when present"))
+        } else if flood.map_or(false, |v| !(1.0..=10.0).contains(&v)) {
+            Some(format!("{url}: flood must be within 1..10 when present"))
+        } else if get_f(listing, "ppsf").map_or(false, |v| !v.is_finite() || v <= 0.0) {
+            Some(format!("{url}: ppsf must be positive when present"))
+        } else if ["beds", "baths"]
+            .iter()
+            .any(|k| get_f(listing, k).map_or(false, |v| !v.is_finite() || v < 0.0))
+        {
+            Some(format!("{url}: beds/baths must be >= 0 when present"))
+        } else if get_f(listing, "year")
+            .map_or(false, |v| !v.is_finite() || !(1800.0..=2100.0).contains(&v))
+        {
+            Some(format!("{url}: year must be within 1800..2100 when present"))
+        } else if listing
+            .get("address")
+            .and_then(|v| v.as_str())
+            .map_or(true, |a| a.trim().is_empty())
+        {
+            Some(format!("{url}: listing without an address"))
+        } else {
+            None
+        };
+        if let Some(e) = invalid {
+            eprintln!("{e}");
+            return ExitCode::FAILURE;
+        }
         let flags: Vec<String> = listing
             .get("flags")
             .and_then(|v| v.as_array())
@@ -255,10 +394,11 @@ fn main() -> ExitCode {
         }
 
         // Ratios (model §6)
-        let loan = price - w.down_payment_usd;
-        let pi = loan * monthly_rate * pow / (pow - 1.0);
-        let annual_tax =
-            price * cfg.total_tax_rate_pct / 100.0 - w.homestead_exemption_usd * cfg.school_tax_rate_pct / 100.0;
+        let loan = (price - w.down_payment_usd).max(0.0);
+        let pi = monthly_payment(loan, monthly_rate, n);
+        let annual_tax = (price * cfg.total_tax_rate_pct / 100.0
+            - w.homestead_exemption_usd * cfg.school_tax_rate_pct / 100.0)
+            .max(0.0);
         let hoa_str = listing
             .get("hoa")
             .and_then(|v| v.as_str())
@@ -379,6 +519,10 @@ fn main() -> ExitCode {
             None => "Value: $/sqft not available (no size in the source) — \
                      cannot be scored."
                 .to_string(),
+            Some(p) if p < 82.0 => format!(
+                "Value: ${}/sqft — matches. Below the Book's best-value tier ($82–105/sqft).",
+                fmt_int(p)
+            ),
             Some(p) if p <= 105.0 => format!(
                 "Value: ${}/sqft — matches. The Book's best-value tier ($82–105/sqft).",
                 fmt_int(p)
@@ -399,7 +543,13 @@ fn main() -> ExitCode {
                 fmt_int(p)
             ),
         };
-        let price_note = if price <= 275_000.0 {
+        let price_note = if price < 250_000.0 {
+            format!(
+                "Price: {} — matches. Below the Book's honest band \
+                 ($250,000–$275,000 at the 28% rule on $100K income).",
+                fmt_money(price)
+            )
+        } else if price <= 275_000.0 {
             format!(
                 "Price: {} — matches. Inside the Book's honest band \
                  ($250,000–$275,000 at the 28% rule on $100K income).",
@@ -412,7 +562,12 @@ fn main() -> ExitCode {
                 fmt_money(price)
             )
         };
-        let tax_note = if tax_rate <= 2.29 {
+        let tax_note = if tax_rate < 1.73 {
+            format!(
+                "Tax: {tax_rate:.2}% total (area rate) — matches. Below the \
+                 Book's watch-area range (1.73–2.29%)."
+            )
+        } else if tax_rate <= 2.29 {
             format!(
                 "Tax: {tax_rate:.2}% total (area rate) — matches. Inside the \
                  Book's watch-area range (1.73–2.29%)."
@@ -511,7 +666,11 @@ fn main() -> ExitCode {
                     "annual_tax (area total rate + district school rate, corrected formula; not per-listing tax)",
                     "insurance ($200/mo book estimate)",
                     "rent_ratio (area median rent ASSUMPTION, see model doc)",
-                    "hoa (not shown in source; counted as $0, so PITI is a lower bound)"
+                    if hoa_unknown {
+                        "hoa (not shown in source; counted as $0, so PITI is a lower bound)"
+                    } else {
+                        "hoa (source amount counted as shown)"
+                    }
                 ]
             }),
         );
@@ -586,14 +745,119 @@ fn main() -> ExitCode {
         obj.insert("top5".into(), Value::Array(top5));
     }
 
-    match fs::write(&out_path, serde_json::to_string_pretty(&root).unwrap()) {
+    // Atomic write: a crashed scorer must not leave a truncated
+    // scored.json for the next build to bundle.
+    let rendered = match serde_json::to_string_pretty(&root) {
+        Ok(r) => r,
+        Err(e) => {
+            eprintln!("cannot serialize scored output: {e}");
+            return ExitCode::FAILURE;
+        }
+    };
+    let tmp_path = format!("{out_path}.tmp");
+    match fs::write(&tmp_path, rendered).and_then(|_| fs::rename(&tmp_path, &out_path)) {
         Ok(_) => {
             println!("scored {} listings -> {}", listings.len(), out_path);
             ExitCode::SUCCESS
         }
         Err(e) => {
+            let _ = fs::remove_file(&tmp_path);
             eprintln!("cannot write {out_path}: {e}");
             ExitCode::FAILURE
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn hoa_monthly_and_yearly() {
+        assert_eq!(parse_hoa("$39/mo"), (39.0, false));
+        assert_eq!(parse_hoa("$2,200/yr"), (2200.0 / 12.0, false));
+        assert_eq!(parse_hoa("None"), (0.0, true));
+        assert_eq!(parse_hoa("—"), (0.0, true));
+    }
+
+    #[test]
+    fn hoa_first_amount_only() {
+        // Regression: digit-filtering concatenated every number in the
+        // string ("$39/mo, $500/yr" -> 39500).
+        assert_eq!(parse_hoa("$39/mo HOA, $500/yr pool fee"), (39.0, false));
+    }
+
+    #[test]
+    fn payment_zero_rate_and_zero_loan() {
+        assert_eq!(monthly_payment(120_000.0, 0.0, 360.0), 120_000.0 / 360.0);
+        assert_eq!(monthly_payment(0.0, 0.006, 360.0), 0.0);
+        let p = monthly_payment(225_000.0, 0.0732 / 12.0, 360.0);
+        assert!((p - 1548.0).abs() < 5.0, "payment {p}");
+    }
+
+    #[test]
+    fn momentum_bands() {
+        assert_eq!(momentum(&["price-cut".into()], Some(50.0)), 100.0);
+        assert_eq!(momentum(&["price-cut".into()], Some(3.0)), 85.0);
+        assert_eq!(momentum(&[], Some(3.0)), 20.0);
+        assert_eq!(momentum(&[], None), 50.0);
+    }
+
+    #[test]
+    fn hoa_edge_cases() {
+        assert_eq!(parse_hoa("$0/mo"), (0.0, false));
+        assert_eq!(parse_hoa("$39.50/mo"), (39.5, false));
+        assert_eq!(parse_hoa("$468/year"), (39.0, false));
+        assert_eq!(parse_hoa("39/mo"), (0.0, true)); // no $ = not an amount
+        assert_eq!(parse_hoa(""), (0.0, true));
+    }
+
+    #[test]
+    fn momentum_boundaries() {
+        assert_eq!(momentum(&[], Some(45.0)), 80.0);
+        assert_eq!(momentum(&[], Some(44.0)), 60.0);
+        assert_eq!(momentum(&[], Some(30.0)), 60.0);
+        assert_eq!(momentum(&[], Some(7.0)), 40.0);
+        assert_eq!(momentum(&[], Some(6.0)), 20.0);
+        assert_eq!(momentum(&["stale".into()], None), 80.0);
+        assert_eq!(momentum(&["price-cut".into(), "stale".into()], None), 100.0);
+    }
+
+    fn weights_json(area_patch: &str) -> Weights {
+        let raw = format!(
+            r#"{{"anchor_price_usd":301000,"anchor_31pct_usd":327000,
+            "down_payment_usd":75000,"income_usd":100000,"mortgage_rate_pct":7.32,
+            "mortgage_term_months":360,"insurance_monthly_usd":200,
+            "homestead_exemption_usd":140000,
+            "areas":{{"Katy":{{"school_access_0_10":8.25,"highway_access":70,
+            "grocer_access":70,"total_tax_rate_pct":2.5,"school_tax_rate_pct":1.1,
+            "school_district_for_tax":"Katy ISD","area_deal_score_book":67.1,
+            "commute_annual_usd":"x","median_rent_usd_mo":2050{area_patch}}}}}}}"#
+        );
+        serde_json::from_str(&raw).unwrap()
+    }
+
+    #[test]
+    fn weights_validation() {
+        assert!(weights_error(&weights_json("")).is_none());
+        let mut w = weights_json("");
+        w.areas.get_mut("Katy").unwrap().school_access_0_10 = 11.0;
+        assert!(weights_error(&w).unwrap().contains("school_access_0_10"));
+        let mut w = weights_json("");
+        w.areas.get_mut("Katy").unwrap().school_tax_rate_pct = 9.9;
+        assert!(weights_error(&w).unwrap().contains("exceeds"));
+        let mut w = weights_json("");
+        w.insurance_monthly_usd = -1.0;
+        assert!(weights_error(&w).unwrap().contains("insurance"));
+        let mut w = weights_json("");
+        w.areas.clear();
+        assert!(weights_error(&w).unwrap().contains("empty"));
+    }
+
+    #[test]
+    fn fmt_grouping() {
+        assert_eq!(fmt_int(2813.0), "2,813");
+        assert_eq!(fmt_money(259900.0), "$259,900");
+        assert_eq!(fmt_int(-1234.0), "-1,234");
     }
 }

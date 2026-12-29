@@ -13,7 +13,14 @@ export default function ScoreBar({
   return (
     <div className="score-bar">
       <span className="score-bar-label">{label}</span>
-      <span className="score-bar-track">
+      <span
+        className="score-bar-track"
+        role="meter"
+        aria-label={label}
+        aria-valuemin={0}
+        aria-valuemax={max}
+        aria-valuenow={Math.round(value * 10) / 10}
+      >
         <span
           className={`score-bar-fill ${tone}`}
           style={{ width: `${pct}%` }}

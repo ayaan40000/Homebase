@@ -1,71 +1,24 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import scoredData from './data/scored.json'
-import top5Data from './data/top5.json'
-import coverageData from './data/coverage.json'
-import deltaData from './data/delta.json'
-import type { DeltaHistory, Home, TopPick } from './lib/types'
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react'
+import type { Home, TopPick } from './lib/types'
+import { loadBoardData, type BoardData } from './lib/data'
+import { ANCHOR, matchesFilters, sortHomes } from './lib/filter'
 import { emptyAreaNote, median } from './lib/types'
 import PulseHeader, { formatRunDate } from './components/PulseHeader'
 import TopFiveHero from './components/TopFiveHero'
 import ControlDeck, { DEFAULT_FILTERS, type Filters } from './components/ControlDeck'
 import HomeCard, { HomeDetail } from './components/HomeCard'
 import HomeTable from './components/HomeTable'
-import CharterPanel from './components/CharterPanel'
 import AreaBattle from './components/AreaBattle'
-import ChangesView from './components/ChangesView'
-import CoverageView from './components/CoverageView'
+// Secondary views load on first open, not first paint; the scored
+// listings load as their own data chunk (lib/data.ts).
+const CharterPanel = lazy(() => import('./components/CharterPanel'))
+const ChangesView = lazy(() => import('./components/ChangesView'))
+const CoverageView = lazy(() => import('./components/CoverageView'))
 import MethodologyDrawer from './components/MethodologyDrawer'
 
-const homes = (scoredData as unknown as { listings: Home[] }).listings
-const generated = (scoredData as unknown as { generated: string }).generated
-const picks = (top5Data as unknown as { top5: TopPick[] }).top5
-const coverage = coverageData as unknown as { runDate: string; summary: string }
-const deltaHistory = deltaData as unknown as DeltaHistory
-
-const ANCHOR = 301000
 const PAGE_SIZE = 20
 
 type View = 'home' | 'explore' | 'changes' | 'schools' | 'areas' | 'coverage'
-const VIEWS: View[] = ['home', 'explore', 'changes', 'schools', 'areas', 'coverage']
-
-function sortHomes(list: Home[], sort: Filters['sort']): Home[] {
-  const arr = [...list]
-  const by = (fn: (h: Home) => number, dir: 1 | -1 = -1) =>
-    arr.sort((a, b) => dir * (fn(a) - fn(b)))
-  switch (sort) {
-    case 'deal':
-      return by((h) => h.scores.deal_score ?? -1)
-    case 'book':
-      return by((h) => h.bookMatch?.score ?? -1)
-    case 'price-asc':
-      return by((h) => h.price, 1)
-    case 'price-desc':
-      return by((h) => h.price)
-    case 'ppsf':
-      return by((h) => h.ppsf ?? Number.MAX_SAFE_INTEGER, 1)
-    case 'dom':
-      return by((h) => h.dom ?? -1)
-    case 'year':
-      return by((h) => h.year ?? -1)
-    default:
-      return by((h) => h.scores.composite_home_score ?? -1)
-  }
-}
-
-function matchesFilters(h: Home, filters: Filters): boolean {
-  const q = filters.query.trim().toLowerCase()
-  if (filters.areas.length && !filters.areas.includes(h.area)) return false
-  if (q && !`${h.address} ${h.subdivision}`.toLowerCase().includes(q)) return false
-  if (filters.underAnchor && h.price > ANCHOR) return false
-  if (filters.score70 && (h.scores.deal_score ?? 0) < 70 && (h.scores.composite_home_score ?? 0) < 70)
-    return false
-  // "New this run" reads the Phase 1 firstSeen field — a home is new in
-  // the run whose date it was first seen in — not the sticky 'new' flag.
-  if (filters.isNew && h.firstSeen !== generated) return false
-  if (filters.priceCuts && !h.flags.includes('price-cut')) return false
-  if (filters.schools8 && h.scores.school_access_0_10 < 8) return false
-  return true
-}
 
 const QUICK_LABELS: Array<{ key: 'underAnchor' | 'score70' | 'isNew' | 'priceCuts' | 'schools8'; label: string }> = [
   { key: 'underAnchor', label: 'Under $301K anchor' },
@@ -155,6 +108,21 @@ const TABS: Array<{ view: View; label: string; icon: React.ReactNode }> = [
       </svg>
     ),
   },
+  {
+    view: 'coverage',
+    label: 'Coverage',
+    icon: (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M12 21s-6.5-5.4-6.5-10.4a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21z"
+          stroke="currentColor"
+          strokeWidth="1.8"
+          strokeLinejoin="round"
+        />
+        <circle cx="12" cy="10.6" r="2.3" stroke="currentColor" strokeWidth="1.8" />
+      </svg>
+    ),
+  },
 ]
 
 export default function App() {
@@ -164,6 +132,31 @@ export default function App() {
   const [tableMode, setTableMode] = useState(false)
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE)
   const [selected, setSelected] = useState<{ home: Home; pick?: TopPick } | null>(null)
+  const [board, setBoard] = useState<BoardData | null>(null)
+  const [loadError, setLoadError] = useState<string | null>(null)
+  const [loadNonce, setLoadNonce] = useState(0)
+
+  useEffect(() => {
+    let cancelled = false
+    setLoadError(null)
+    loadBoardData()
+      .then((b) => {
+        if (!cancelled) setBoard(b)
+      })
+      .catch((e: unknown) => {
+        if (!cancelled)
+          setLoadError(e instanceof Error ? e.message : 'Board data failed to load.')
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [loadNonce])
+
+  const homes = useMemo(() => board?.homes ?? [], [board])
+  const picks = useMemo(() => board?.picks ?? [], [board])
+  const generated = board?.generated ?? ''
+  const coverage = board?.coverage ?? { runDate: '', summary: '' }
+  const deltaHistory = board?.deltaHistory ?? { generated: '', runs: [] }
 
   const scrollMem = useRef<Record<View, number>>({ home: 0, explore: 0, changes: 0, schools: 0, areas: 0, coverage: 0 })
   const pendingScroll = useRef<number | null>(null)
@@ -182,11 +175,11 @@ export default function App() {
       medianPpsf: median(homes.map((h) => h.ppsf).filter((x): x is number => x != null)),
       medianDom: median(homes.map((h) => h.dom).filter((x): x is number => x != null)),
       underAnchor: under.length,
-      underAnchorPct: (under.length / homes.length) * 100,
+      underAnchorPct: homes.length ? (under.length / homes.length) * 100 : 0,
       topScore: top?.scores.deal_score ?? null,
       topArea: top ? top.area : '',
     }
-  }, [])
+  }, [homes])
 
   const counts = useMemo(() => {
     const c: Record<string, number> = {}
@@ -194,21 +187,21 @@ export default function App() {
       c[h.area] = (c[h.area] ?? 0) + 1
     })
     return c
-  }, [])
+  }, [homes])
 
   const filtered = useMemo(
-    () => sortHomes(homes.filter((h) => matchesFilters(h, filters)), filters.sort),
-    [filters],
+    () => sortHomes(homes.filter((h) => matchesFilters(h, filters, generated)), filters.sort),
+    [homes, filters, generated],
   )
 
   const countFor = useMemo(
-    () => (f: Filters) => homes.filter((h) => matchesFilters(h, f)).length,
-    [],
+    () => (f: Filters) => homes.filter((h) => matchesFilters(h, f, generated)).length,
+    [homes, generated],
   )
 
-  const homesByAddress = useMemo(() => new Map(homes.map((h) => [h.address, h])), [])
-  const homesByUrl = useMemo(() => new Map(homes.map((h) => [h.url, h])), [])
-  const picksByAddress = useMemo(() => new Map(picks.map((p) => [p.address, p])), [])
+  const homesByAddress = useMemo(() => new Map(homes.map((h) => [h.address, h])), [homes])
+  const homesByUrl = useMemo(() => new Map(homes.map((h) => [h.url, h])), [homes])
+  const picksByAddress = useMemo(() => new Map(picks.map((p) => [p.address, p])), [picks])
 
   useEffect(() => {
     if (pendingScroll.current != null) {
@@ -226,27 +219,12 @@ export default function App() {
     }
   }, [selected, drawerOpen])
 
-  const switchView = (next: View, fromHistory = false) => {
+  const switchView = (next: View) => {
     if (next === viewRef.current) return
     scrollMem.current[viewRef.current] = window.scrollY
     pendingScroll.current = scrollMem.current[next] ?? 0
     setView(next)
-    if (!fromHistory && window.location.hash !== `#${next}`) {
-      window.history.pushState(null, '', `#${next}`)
-    }
   }
-
-  // Deep links: #explore, #areas, #coverage … open that view; Back returns.
-  useEffect(() => {
-    const fromHash = () => {
-      const h = window.location.hash.slice(1) as View
-      switchView(VIEWS.includes(h) ? h : 'home', true)
-    }
-    fromHash()
-    window.addEventListener('popstate', fromHash)
-    return () => window.removeEventListener('popstate', fromHash)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
 
   const commitFilters = (f: Filters) => {
     setFilters(f)
@@ -305,31 +283,6 @@ export default function App() {
   const visible = tableMode ? filtered : filtered.slice(0, visibleCount)
   const remaining = filtered.length - visible.length
 
-  const onTableClick = (e: React.MouseEvent) => {
-    if ((e.target as HTMLElement).closest('a')) return
-    const row = (e.target as HTMLElement).closest('tbody tr')
-    if (!row) return
-    const rows = Array.from(row.parentElement?.children ?? [])
-    const idx = rows.indexOf(row)
-    const home = filtered[idx]
-    if (home) {
-      triggerRef.current = row as HTMLElement
-      setSelected({ home, pick: picksByAddress.get(home.address) })
-    }
-  }
-
-  // Areas ⇄ Coverage audit: one tab, two sections (bottom bar stays at 5 tabs).
-  const areasSwitch = (
-    <div className="seg-switch" role="group" aria-label="Areas sections">
-      <button type="button" aria-pressed={view === 'areas'} onClick={() => switchView('areas')}>
-        Area scores
-      </button>
-      <button type="button" aria-pressed={view === 'coverage'} onClick={() => switchView('coverage')}>
-        Coverage audit
-      </button>
-    </div>
-  )
-
   return (
     <div className="app">
       <nav className="shell-nav" aria-label="Primary">
@@ -342,8 +295,8 @@ export default function App() {
               key={t.view}
               type="button"
               className="tab-btn"
-              aria-current={view === t.view || (t.view === 'areas' && view === 'coverage') ? 'page' : undefined}
-              data-active={view === t.view || (t.view === 'areas' && view === 'coverage')}
+              aria-current={view === t.view ? 'page' : undefined}
+              data-active={view === t.view}
               onClick={() => switchView(t.view)}
             >
               {t.icon}
@@ -353,8 +306,29 @@ export default function App() {
         </div>
       </nav>
 
-      <main>
-        {view === 'home' && (
+      <main aria-busy={!board && !loadError}>
+        {!board && !loadError && (
+          <div className="view">
+            <p className="areas-intro" role="status">
+              Loading scored homes…
+            </p>
+          </div>
+        )}
+        {loadError && (
+          <div className="view">
+            <div className="empty-state" role="alert">
+              <p>Board data could not be loaded. {loadError}</p>
+              <button
+                type="button"
+                className="btn-primary empty-reset"
+                onClick={() => setLoadNonce((n) => n + 1)}
+              >
+                Retry
+              </button>
+            </div>
+          </div>
+        )}
+        {board && view === 'home' && (
           <div className="view view-home">
             <PulseHeader kpis={kpis} generated={generated} onMethodology={() => setDrawerOpen(true)} />
             <TopFiveHero
@@ -385,7 +359,7 @@ export default function App() {
           </div>
         )}
 
-        {view === 'explore' && (
+        {board && view === 'explore' && (
           <div className="view view-explore">
             <ControlDeck
               filters={filters}
@@ -423,9 +397,7 @@ export default function App() {
                   </button>
                 </div>
               ) : tableMode ? (
-                <div onClick={onTableClick}>
-                  <HomeTable homes={filtered} />
-                </div>
+                <HomeTable homes={filtered} onOpen={(home) => openDetail(home)} />
               ) : (
                 <>
                   <div className="card-stack">
@@ -454,32 +426,36 @@ export default function App() {
           </div>
         )}
 
-        {view === 'changes' && (
+        {board && view === 'changes' && (
           <div className="view view-changes">
+            <Suspense fallback={<p className="areas-intro">Loading changes…</p>}>
             <ChangesView
               history={deltaHistory}
               homesByUrl={homesByUrl}
               onOpen={(home) => openDetail(home)}
             />
+            </Suspense>
           </div>
         )}
 
-        {view === 'coverage' && (
+        {board && view === 'coverage' && (
           <div className="view view-coverage">
-            {areasSwitch}
-            <CoverageView />
+            <Suspense fallback={<p className="areas-intro">Loading coverage…</p>}>
+              <CoverageView />
+            </Suspense>
           </div>
         )}
 
-        {view === 'schools' && (
+        {board && view === 'schools' && (
           <div className="view view-schools">
-            <CharterPanel />
+            <Suspense fallback={<p className="areas-intro">Loading schools…</p>}>
+              <CharterPanel />
+            </Suspense>
           </div>
         )}
 
-        {view === 'areas' && (
+        {board && view === 'areas' && (
           <div className="view view-areas">
-            {areasSwitch}
             <header className="view-header">
               <h2 className="view-title">Areas</h2>
               <span className="view-header-meta mono">Book scores · Ch 20B</span>

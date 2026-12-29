@@ -18,8 +18,27 @@ Defaults: prev = data/listings.json.prev (written by sync_data.py before
           hidden_files/delta-latest.json.
 """
 import json
+import os
 import sys
+import tempfile
 from pathlib import Path
+
+
+def atomic_write_text(path: Path, text: str) -> None:
+    """Write via temp file + rename so a crash mid-write cannot leave a
+    truncated JSON file where the publish guard will read it."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=str(path.parent), prefix=path.name + ".")
+    try:
+        with os.fdopen(fd, "w") as f:
+            f.write(text)
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 REPO = Path(__file__).resolve().parent.parent
 GOAL_HIDDEN = Path.home() / (
@@ -27,9 +46,23 @@ GOAL_HIDDEN = Path.home() / (
 )
 
 
+def _by_url(payload: dict, label: str) -> dict:
+    by = {}
+    for listing in payload.get("listings", []):
+        url = listing.get("url") if isinstance(listing, dict) else None
+        if not url:
+            raise ValueError(f"{label} listing without a url: {listing!r:.120}")
+        if url in by:
+            # A dict comprehension would silently collapse the duplicate
+            # and the delta would reconcile to the wrong count.
+            raise ValueError(f"duplicate url in {label}: {url}")
+        by[url] = listing
+    return by
+
+
 def compute_delta(prev: dict, new: dict, generated: str) -> dict:
-    prev_by = {l["url"]: l for l in prev.get("listings", [])}
-    new_by = {l["url"]: l for l in new.get("listings", [])}
+    prev_by = _by_url(prev, "prev")
+    new_by = _by_url(new, "new")
     added = [
         {"address": l["address"], "url": url, "price": l["price"]}
         for url, l in new_by.items() if url not in prev_by
@@ -48,7 +81,8 @@ def compute_delta(prev: dict, new: dict, generated: str) -> dict:
                 "address": l["address"], "url": url,
                 "from": p["price"], "to": l["price"],
                 "change": l["price"] - p["price"],
-                "pct": round((l["price"] - p["price"]) / p["price"] * 100, 2),
+                "pct": (round((l["price"] - p["price"]) / p["price"] * 100, 2)
+                        if p["price"] else 0.0),
             })
         # status is only comparable when both sides carry the field
         if p.get("status") is not None and l.get("status") is not None \
@@ -57,6 +91,10 @@ def compute_delta(prev: dict, new: dict, generated: str) -> dict:
                 "address": l["address"], "url": url,
                 "from": p["status"], "to": l["status"],
             })
+    # Deterministic order (address, then url) so re-running a sync on the
+    # same inputs produces byte-identical delta/history files.
+    for rows in (added, removed, price_changed, status_changed):
+        rows.sort(key=lambda r: (r["address"], r["url"]))
     return {
         "generated": generated,
         "previousCount": len(prev_by),
@@ -81,18 +119,23 @@ def update_history(delta: dict, history_path: Path, app_copy_path: Path,
     """
     runs = []
     if history_path.exists():
+        # A corrupt history must stop the sync, not silently erase the
+        # last 12 runs the app renders.
         try:
             runs = json.loads(history_path.read_text()).get("runs", [])
-        except (ValueError, AttributeError):
-            runs = []
+        except (ValueError, AttributeError) as e:
+            raise ValueError(
+                f"delta history {history_path} is corrupt ({e}); "
+                "refusing to overwrite it") from e
+        if not isinstance(runs, list):
+            raise ValueError(f"delta history {history_path} has no runs list")
     runs = [r for r in runs if r.get("generated") != delta.get("generated")]
     runs.insert(0, delta)
     runs = runs[:cap]
     payload = {"generated": runs[0].get("generated", ""), "runs": runs}
     text = json.dumps(payload, indent=1)
-    history_path.write_text(text)
-    app_copy_path.parent.mkdir(parents=True, exist_ok=True)
-    app_copy_path.write_text(text)
+    atomic_write_text(history_path, text)
+    atomic_write_text(app_copy_path, text)
     return len(runs)
 
 
@@ -108,7 +151,7 @@ def main() -> int:
     new = json.loads(new_path.read_text())
     delta = compute_delta(prev, new, new.get("generated", ""))
     text = json.dumps(delta, indent=1)
-    out_path.write_text(text)
+    atomic_write_text(out_path, text)
     try:
         extra.write_text(text)
     except OSError:

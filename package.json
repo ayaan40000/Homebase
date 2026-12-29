@@ -16,7 +16,12 @@
     "prebuild": "node tools/make-icons.mjs",
     "build": "tsc -b && vite build",
     "dev": "vite",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test:tools": "python3 -m unittest discover -s tools",
+    "test:scorer": "PATH=\"$HOME/.cargo/bin:$PATH\" cargo test --release --manifest-path scorer/Cargo.toml",
+    "test": "npm run test:tools && npm run test:unit && npm run test:scorer && npm run typecheck",
+    "test:unit": "node --test tools/test_frontend.mjs"
   },
   "type": "module",
   "version": "1.0.0"

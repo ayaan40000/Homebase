@@ -1,5 +1,57 @@
 # Changelog
 
+## 2026-12-29 — Code audit, pipeline hardening, scripted coverage (local, unpublished)
+
+Full review/audit pass; nothing published from this entry yet — it ships
+with the next Wednesday bulk push (README+CHANGELOG in the same push).
+
+- **Scripted coverage regeneration:** `lean.py publish-prep --apply-coverage
+  --source NAME='<actuals>' …` (lean-weekly helper) derives runDate,
+  listings, domFilled and floodFilled from the listings and writes both
+  coverage copies atomically. Source actuals are never invented: stale
+  coverage without supplied actuals is refused, not re-dated. Publish-prep
+  now also verifies dom/flood counts, not just date+count.
+- **Stale scored data found and repaired locally:** `src/data/scored.json`
+  was Oct 25 / 128 homes and `data/scored.json` Nov 25 against Dec 27 /
+  252 listings, so local builds bundled wrong data (CI regenerates in the
+  runner, so the live site was unaffected). Both regenerated locally;
+  `tools/check_consistency.py` now fails on stale scored copies, stale
+  coverage counts, delta/top5 date drift, duplicate URLs, and checks
+  Top 5 by URL instead of address. Scored files stay out of the bulk push.
+- **Pipeline hardening:** sync preflights validation/privacy/delta/history
+  before overwriting anything; all pipeline writes are atomic
+  (temp+rename); duplicate listing URLs and corrupt delta-history are
+  hard errors instead of silent collapse/erasure; delta rows sort
+  deterministically.
+- **Scorer hardening + first tests:** missing flag values error instead of
+  silently defaulting; weights and listing inputs validated (positive
+  price/sqft, DOM ≥ 0, flood 1–10, duplicate URLs) so bad data cannot
+  emit NaN/null ratios; HOA parsing takes the first amount with its own
+  period ("$39/mo, $500/yr" no longer reads as $39,500 or $3.25/mo);
+  zero-rate/zero-loan payment and tax/loan floors handled; HOA estimate
+  note only claims "not shown" when it actually was not. Scores and
+  Top 5 unchanged on current data (verified byte-level except the HOA
+  note text on 118 listings).
+- **App:** Changes/Coverage/Charter views lazy-load on first open instead
+  of first paint. `npm test` now runs pipeline tests (10), scorer tests
+  (5) and typecheck; lean coverage tests (7) live with the helper.
+- **Round 2 (same day): bundle, validation, accessibility.** Scored
+  listings + delta history load as their own data chunk after first
+  paint (main chunk 1,055kB → 53kB, vendor 222kB cached across
+  publishes, data 823kB/gzip 62kB) with a loading state and a readable
+  retryable error state; all board JSON is runtime-validated
+  (`src/lib/validate.ts`) so a malformed publish cannot blank the page.
+  Filter/sort logic extracted to `src/lib/filter.ts` with unit tests
+  (`npm run test:unit`, 6 tests, no new deps). Table rows are now
+  keyboard-operable (address button + labelled external link, scoped
+  headers, caption); all three dialogs trap Tab and restore focus;
+  methodology drawer takes initial focus; score bars expose
+  `role="meter"`. Scorer: area-config validation (access ranges,
+  tax/rent/insurance floors, school ≤ total tax), listing validation
+  (ppsf/beds/baths/year/address), atomic scored.json write, Book Match
+  note wording fixed below-band/below-tier edges (scores unchanged on
+  current data: 0 score diffs, 1 note diff). Scorer tests 5 → 8.
+
 ## 2026-12-27 — Sunday scan published same day (owner-approved exception)
 
 Owner approved publishing the Dec 27, 2026 Sunday scan immediately instead of

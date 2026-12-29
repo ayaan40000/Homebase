@@ -1,6 +1,6 @@
 {
  "disclaimer": "Online screen only. Tax \u22642.30%, full flood protocol, campus verification, and inspection still required before touring. DOM mixes Redfin/HAR days-on-market with Zillow days-on-Zillow. Inspector: Liju Varghese, Calv's Inspection Services LLC, TREC #27107-PI, 832-812-9675.",
- "generated": "2026-12-09",
+ "generated": "2026-12-23",
  "listings": [
   {
    "url": "https://www.zillow.com/homedetails/1027-Sweet-Pine-Dr-Katy-TX-77450/121105281_zpid/",
@@ -13,7 +13,7 @@
    "baths": 2.0,
    "sqft": 1026,
    "year": 2012,
-   "dom": 36,
+   "dom": 78,
    "hoa": "\u2014",
    "schools": "Katy ISD",
    "flood": null,
@@ -24,7 +24,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -43,7 +43,7 @@
    "baths": 2.0,
    "sqft": 1259,
    "year": 2019,
-   "dom": 94,
+   "dom": 137,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -54,78 +54,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 255000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/8135-vacek-meadows-loop-richmond-tx-77469/16088212",
-   "address": "8135 Vacek Meadows Loop, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Vacek Country Meadows Sec 2",
-   "price": 255000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1342,
-   "year": 2022,
-   "dom": 116,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "stale"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 190,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 255000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/1735-brownwood-ridge-ct-richmond-tx-77469/14922494",
-   "address": "1735 Brownwood Ridge Ct, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Sunset Crossing Sec 1",
-   "price": 260000,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 1820,
-   "year": 2020,
-   "dom": 27,
-   "hoa": "$5/mo",
-   "schools": "Smith Elem, Lamar Jr High, Lamar Cons High",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Price reduction per HAR",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 143,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 260000
     }
    ]
   },
@@ -140,7 +73,7 @@
    "baths": 2.0,
    "sqft": 1636,
    "year": 2022,
-   "dom": null,
+   "dom": 45,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -156,7 +89,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -179,7 +112,7 @@
    "baths": 2.0,
    "sqft": 1664,
    "year": 2018,
-   "dom": 89,
+   "dom": 115,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -192,7 +125,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -211,7 +144,7 @@
    "baths": 2.0,
    "sqft": 1794,
    "year": 2016,
-   "dom": 22,
+   "dom": 53,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -227,43 +160,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 269000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/4918-alder-bend-ln-richmond-tx-77469/2516440",
-   "address": "4918 Alder Bend Ln, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Sunrise Meadow",
-   "price": 270000,
-   "beds": 5,
-   "baths": 2.5,
-   "sqft": 2679,
-   "year": 2012,
-   "dom": 127,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 101,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 270000
     }
    ]
   },
@@ -278,7 +179,7 @@
    "baths": 2.0,
    "sqft": 1880,
    "year": 2007,
-   "dom": 151,
+   "dom": 36,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -287,14 +188,15 @@
    ],
    "highlights": [
     "Cut $29,000 (8/31)",
-    "Cut to $259,000 (Nov 15; was $270,000)"
+    "Cut to $259,000 (Nov 15; was $270,000)",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 138,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -303,47 +205,6 @@
     {
      "date": "2026-11-15",
      "price": 259000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/5839-madison-trail-dr-richmond-tx-77469/17547671",
-   "address": "5839 Madison Trail Drive, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Brentwood Farms",
-   "price": 254230,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1450,
-   "year": 2026,
-   "dom": 109,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Seller may contribute",
-    "New construction",
-    "Price increased to $274,370 (was $272,370) on 2026-10-18 scan",
-    "Cut $20,140 (Nov 11)"
-   ],
-   "inspector": "Thin record \u2014 verify details before touring.",
-   "ppsf": 175,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 274370
-    },
-    {
-     "date": "2026-11-11",
-     "price": 254230
     }
    ]
   },
@@ -358,7 +219,7 @@
    "baths": 2.0,
    "sqft": 1450,
    "year": 2026,
-   "dom": 16,
+   "dom": 102,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -368,14 +229,15 @@
    "highlights": [
     "New construction",
     "Price increased to $274,370 (was $272,370) on 2026-10-18 scan",
-    "Cut $20,000 (Nov 11)"
+    "Cut $20,000 (Nov 11)",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 175,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -393,12 +255,12 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Still Creek Ranch",
-   "price": 269990,
+   "price": 261990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1627,
    "year": 2026,
-   "dom": null,
+   "dom": 85,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -408,18 +270,28 @@
    "highlights": [
     "Cut $3,000 (9/25)",
     "New construction",
-    "Now $269,990 (Redfin, Oct 25)"
+    "Now $269,990 (Redfin, Oct 25)",
+    "Cut $3,000 (Dec 16)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 166,
+   "ppsf": 161,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 269990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 266990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 261990
     }
    ]
   },
@@ -434,7 +306,7 @@
    "baths": 2.0,
    "sqft": 1513,
    "year": 2008,
-   "dom": 46,
+   "dom": 85,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": 6,
@@ -456,7 +328,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-27",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -483,7 +355,7 @@
    "baths": 2.0,
    "sqft": 1355,
    "year": 2026,
-   "dom": null,
+   "dom": 72,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -496,7 +368,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -515,7 +387,7 @@
    "baths": 2.0,
    "sqft": 1473,
    "year": 2021,
-   "dom": 87,
+   "dom": 130,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -530,7 +402,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -553,7 +425,7 @@
    "baths": 2.0,
    "sqft": 1597,
    "year": 2020,
-   "dom": 121,
+   "dom": 164,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -564,39 +436,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 280000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/1814-welsh-canyon-ct-richmond-tx-77469/14741128",
-   "address": "1814 Welsh Canyon Ct, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Sunset Crossing Sec 2",
-   "price": 280000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1518,
-   "year": 2019,
-   "dom": 184,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 184,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -615,7 +455,7 @@
    "baths": 2.5,
    "sqft": 2166,
    "year": 2016,
-   "dom": 88,
+   "dom": 131,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -630,7 +470,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -644,12 +484,12 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "\u2014",
-   "price": 281000,
+   "price": 278000,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1789,
    "year": 2007,
-   "dom": null,
+   "dom": 145,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -661,11 +501,11 @@
     "Cut $3,000 (Nov 7)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 157,
+   "ppsf": 155,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -674,6 +514,10 @@
     {
      "date": "2026-11-07",
      "price": 281000
+    },
+    {
+     "date": "2026-12-13",
+     "price": 278000
     }
    ]
   },
@@ -688,7 +532,7 @@
    "baths": 2.0,
    "sqft": 1780,
    "year": 2013,
-   "dom": 50,
+   "dom": 57,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -705,7 +549,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -724,7 +568,7 @@
    "baths": 2.5,
    "sqft": 1331,
    "year": 2024,
-   "dom": 59,
+   "dom": 63,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -741,7 +585,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -760,7 +604,7 @@
    "baths": 2.5,
    "sqft": 2145,
    "year": 2017,
-   "dom": 231,
+   "dom": 274,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -771,7 +615,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -790,7 +634,7 @@
    "baths": 2.0,
    "sqft": 1797,
    "year": 2006,
-   "dom": 87,
+   "dom": 74,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -804,7 +648,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -823,7 +667,7 @@
    "baths": 2.0,
    "sqft": 1494,
    "year": 2020,
-   "dom": 314,
+   "dom": 47,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -837,7 +681,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -873,7 +717,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -892,7 +736,7 @@
    "baths": 2.5,
    "sqft": 1941,
    "year": 2022,
-   "dom": 131,
+   "dom": 215,
    "hoa": "$30/mo",
    "schools": "Needville Elem (A), Needville Jr High (A), Needville High (B)",
    "flood": null,
@@ -908,7 +752,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -927,7 +771,7 @@
    "baths": 2.0,
    "sqft": 1538,
    "year": 2020,
-   "dom": 35,
+   "dom": 118,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -942,7 +786,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -961,7 +805,7 @@
    "baths": 2.0,
    "sqft": 1807,
    "year": 2024,
-   "dom": 252,
+   "dom": 296,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -977,46 +821,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 289500
-    }
-   ]
-  },
-  {
-   "url": "https://www.zillow.com/homedetails/18151-Sorrell-Oaks-Cir-Richmond-TX-77407/72060810_zpid/",
-   "address": "18151 Sorrell Oaks Cir, Richmond 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "\u2014",
-   "price": 295000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1619,
-   "year": 2006,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Price reduction per HAR (Oct 25)",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 182,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 295000
     }
    ]
   },
@@ -1031,7 +840,7 @@
    "baths": 2.0,
    "sqft": 1565,
    "year": 2021,
-   "dom": 29,
+   "dom": 72,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1044,7 +853,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1080,45 +889,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 285000
-    }
-   ]
-  },
-  {
-   "url": "https://www.zillow.com/homedetails/7402-Compass-Rose-Dr-Richmond-TX-77407/72056741_zpid/",
-   "address": "7402 Compass Rose Dr, Richmond 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "\u2014",
-   "price": 299900,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 2231,
-   "year": 2007,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Cut $19,100 (9/11)"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 134,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 299900
     }
    ]
   },
@@ -1133,7 +908,7 @@
    "baths": 2.0,
    "sqft": 1834,
    "year": 2023,
-   "dom": null,
+   "dom": 96,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1151,7 +926,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1174,7 +949,7 @@
    "baths": 2.0,
    "sqft": 1710,
    "year": 2006,
-   "dom": 53,
+   "dom": 39,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1183,14 +958,15 @@
    ],
    "highlights": [
     "Cut $5,010 (9/14)",
-    "Cut $5,990 (11/12) \u2014 now $294,000"
+    "Cut $5,990 (11/12) \u2014 now $294,000",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 169,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1217,7 +993,7 @@
    "baths": 2.0,
    "sqft": 1807,
    "year": 2024,
-   "dom": 38,
+   "dom": 81,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1232,7 +1008,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1251,7 +1027,7 @@
    "baths": 2.5,
    "sqft": 2162,
    "year": 2020,
-   "dom": 144,
+   "dom": 187,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1267,7 +1043,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1286,7 +1062,7 @@
    "baths": null,
    "sqft": 1500,
    "year": null,
-   "dom": 163,
+   "dom": 173,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": 10,
@@ -1303,85 +1079,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 299000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/7626-ramsgate-cliff-ln-richmond-tx-77407/15373251",
-   "address": "7626 Ramsgate Cliff Ln, Richmond, TX 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Price Reduction",
-   "price": 279000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1325,
-   "year": 2021,
-   "dom": 16,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Price reduction per HAR",
-    "Built 2021; builder not shown",
-    "Now $279,000 (Redfin, Oct 25)"
-   ],
-   "inspector": "Thin record \u2014 verify details before touring.",
-   "ppsf": 211,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 279000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/5650-pleasant-falls-dr-richmond-tx-77407/14779485",
-   "address": "5650 Pleasant Falls Dr, Richmond, TX 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Open house",
-   "price": 298000,
-   "beds": 3,
-   "baths": null,
-   "sqft": 1631,
-   "year": 2019,
-   "dom": 77,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
-   "flood": null,
-   "flags": [
-    "price-cut",
-    "incomplete"
-   ],
-   "highlights": [
-    "Price reduction per HAR",
-    "Open house",
-    "Built 2019; builder not shown",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Thin record \u2014 verify details before touring.",
-   "ppsf": 183,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 298000
     }
    ]
   },
@@ -1391,32 +1093,35 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Still Creek Ranch",
-   "price": 270990,
+   "price": 260990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1819,
    "year": 2026,
-   "dom": 29,
+   "dom": 67,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
    "flags": [
     "new",
-    "incomplete"
+    "incomplete",
+    "price-cut"
    ],
    "highlights": [
     "New construction",
     "Built 2026 by Lennar",
     "Cut $3,001 (Oct 28)",
     "Cut $5,000 (Nov 7)",
-    "Price increased to $270,990 (was $260,990) on 2026-11-18"
+    "Price increased to $270,990 (was $260,990) on 2026-11-18",
+    "Cut $5,000 (Dec 16)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Thin record \u2014 verify details before touring.",
-   "ppsf": 149,
+   "ppsf": 143,
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1429,6 +1134,14 @@
     {
      "date": "2026-11-18",
      "price": 270990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 265990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 260990
     }
    ]
   },
@@ -1443,7 +1156,7 @@
    "baths": 2.0,
    "sqft": 1970,
    "year": 2026,
-   "dom": 31,
+   "dom": 50,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1464,7 +1177,7 @@
    "builder": "Lennar",
    "status": "under-contract",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1487,7 +1200,7 @@
    "baths": null,
    "sqft": 2178,
    "year": 2006,
-   "dom": 81,
+   "dom": 92,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1507,7 +1220,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1534,7 +1247,7 @@
    "baths": null,
    "sqft": 1998,
    "year": 2017,
-   "dom": 100,
+   "dom": 19,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1552,7 +1265,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1571,7 +1284,7 @@
    "baths": null,
    "sqft": 1880,
    "year": 2009,
-   "dom": 24,
+   "dom": 67,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1585,7 +1298,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1604,7 +1317,7 @@
    "baths": 3.0,
    "sqft": 2233,
    "year": 2026,
-   "dom": 24,
+   "dom": 62,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1615,14 +1328,15 @@
    "highlights": [
     "New construction",
     "Just Listed",
-    "Price cut per Redfin (Oct 25)"
+    "Price cut per Redfin (Oct 25)",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 120,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1641,7 +1355,7 @@
    "baths": 2.0,
    "sqft": 2160,
    "year": 2020,
-   "dom": 44,
+   "dom": 108,
    "hoa": "\u2014",
    "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
    "flood": null,
@@ -1659,47 +1373,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 299900
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/10031-lilac-croft-ln-richmond-tx-77406/14843192",
-   "address": "10031 Lilac Croft Ln, Richmond 77406",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Creekside Ranch Sec 12",
-   "price": 289900,
-   "beds": null,
-   "baths": 2.5,
-   "sqft": 1982,
-   "year": 2020,
-   "dom": 89,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD / Fort Bend ISD / Needville ISD (verify by subdivision)",
-   "flood": null,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "highlights": [
-    "Price reduction per HAR",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 146,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 289900
     }
    ]
   },
@@ -1714,7 +1392,7 @@
    "baths": 2.5,
    "sqft": 2239,
    "year": 2020,
-   "dom": 12,
+   "dom": 56,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1729,7 +1407,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1748,7 +1426,7 @@
    "baths": 2,
    "sqft": 1909,
    "year": 2020,
-   "dom": 5,
+   "dom": 62,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1763,7 +1441,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1782,7 +1460,7 @@
    "baths": 2,
    "sqft": 1814,
    "year": 2024,
-   "dom": 42,
+   "dom": 53,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1799,7 +1477,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1816,40 +1494,6 @@
    ]
   },
   {
-   "url": "https://www.har.com/homedetail/19914-nandina-knl-richmond-tx-77407/7990325",
-   "address": "19914 Nandina Knl, Richmond, TX 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Waterview Estates Sec 2",
-   "price": 299999,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2122,
-   "year": 2009,
-   "dom": 14,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "Carrier HVAC noted on Redfin card"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 141,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 299999
-    }
-   ]
-  },
-  {
    "url": "https://www.har.com/homedetail/18306-arcola-bay-ln-richmond-tx-77407/14770960",
    "address": "18306 Arcola Bay Ln, Richmond, TX 77407",
    "area": "Richmond",
@@ -1860,7 +1504,7 @@
    "baths": 2,
    "sqft": 1421,
    "year": 2019,
-   "dom": 15,
+   "dom": 20,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1876,7 +1520,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1899,7 +1543,7 @@
    "baths": 2,
    "sqft": 1320,
    "year": 2021,
-   "dom": 18,
+   "dom": 62,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -1912,7 +1556,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1931,7 +1575,7 @@
    "baths": 2,
    "sqft": 2110,
    "year": 2006,
-   "dom": 47,
+   "dom": 61,
    "hoa": "$300/yr",
    "schools": "\u2014",
    "flood": null,
@@ -1947,48 +1591,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 259900
-    }
-   ]
-  },
-  {
-   "url": "https://www.redfin.com/TX/Richmond/5523-Twilight-Thicket-Ln-77469/home/204763448",
-   "address": "5523 Twilight Thicket Ln, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Still Creek Ranch",
-   "price": 265990,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1819,
-   "year": 2026,
-   "dom": 13,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "highlights": [
-    "New construction",
-    "Cut $3,000 (Nov 1)",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 146,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 265990
     }
    ]
   },
@@ -2003,7 +1610,7 @@
    "baths": 3,
    "sqft": 3028,
    "year": 2023,
-   "dom": 66,
+   "dom": 112,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2016,54 +1623,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 290000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/5807-cherry-meadows-st-rosenberg-tx-77469/17661750",
-   "address": "5807 Cherry Meadows St, Rosenberg 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Evergreen",
-   "price": 294990,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1574,
-   "year": 2026,
-   "dom": 67,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "highlights": [
-    "New construction",
-    "Open house",
-    "Price reduction per HAR",
-    "Cut $5,000 (Nov 11)",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 187,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 299990
-    },
-    {
-     "date": "2026-11-11",
-     "price": 294990
     }
    ]
   },
@@ -2078,7 +1642,7 @@
    "baths": 2,
    "sqft": 1642,
    "year": 2026,
-   "dom": 4,
+   "dom": 6,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2099,7 +1663,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2126,7 +1690,7 @@
    "baths": 2,
    "sqft": 1743,
    "year": 2018,
-   "dom": 100,
+   "dom": 143,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2142,7 +1706,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2156,31 +1720,42 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Still Creek Ranch",
-   "price": 290990,
+   "price": 280990,
    "beds": 3,
    "baths": 2,
    "sqft": 1970,
    "year": 2026,
-   "dom": 18,
+   "dom": 65,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction"
+    "New construction",
+    "Cut $5,000 (Dec 16)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 148,
+   "ppsf": 143,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 290990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 285990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 280990
     }
    ]
   },
@@ -2190,12 +1765,12 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Evergreen",
-   "price": 289990,
+   "price": 299990,
    "beds": 3,
    "baths": 2,
    "sqft": 1574,
    "year": 2026,
-   "dom": 82,
+   "dom": 84,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2205,15 +1780,14 @@
    "highlights": [
     "New construction",
     "Seller may contribute",
-    "Cut $10,000 (Nov 18)",
-    "Under Contract \u2014 verify status"
+    "Cut $10,000 (Nov 18)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 184,
+   "ppsf": 191,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2222,6 +1796,10 @@
     {
      "date": "2026-11-18",
      "price": 289990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 299990
     }
    ]
   },
@@ -2236,7 +1814,7 @@
    "baths": 2,
    "sqft": 1610,
    "year": 2026,
-   "dom": 7,
+   "dom": 24,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2255,7 +1833,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2282,7 +1860,7 @@
    "baths": 2,
    "sqft": 1512,
    "year": 2026,
-   "dom": 67,
+   "dom": 76,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2298,7 +1876,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2317,7 +1895,7 @@
    "baths": 2,
    "sqft": 1680,
    "year": 2021,
-   "dom": 5,
+   "dom": 54,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2328,84 +1906,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 295000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/7502-monarch-forest-ln-rosenberg-tx-77469/15548566",
-   "address": "7502 Monarch Forest Ln, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Walnut Creek Sec 24",
-   "price": 290000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 2039,
-   "year": 2021,
-   "dom": 4,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [],
-   "highlights": [
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 142,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 290000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/8334-vacek-crossing-way-richmond-tx-77469/17061290",
-   "address": "8334 Vacek Crossing Way, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Vacek Pointe",
-   "price": 288000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1412,
-   "year": 2026,
-   "dom": 58,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction",
-    "Price reduction per HAR",
-    "Price increased to $288,000 (was $274,990) on 2026-11-11",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 204,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 274990
-    },
-    {
-     "date": "2026-11-11",
-     "price": 288000
     }
    ]
   },
@@ -2420,7 +1925,7 @@
    "baths": 3.0,
    "sqft": 2637,
    "year": 2026,
-   "dom": 1,
+   "dom": 43,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2436,7 +1941,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -2450,101 +1955,43 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Still Creek Ranch",
-   "price": 292990,
+   "price": 282990,
    "beds": 4,
    "baths": 2.0,
    "sqft": 1922,
    "year": 2026,
-   "dom": null,
+   "dom": 39,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction",
-    "Built by Lennar (year not shown)"
+    "Built by Lennar (year not shown)",
+    "Cut $5,000 (Dec 16)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 152,
+   "ppsf": 147,
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 292990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/7526-tipton-meadow-way-richmond-tx-77469/17349163",
-   "address": "7526 Tipton Meadow Way, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Vacek Country Meadows",
-   "price": 254900,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1116,
-   "year": 2025,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2025",
-    "Seller may contribute"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 228,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-15",
-     "price": 254900
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/8422-green-paseo-pl-rosenberg-tx-77469/13719988",
-   "address": "8422 Green Paseo Pl, Rosenberg 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Summer Lakes Sec 9",
-   "price": 289900,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1561,
-   "year": 2017,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "Built 2017"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 186,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+     "date": "2026-12-16",
+     "price": 287990
+    },
     {
-     "date": "2026-11-15",
-     "price": 289900
+     "date": "2026-12-23",
+     "price": 282990
     }
    ]
   },
@@ -2559,7 +2006,7 @@
    "baths": 2.0,
    "sqft": 1711,
    "year": 2015,
-   "dom": 6,
+   "dom": 41,
    "hoa": "$625/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2576,7 +2023,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2595,7 +2042,7 @@
    "baths": 2.0,
    "sqft": 1506,
    "year": 2026,
-   "dom": 18,
+   "dom": 53,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2606,14 +2053,15 @@
    "highlights": [
     "New construction, built 2026",
     "Price reduction; Seller may contribute",
-    "Listed ~18 days ago"
+    "Listed ~18 days ago",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 182,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2632,7 +2080,7 @@
    "baths": 2.0,
    "sqft": 1450,
    "year": 2026,
-   "dom": 18,
+   "dom": 53,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -2650,7 +2098,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2664,33 +2112,39 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Vacek Country Meadows Sec 2",
-   "price": 299000,
+   "price": 289000,
    "beds": 5,
    "baths": 2.5,
    "sqft": 2608,
    "year": 2021,
-   "dom": 1,
+   "dom": 36,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "Just listed",
     "Tax rate 1.9453",
-    "HOA mandatory, no fee amount listed"
+    "HOA mandatory, no fee amount listed",
+    "Cut $10,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 115,
+   "ppsf": 111,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 299000
+    },
+    {
+     "date": "2026-12-20",
+     "price": 289000
     }
    ]
   },
@@ -2705,7 +2159,7 @@
    "baths": 2.0,
    "sqft": 1591,
    "year": 2020,
-   "dom": 3,
+   "dom": 38,
    "hoa": "None",
    "schools": "\u2014",
    "flood": null,
@@ -2721,7 +2175,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2740,7 +2194,7 @@
    "baths": 2.0,
    "sqft": 1715,
    "year": 2020,
-   "dom": 3,
+   "dom": 38,
    "hoa": "$800/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2757,7 +2211,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2771,32 +2225,38 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Deer Run Meadows",
-   "price": 275000,
+   "price": 260000,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1652,
    "year": 2021,
-   "dom": 1,
+   "dom": 35,
    "hoa": "$660/yr",
    "schools": "\u2014",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "Just listed",
-    "Listed Nov 15"
+    "Listed Nov 15",
+    "Cut $15,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 166,
+   "ppsf": 157,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 275000
+    },
+    {
+     "date": "2026-12-20",
+     "price": 260000
     }
    ]
   },
@@ -2811,7 +2271,7 @@
    "baths": 2.0,
    "sqft": 1608,
    "year": 2021,
-   "dom": 3,
+   "dom": 38,
    "hoa": "$1,020/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2828,7 +2288,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2847,7 +2307,7 @@
    "baths": 2.0,
    "sqft": 1675,
    "year": 2026,
-   "dom": 9,
+   "dom": 36,
    "hoa": "$800/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2859,14 +2319,15 @@
     "New construction, built 2026",
     "Price reduction",
     "Open house Sun Nov 15, 12-3 PM",
-    "Tax rate 2.263"
+    "Tax rate 2.263",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 178,
    "builder": "KB Home",
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2889,7 +2350,7 @@
    "baths": 2.0,
    "sqft": 1786,
    "year": 2024,
-   "dom": 52,
+   "dom": 87,
    "hoa": "$825/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2907,7 +2368,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2926,7 +2387,7 @@
    "baths": 2.0,
    "sqft": 1699,
    "year": 2006,
-   "dom": 1,
+   "dom": 36,
    "hoa": "$680/yr",
    "schools": "\u2014",
    "flood": null,
@@ -2943,7 +2404,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2958,7 +2419,7 @@
    "baths": 3,
    "beds": 5,
    "builder": "Lennar",
-   "dom": null,
+   "dom": 30,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -2971,7 +2432,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 118,
    "price": 266990,
    "priceHistory": [
@@ -2994,7 +2455,7 @@
    "baths": 3,
    "beds": 5,
    "builder": "Lennar",
-   "dom": null,
+   "dom": 30,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3007,7 +2468,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 121,
    "price": 272990,
    "priceHistory": [
@@ -3030,7 +2491,7 @@
    "baths": 4,
    "beds": 5,
    "builder": "Lennar",
-   "dom": null,
+   "dom": 51,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3043,7 +2504,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 103,
    "price": 288990,
    "priceHistory": [
@@ -3066,7 +2527,7 @@
    "baths": 2.5,
    "beds": 3,
    "builder": "D.R. Horton",
-   "dom": null,
+   "dom": 93,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3080,7 +2541,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 141,
    "price": 259990,
    "priceHistory": [
@@ -3103,7 +2564,7 @@
    "baths": 2.5,
    "beds": 3,
    "builder": "D.R. Horton",
-   "dom": null,
+   "dom": 87,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3113,17 +2574,22 @@
    "highlights": [
     "D.R. Horton Florence plan, MLS #9925350 per MLS mirror",
     "Status Active per MLS mirror; price reduced ~$3-4K",
-    "Est. completion Dec 2026"
+    "Est. completion Dec 2026",
+    "Cut $15,000 (Dec 20)"
    ],
    "hoa": "$71/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
-   "ppsf": 151,
-   "price": 279990,
+   "lastVerified": "2026-12-23",
+   "ppsf": 143,
+   "price": 264990,
    "priceHistory": [
     {
      "date": "2026-11-18",
      "price": 279990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 264990
     }
    ],
    "schools": "Lamar CISD",
@@ -3140,7 +2606,7 @@
    "baths": 2,
    "beds": 4,
    "builder": "D.R. Horton",
-   "dom": null,
+   "dom": 65,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3153,7 +2619,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 151,
    "price": 269990,
    "priceHistory": [
@@ -3180,7 +2646,7 @@
    "baths": 2,
    "beds": 4,
    "builder": "D.R. Horton",
-   "dom": null,
+   "dom": 65,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3193,7 +2659,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 161,
    "price": 286990,
    "priceHistory": [
@@ -3216,7 +2682,7 @@
    "baths": 2,
    "beds": 3,
    "builder": "KB Home",
-   "dom": 30,
+   "dom": 47,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3226,11 +2692,12 @@
    "highlights": [
     "KB Home new construction, MLS #27718229",
     "Price reduced Nov 11, 2026",
-    "HOA $725/yr per HAR"
+    "HOA $725/yr per HAR",
+    "Under Contract \u2014 verify status"
    ],
    "hoa": "$60/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 138,
    "price": 284995,
    "priceHistory": [
@@ -3245,7 +2712,7 @@
    ],
    "schools": "Lamar CISD",
    "sqft": 2062,
-   "status": "active",
+   "status": "under-contract",
    "subdivision": "Davina",
    "url": "http://har.com/homedetail/5412-kindred-st-rosenberg-tx-77471/17582412",
    "year": 2026
@@ -3257,7 +2724,7 @@
    "baths": 2.5,
    "beds": 4,
    "builder": null,
-   "dom": 64,
+   "dom": 78,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3272,7 +2739,7 @@
    ],
    "hoa": "$65/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 113,
    "price": 299900,
    "priceHistory": [
@@ -3287,42 +2754,6 @@
    "subdivision": "Briarwood Crossing Sec 8",
    "url": "https://www.har.com/homedetail/3011-tandem-ct-rosenberg-tx-77471/13716307",
    "year": 2018
-  },
-  {
-   "address": "2534 Cedar Ridge Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "baths": 2,
-   "beds": 3,
-   "builder": "D.R. Horton",
-   "dom": null,
-   "firstSeen": "2026-11-18",
-   "flags": [
-    "new"
-   ],
-   "flood": null,
-   "highlights": [
-    "D.R. Horton Barton plan, MLS #55924535",
-    "Under construction; Milo Farms Sec 2",
-    "HOA $1,150/yr per MLS; MLS lists Needville school district despite Rosenberg ZIP"
-   ],
-   "hoa": "$96/mo",
-   "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
-   "ppsf": 198,
-   "price": 252990,
-   "priceHistory": [
-    {
-     "date": "2026-11-18",
-     "price": 252990
-    }
-   ],
-   "schools": "Needville ISD",
-   "sqft": 1280,
-   "status": "active",
-   "subdivision": "Milo Farms",
-   "url": "https://www.newhomeprograms.com/homes/2534-Cedar-Ridge-Drive/Rosenberg/TX/77471/181920079/",
-   "year": 2026
   },
   {
    "address": "3222 Owl Hollow Dr, Rosenberg 77471",
@@ -3345,7 +2776,7 @@
    ],
    "hoa": "\u2014",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 152,
    "price": 264900,
    "priceHistory": [
@@ -3372,7 +2803,7 @@
    "baths": 2.5,
    "beds": 3,
    "builder": null,
-   "dom": 124,
+   "dom": 135,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3386,7 +2817,7 @@
    ],
    "hoa": "$45/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 111,
    "price": 264900,
    "priceHistory": [
@@ -3413,7 +2844,7 @@
    "baths": 2,
    "beds": 4,
    "builder": null,
-   "dom": 1,
+   "dom": 39,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3426,7 +2857,7 @@
    ],
    "hoa": "$54/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 168,
    "price": 299000,
    "priceHistory": [
@@ -3449,7 +2880,7 @@
    "baths": 2.5,
    "beds": 4,
    "builder": null,
-   "dom": 143,
+   "dom": 183,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3462,7 +2893,7 @@
    ],
    "hoa": "$43/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 141,
    "price": 299900,
    "priceHistory": [
@@ -3485,7 +2916,7 @@
    "baths": 2,
    "beds": 3,
    "builder": null,
-   "dom": null,
+   "dom": 6,
    "firstSeen": "2026-11-18",
    "flags": [
     "new"
@@ -3498,7 +2929,7 @@
    ],
    "hoa": "$54/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 188,
    "price": 271990,
    "priceHistory": [
@@ -3521,7 +2952,7 @@
    "baths": 2.5,
    "beds": 3,
    "builder": "Meritage Homes",
-   "dom": 105,
+   "dom": 149,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3532,13 +2963,14 @@
     "Meritage Caden plan, MLS #86213251",
     "Price reduced Nov 3, 2026",
     "HOA $1,100/yr",
-    "Cut $10,000 (Dec 2)"
+    "Cut $10,000 (Dec 2)",
+    "Cut $5,000 (Dec 23)"
    ],
    "hoa": "$92/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
-   "ppsf": 167,
-   "price": 284690,
+   "lastVerified": "2026-12-23",
+   "ppsf": 164,
+   "price": 279690,
    "priceHistory": [
     {
      "date": "2026-11-18",
@@ -3551,6 +2983,10 @@
     {
      "date": "2026-12-02",
      "price": 284690
+    },
+    {
+     "date": "2026-12-23",
+     "price": 279690
     }
    ],
    "schools": "Fort Bend ISD",
@@ -3567,7 +3003,7 @@
    "baths": 2.5,
    "beds": 3,
    "builder": "Meritage Homes",
-   "dom": 116,
+   "dom": 134,
    "firstSeen": "2026-11-18",
    "flags": [
     "new",
@@ -3578,13 +3014,15 @@
     "Meritage Harlow plan, MLS #13164547",
     "Price cut of $48,000 (15.2%) on Nov 3, 2026 per HAR",
     "HOA $1,100/yr",
-    "Cut $10,000 (Dec 2)"
+    "Cut $10,000 (Dec 2)",
+    "Up $7,000 (Dec 20)",
+    "Cut $10,000 (Dec 23)"
    ],
    "hoa": "$92/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
-   "ppsf": 152,
-   "price": 262840,
+   "lastVerified": "2026-12-23",
+   "ppsf": 150,
+   "price": 259840,
    "priceHistory": [
     {
      "date": "2026-11-18",
@@ -3597,6 +3035,14 @@
     {
      "date": "2026-12-02",
      "price": 262840
+    },
+    {
+     "date": "2026-12-20",
+     "price": 269840
+    },
+    {
+     "date": "2026-12-23",
+     "price": 259840
     }
    ],
    "schools": "Fort Bend ISD",
@@ -3628,7 +3074,7 @@
    ],
    "hoa": "$92/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "ppsf": 165,
    "price": 264990,
    "priceHistory": [
@@ -3649,47 +3095,6 @@
    "year": 2026
   },
   {
-   "url": "https://www.har.com/homedetail/7805-s-country-space-loop-richmond-tx-77469/14933370",
-   "address": "7805 S Country Space Loop, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Vacek Country Meadows Sec 1",
-   "price": 251000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1591,
-   "year": 2020,
-   "dom": 19,
-   "hoa": "$500/yr",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "highlights": [
-    "Cut $3,000 (Nov 18 $258,000 \u2192 $255,000)",
-    "Tax rate 1.9453",
-    "HOA $500/yr"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "status": "active",
-   "ppsf": 158,
-   "builder": null,
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 255000
-    },
-    {
-     "date": "2026-12-06",
-     "price": 251000
-    }
-   ]
-  },
-  {
    "url": "https://www.har.com/homedetail/4811-evening-place-ln-richmond-tx-77469/12360537",
    "address": "4811 Evening Place Ln, Richmond 77469",
    "area": "Richmond",
@@ -3700,7 +3105,7 @@
    "baths": 2.0,
    "sqft": 1591,
    "year": 2014,
-   "dom": 1,
+   "dom": 14,
    "hoa": "$380/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -3717,7 +3122,7 @@
    "ppsf": 163,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3731,18 +3136,19 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "River Run At The Brazos Sec 2",
-   "price": 299900,
+   "price": 295000,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2640,
    "year": 2011,
-   "dom": 86,
+   "dom": 115,
    "hoa": "$550/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
     "new",
-    "stale"
+    "stale",
+    "price-cut"
    ],
    "highlights": [
     "86 DOM",
@@ -3751,14 +3157,18 @@
    ],
    "inspector": "Standard protocol when serious.",
    "status": "active",
-   "ppsf": 114,
+   "ppsf": 112,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 299900
+    },
+    {
+     "date": "2026-12-13",
+     "price": 295000
     }
    ]
   },
@@ -3773,7 +3183,7 @@
    "baths": 2.5,
    "sqft": 2265,
    "year": 2020,
-   "dom": 340,
+   "dom": 386,
    "hoa": "$495/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -3793,7 +3203,7 @@
    "ppsf": 132,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3812,7 +3222,7 @@
    "baths": 2.5,
    "sqft": 2035,
    "year": 2021,
-   "dom": 6,
+   "dom": 34,
    "hoa": "$700/yr",
    "schools": "Lamar CISD",
    "flood": null,
@@ -3829,7 +3239,7 @@
    "ppsf": 147,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3848,7 +3258,7 @@
    "baths": 2.0,
    "sqft": 1623,
    "year": 2019,
-   "dom": 45,
+   "dom": 74,
    "hoa": "$1,050/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -3866,7 +3276,7 @@
    "ppsf": 185,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3885,7 +3295,7 @@
    "baths": 2.0,
    "sqft": 1528,
    "year": 2008,
-   "dom": 95,
+   "dom": 109,
    "hoa": "$715/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -3904,39 +3314,7 @@
    "ppsf": 196,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 299900
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/19139-mission-manor-ln-richmond-tx-77407/2439092",
-   "address": "19139 Mission Manor Ln, Richmond 77407",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Grand Mission Sec 10",
-   "price": 299900,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 1864,
-   "year": 2006,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "status": "active",
-   "ppsf": 161,
-   "builder": null,
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3955,7 +3333,7 @@
    "baths": 2.0,
    "sqft": 1619,
    "year": 2006,
-   "dom": 19,
+   "dom": 30,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -3971,7 +3349,7 @@
    "ppsf": 170,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3994,7 +3372,7 @@
    "baths": 2.0,
    "sqft": 1538,
    "year": 2007,
-   "dom": null,
+   "dom": 30,
    "hoa": "\u2014",
    "schools": "\u2014",
    "flood": null,
@@ -4007,7 +3385,7 @@
    "ppsf": 172,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4026,7 +3404,7 @@
    "baths": 3.5,
    "sqft": 2913,
    "year": 2021,
-   "dom": 24,
+   "dom": 38,
    "hoa": "$700/yr",
    "schools": "\u2014",
    "flood": null,
@@ -4043,7 +3421,7 @@
    "ppsf": 103,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4062,7 +3440,7 @@
    "baths": 3.0,
    "sqft": 2637,
    "year": 2027,
-   "dom": 8,
+   "dom": 19,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": 3,
@@ -4079,7 +3457,7 @@
    "ppsf": 108,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4098,7 +3476,7 @@
    "baths": 2.5,
    "sqft": 2236,
    "year": 2008,
-   "dom": null,
+   "dom": 36,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4111,7 +3489,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4130,7 +3508,7 @@
    "baths": 2.0,
    "sqft": 1780,
    "year": 2018,
-   "dom": 24,
+   "dom": 38,
    "hoa": "None",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4143,7 +3521,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4162,7 +3540,7 @@
    "baths": 2.5,
    "sqft": 1892,
    "year": 2026,
-   "dom": 31,
+   "dom": 43,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -4179,45 +3557,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 267990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/1613-jean-meadow-dr-rosenberg-tx-77471/17426499",
-   "address": "1613 Jean Meadow Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Hallimore Ranch",
-   "price": 291900,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1366,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 214,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 291900
     }
    ]
   },
@@ -4232,7 +3576,7 @@
    "baths": 2.0,
    "sqft": 1566,
    "year": 2026,
-   "dom": null,
+   "dom": 43,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4247,7 +3591,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4261,61 +3605,34 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Millers Pass",
-   "price": 259000,
+   "price": 250000,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1470,
    "year": 2023,
-   "dom": 30,
+   "dom": 44,
    "hoa": "$1,250/yr",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 176,
+   "ppsf": 170,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 259000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6226-mason-rosenberg-tx-77471/14436131",
-   "address": "6226 Mason Way, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Kingdom Heights Sec 4",
-   "price": 300000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 2209,
-   "year": 2019,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 136,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 300000
+     "date": "2026-12-13",
+     "price": 250000
     }
    ]
   },
@@ -4330,7 +3647,7 @@
    "baths": 2.0,
    "sqft": 1589,
    "year": 2024,
-   "dom": 46,
+   "dom": 60,
    "hoa": "$1,250/yr",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4346,7 +3663,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4385,7 +3702,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4404,7 +3721,7 @@
    "baths": 2.0,
    "sqft": 2024,
    "year": 2026,
-   "dom": null,
+   "dom": 65,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4419,45 +3736,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 299990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/3227-fairhaven-ln-rosenberg-tx-77471/15467114",
-   "address": "3227 Fairhaven Ln, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Fairpark Village",
-   "price": 299900,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 2008,
-   "year": 2019,
-   "dom": 57,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 149,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 299900
     }
    ]
   },
@@ -4472,7 +3755,7 @@
    "baths": 2.5,
    "sqft": 2401,
    "year": 2011,
-   "dom": 54,
+   "dom": 68,
    "hoa": "$508/yr",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4485,7 +3768,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4499,102 +3782,37 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Milo Farms",
-   "price": 264990,
+   "price": 254990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1515,
    "year": 2026,
-   "dom": null,
+   "dom": 73,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
     "Milo Farms \u2014 Needville ISD per MLS (same as 2534 Cedar Ridge Dr)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 175,
+   "ppsf": 168,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 264990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/2510-cedar-ridge-dr-needville-tx-77471/17685124",
-   "address": "2510 Cedar Ridge Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Milo Farms",
-   "price": 260990,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 1572,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026",
-    "Milo Farms \u2014 Needville ISD per MLS (same as 2534 Cedar Ridge Dr)"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 166,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 260990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/2526-cedar-ridge-dr-needville-tx-77471/17685125",
-   "address": "2526 Cedar Ridge Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Milo Farms",
-   "price": 264990,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 1572,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026",
-    "Milo Farms \u2014 Needville ISD per MLS (same as 2534 Cedar Ridge Dr)"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 169,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 264990
+     "date": "2026-12-13",
+     "price": 254990
     }
    ]
   },
@@ -4604,31 +3822,37 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 288990,
+   "price": 264990,
    "beds": 4,
    "baths": 2.0,
    "sqft": 1788,
    "year": 2026,
-   "dom": 5,
+   "dom": 80,
    "hoa": "$850/yr",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $24,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 162,
+   "ppsf": 148,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 288990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 264990
     }
    ]
   },
@@ -4643,20 +3867,22 @@
    "baths": 2.5,
    "sqft": 2089,
    "year": 2010,
-   "dom": null,
+   "dom": 84,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
     "new"
    ],
-   "highlights": [],
+   "highlights": [
+    "Under Contract \u2014 verify status"
+   ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 120,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4675,7 +3901,7 @@
    "baths": 2.0,
    "sqft": 1612,
    "year": 2026,
-   "dom": 64,
+   "dom": 80,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4691,7 +3917,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4710,7 +3936,7 @@
    "baths": 2.0,
    "sqft": 2024,
    "year": 2026,
-   "dom": 74,
+   "dom": 86,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4727,7 +3953,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4750,7 +3976,7 @@
    "baths": 3.0,
    "sqft": 2034,
    "year": 2026,
-   "dom": null,
+   "dom": 86,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4765,7 +3991,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4779,65 +4005,41 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 287990,
+   "price": 274990,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": null,
+   "dom": 87,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $5,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 130,
+   "ppsf": 125,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 287990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6803-canyon-breeze-dr-rosenberg-tx-77471/17664487",
-   "address": "6803 Canyon Breeze Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 259990,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1612,
-   "year": 2026,
-   "dom": 8,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 161,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 259990
+     "date": "2026-12-13",
+     "price": 279990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 274990
     }
    ]
   },
@@ -4847,31 +4049,36 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 279990,
+   "price": 274990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1850,
    "year": 2026,
-   "dom": null,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 151,
+   "ppsf": 149,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 279990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 274990
     }
    ]
   },
@@ -4881,65 +4088,36 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 292990,
+   "price": 279990,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": null,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 133,
+   "ppsf": 127,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 292990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6807-canyon-breeze-dr-rosenberg-tx-77471/17664568",
-   "address": "6807 Canyon Breeze Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 299990,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2317,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 129,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 299990
+     "date": "2026-12-13",
+     "price": 279990
     }
    ]
   },
@@ -4954,7 +4132,7 @@
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": 77,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -4970,7 +4148,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4989,7 +4167,7 @@
    "baths": 2.5,
    "sqft": 2317,
    "year": 2026,
-   "dom": null,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5004,7 +4182,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5023,7 +4201,7 @@
    "baths": 2.5,
    "sqft": 2317,
    "year": 2026,
-   "dom": null,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5039,7 +4217,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5058,7 +4236,7 @@
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": null,
+   "dom": 93,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5073,45 +4251,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 279990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6823-canyon-breeze-dr-rosenberg-tx-77471/17663024",
-   "address": "6823 Canyon Breeze Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 254990,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1612,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 158,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 254990
     }
    ]
   },
@@ -5126,7 +4270,7 @@
    "baths": 2.0,
    "sqft": 2024,
    "year": 2026,
-   "dom": 64,
+   "dom": 96,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5144,7 +4288,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5171,7 +4315,7 @@
    "baths": 2.0,
    "sqft": 1788,
    "year": 2026,
-   "dom": null,
+   "dom": 96,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5186,7 +4330,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5205,7 +4349,7 @@
    "baths": 2.5,
    "sqft": 1850,
    "year": 2026,
-   "dom": null,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5220,7 +4364,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5239,7 +4383,7 @@
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": null,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5254,7 +4398,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5273,7 +4417,7 @@
    "baths": 2.5,
    "sqft": 2207,
    "year": 2026,
-   "dom": 95,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5289,7 +4433,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5303,31 +4447,45 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 259990,
+   "price": 264990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1850,
    "year": 2026,
-   "dom": null,
+   "dom": 26,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $10,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 141,
+   "ppsf": 143,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 259990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 269990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 259990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 264990
     }
    ]
   },
@@ -5342,7 +4500,7 @@
    "baths": 2.0,
    "sqft": 2142,
    "year": 2009,
-   "dom": 103,
+   "dom": 117,
    "hoa": "$665/yr",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5355,7 +4513,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5374,7 +4532,7 @@
    "baths": 2.5,
    "sqft": 2485,
    "year": 2011,
-   "dom": 5,
+   "dom": 20,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5390,7 +4548,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5413,7 +4571,7 @@
    "baths": 2.0,
    "sqft": 1925,
    "year": 2024,
-   "dom": null,
+   "dom": 10,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5426,7 +4584,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5440,29 +4598,36 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Millers Pass",
-   "price": 269000,
+   "price": 263000,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1470,
    "year": 2023,
-   "dom": null,
+   "dom": 135,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
-   "highlights": [],
+   "highlights": [
+    "Cut $6,000 (Dec 16)"
+   ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 183,
+   "ppsf": 179,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 269000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 263000
     }
    ]
   },
@@ -5477,7 +4642,7 @@
    "baths": 2.5,
    "sqft": 2387,
    "year": 2024,
-   "dom": null,
+   "dom": 253,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5490,7 +4655,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5509,7 +4674,7 @@
    "baths": 2.0,
    "sqft": 1736,
    "year": 2016,
-   "dom": null,
+   "dom": 202,
    "hoa": "\u2014",
    "schools": "Lamar CISD",
    "flood": null,
@@ -5522,7 +4687,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5541,7 +4706,7 @@
    "baths": 2.5,
    "sqft": 2301,
    "year": 2010,
-   "dom": 19,
+   "dom": 33,
    "hoa": "$419/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5554,7 +4719,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5573,7 +4738,7 @@
    "baths": 2.0,
    "sqft": 1977,
    "year": 2023,
-   "dom": null,
+   "dom": 64,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5587,9 +4752,9 @@
    "inspector": "Standard protocol when serious.",
    "ppsf": 142,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5612,7 +4777,7 @@
    "baths": 2.0,
    "sqft": 1698,
    "year": 2012,
-   "dom": null,
+   "dom": 89,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5625,7 +4790,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5639,29 +4804,34 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
-   "price": 299990,
+   "price": 294990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1372,
    "year": 2025,
-   "dom": null,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 219,
+   "ppsf": 215,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 299990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 294990
     }
    ]
   },
@@ -5676,7 +4846,7 @@
    "baths": 2.5,
    "sqft": 1372,
    "year": 2025,
-   "dom": null,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5689,7 +4859,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5708,7 +4878,7 @@
    "baths": 2.5,
    "sqft": 1372,
    "year": 2025,
-   "dom": 91,
+   "dom": 107,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5723,7 +4893,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5737,29 +4907,34 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
-   "price": 294990,
+   "price": 289990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1372,
    "year": 2025,
-   "dom": null,
+   "dom": 108,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 215,
+   "ppsf": 211,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 294990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 289990
     }
    ]
   },
@@ -5769,29 +4944,34 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
-   "price": 294990,
+   "price": 289990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1431,
    "year": 2025,
-   "dom": null,
+   "dom": 108,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 206,
+   "ppsf": 203,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 294990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 289990
     }
    ]
   },
@@ -5801,31 +4981,37 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Parkway Commons",
-   "price": 289990,
+   "price": 279990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1604,
    "year": 2026,
-   "dom": 85,
+   "dom": 86,
    "hoa": "$1,100/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $10,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 181,
+   "ppsf": 175,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 289990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 279990
     }
    ]
   },
@@ -5835,12 +5021,12 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Parkway Commons",
-   "price": 284790,
+   "price": 279790,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1704,
    "year": 2025,
-   "dom": null,
+   "dom": 177,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -5849,14 +5035,15 @@
     "price-cut"
    ],
    "highlights": [
-    "Cut $10,000 (Dec 2)"
+    "Cut $10,000 (Dec 2)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 167,
+   "ppsf": 164,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5865,6 +5052,10 @@
     {
      "date": "2026-12-02",
      "price": 284790
+    },
+    {
+     "date": "2026-12-23",
+     "price": 279790
     }
    ]
   },
@@ -5892,7 +5083,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5911,65 +5102,24 @@
    "baths": 2.0,
    "sqft": 2092,
    "year": 2009,
-   "dom": 14,
+   "dom": 17,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
     "new"
    ],
-   "highlights": [
-    "Under Contract \u2014 verify status"
-   ],
+   "highlights": [],
    "inspector": "Standard protocol when serious.",
    "ppsf": 131,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 275000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/4611-monarch-blue-ln-fresno-tx-77545/2390934",
-   "address": "4611 Monarch Blue Ln, Fresno 77545",
-   "area": "Fresno",
-   "areaRank": 7,
-   "subdivision": "Andover Farms Sec 5",
-   "price": 295500,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2504,
-   "year": 2008,
-   "dom": 27,
-   "hoa": "\u2014",
-   "schools": "Fort Bend ISD",
-   "flood": null,
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "highlights": [
-    "Cut $4,300 (Dec 9)"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 118,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 299800
-    },
-    {
-     "date": "2026-12-09",
-     "price": 295500
     }
    ]
   },
@@ -5984,22 +5134,20 @@
    "baths": 2.5,
    "sqft": 3167,
    "year": 2014,
-   "dom": null,
+   "dom": 29,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
     "new"
    ],
-   "highlights": [
-    "Under Contract \u2014 verify status"
-   ],
+   "highlights": [],
    "inspector": "Standard protocol when serious.",
    "ppsf": 87,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6018,7 +5166,7 @@
    "baths": 2.0,
    "sqft": 1659,
    "year": 2022,
-   "dom": 35,
+   "dom": 46,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6033,77 +5181,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 280000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/1006-cove-crest-trl-fresno-tx-77545/10650954",
-   "address": "1006 Cove Crest Trl, Fresno 77545",
-   "area": "Fresno",
-   "areaRank": 7,
-   "subdivision": "Andover Farms",
-   "price": 260000,
-   "beds": 3,
-   "baths": 2.5,
-   "sqft": 2110,
-   "year": 2007,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Fort Bend ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 123,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 260000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/3430-danbury-chase-trl-fresno-tx-77545/10434254",
-   "address": "3430 Danbury Chase Trl, Fresno 77545",
-   "area": "Fresno",
-   "areaRank": 7,
-   "subdivision": "Cambridge Falls Sec 1",
-   "price": 295000,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 2622,
-   "year": 2006,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Fort Bend ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 113,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 295000
     }
    ]
   },
@@ -6118,7 +5200,7 @@
    "baths": 2.0,
    "sqft": 1360,
    "year": 2026,
-   "dom": null,
+   "dom": 39,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6133,7 +5215,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6152,7 +5234,7 @@
    "baths": 2.0,
    "sqft": 1812,
    "year": 2024,
-   "dom": 104,
+   "dom": 115,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6168,7 +5250,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6186,29 +5268,36 @@
    "area": "Fresno",
    "areaRank": 7,
    "subdivision": "Cambridge Falls Sec 6",
-   "price": 272900,
+   "price": 264900,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2253,
    "year": 2016,
-   "dom": null,
+   "dom": 126,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
-   "highlights": [],
+   "highlights": [
+    "Cut $8,000 (Dec 20)"
+   ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 121,
+   "ppsf": 118,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 272900
+    },
+    {
+     "date": "2026-12-20",
+     "price": 264900
     }
    ]
   },
@@ -6223,7 +5312,7 @@
    "baths": 2.5,
    "sqft": 1944,
    "year": 2006,
-   "dom": null,
+   "dom": 129,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6236,7 +5325,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6255,7 +5344,7 @@
    "baths": 2.0,
    "sqft": 1729,
    "year": 2019,
-   "dom": null,
+   "dom": 142,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6268,7 +5357,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6287,7 +5376,7 @@
    "baths": 2.5,
    "sqft": 2359,
    "year": 2006,
-   "dom": null,
+   "dom": 147,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6302,7 +5391,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6321,7 +5410,7 @@
    "baths": 2.0,
    "sqft": 1631,
    "year": 2026,
-   "dom": null,
+   "dom": 162,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6336,7 +5425,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6355,7 +5444,7 @@
    "baths": 3.0,
    "sqft": 1913,
    "year": 2022,
-   "dom": null,
+   "dom": 340,
    "hoa": "\u2014",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -6368,7 +5457,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6387,7 +5476,7 @@
    "baths": 2.0,
    "sqft": 1949,
    "year": 2027,
-   "dom": null,
+   "dom": 29,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -6402,7 +5491,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6416,65 +5505,41 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 298990,
+   "price": 295990,
    "beds": 5,
    "baths": 3.0,
    "sqft": 2649,
    "year": 2027,
-   "dom": null,
+   "dom": 44,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2027"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 113,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 298990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/4914-little-metalmark-dr-needville-tx-77461/17731281",
-   "address": "4914 Little Metalmark Dr, Needville 77461",
-   "area": "Needville",
-   "areaRank": 8,
-   "subdivision": "Monarch Landing",
-   "price": 252990,
-   "beds": 5,
-   "baths": 3.0,
-   "sqft": 2258,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2027",
+    "Cut $5,000 (Dec 16)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 112,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
-     "price": 252990
+     "price": 298990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 293990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 295990
     }
    ]
   },
@@ -6484,28 +5549,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 277990,
+   "price": 272990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 2393,
    "year": 2026,
-   "dom": null,
+   "dom": 49,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 116,
+   "ppsf": 114,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6514,6 +5581,10 @@
     {
      "date": "2026-12-02",
      "price": 277990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 272990
     }
    ]
   },
@@ -6528,7 +5599,7 @@
    "baths": 2.0,
    "sqft": 1535,
    "year": null,
-   "dom": null,
+   "dom": 46,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -6544,7 +5615,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6563,7 +5634,7 @@
    "baths": 2.0,
    "sqft": 1617,
    "year": null,
-   "dom": 34,
+   "dom": 46,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -6580,7 +5651,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6599,7 +5670,7 @@
    "baths": 2.0,
    "sqft": 1288,
    "year": 2026,
-   "dom": null,
+   "dom": 46,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -6614,7 +5685,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6628,32 +5699,38 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "August Trails",
-   "price": 266990,
+   "price": 259990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1541,
    "year": null,
-   "dom": null,
+   "dom": 46,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
     "new",
-    "incomplete"
+    "incomplete",
+    "price-cut"
    ],
    "highlights": [
-    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year"
+    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year",
+    "Cut $7,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 173,
+   "ppsf": 169,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 266990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 259990
     }
    ]
   },
@@ -6663,31 +5740,37 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Harvest Pointe",
-   "price": 297990,
+   "price": 284990,
    "beds": 4,
    "baths": 2.0,
    "sqft": 1796,
    "year": 2027,
-   "dom": null,
+   "dom": 57,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2027"
+    "New construction, built 2027",
+    "Cut $13,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 166,
+   "ppsf": 159,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 297990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 284990
     }
    ]
   },
@@ -6697,31 +5780,37 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 260990,
+   "price": 256990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 1868,
    "year": 2027,
-   "dom": null,
+   "dom": 63,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2027"
+    "New construction, built 2027",
+    "Cut $4,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 140,
+   "ppsf": 138,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 260990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 256990
     }
    ]
   },
@@ -6731,28 +5820,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 272990,
+   "price": 270990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1974,
    "year": 2026,
-   "dom": null,
+   "dom": 64,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $2,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 138,
+   "ppsf": 137,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6761,6 +5852,10 @@
     {
      "date": "2026-12-02",
      "price": 272990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 270990
     }
    ]
   },
@@ -6770,28 +5865,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 262900,
+   "price": 257900,
    "beds": 4,
    "baths": 3.0,
    "sqft": 2233,
    "year": 2026,
-   "dom": null,
+   "dom": 64,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 118,
+   "ppsf": 115,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6800,40 +5897,10 @@
     {
      "date": "2026-12-02",
      "price": 262900
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6807-sleepy-orange-ct-needville-tx-77461/17690170",
-   "address": "6807 Sleepy Orange Ct, Needville 77461",
-   "area": "Needville",
-   "areaRank": 8,
-   "subdivision": "Monarch Landing",
-   "price": 253990,
-   "beds": 4,
-   "baths": 2.0,
-   "sqft": 1968,
-   "year": 2026,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 129,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 253990
+     "date": "2026-12-23",
+     "price": 257900
     }
    ]
   },
@@ -6848,7 +5915,7 @@
    "baths": 2.0,
    "sqft": 1717,
    "year": 2026,
-   "dom": 47,
+   "dom": 61,
    "hoa": "$2,200/yr",
    "schools": "Needville ISD",
    "flood": null,
@@ -6863,7 +5930,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6882,7 +5949,7 @@
    "baths": 3.0,
    "sqft": 2649,
    "year": 2026,
-   "dom": 53,
+   "dom": 65,
    "hoa": "$2,200/yr",
    "schools": "Needville ISD",
    "flood": null,
@@ -6895,9 +5962,9 @@
    "inspector": "Standard protocol when serious.",
    "ppsf": 108,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6911,32 +5978,38 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "August Trails",
-   "price": 269990,
+   "price": 259990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1617,
    "year": null,
-   "dom": null,
+   "dom": 74,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
     "new",
-    "incomplete"
+    "incomplete",
+    "price-cut"
    ],
    "highlights": [
-    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year"
+    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year",
+    "Cut $10,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 167,
+   "ppsf": 161,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 269990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 259990
     }
    ]
   },
@@ -6946,31 +6019,37 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 259990,
+   "price": 254990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 1875,
    "year": 2026,
-   "dom": null,
+   "dom": 83,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $5,000 (Dec 23)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 139,
+   "ppsf": 136,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 259990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 254990
     }
    ]
   },
@@ -6980,28 +6059,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 273990,
+   "price": 269990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 2098,
    "year": 2026,
-   "dom": null,
+   "dom": 86,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $4,000 (Dec 16)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 131,
+   "ppsf": 129,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7010,6 +6091,10 @@
     {
      "date": "2026-12-02",
      "price": 273990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 269990
     }
    ]
   },
@@ -7019,28 +6104,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 268990,
+   "price": 263990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 1984,
    "year": 2026,
-   "dom": 72,
+   "dom": 86,
    "hoa": "$2,200/yr",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $5,000 (Dec 16)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 136,
+   "ppsf": 133,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7049,6 +6136,10 @@
     {
      "date": "2026-12-02",
      "price": 268990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 263990
     }
    ]
   },
@@ -7063,7 +6154,7 @@
    "baths": 2.0,
    "sqft": 1678,
    "year": 2023,
-   "dom": null,
+   "dom": 87,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7076,7 +6167,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7095,7 +6186,7 @@
    "baths": 4.0,
    "sqft": 2813,
    "year": 2026,
-   "dom": null,
+   "dom": 49,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7110,7 +6201,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7124,12 +6215,12 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "August Trails",
-   "price": 289990,
+   "price": 284990,
    "beds": 4,
    "baths": 3.0,
    "sqft": 2042,
    "year": null,
-   "dom": 77,
+   "dom": 88,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7144,11 +6235,11 @@
     "Cut $5,000 (Dec 9)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 142,
+   "ppsf": 140,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7161,41 +6252,10 @@
     {
      "date": "2026-12-09",
      "price": 289990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/8059-four-corners-rd-needville-tx-77461/17664075",
-   "address": "8059 George Crest Ln, Needville 77461",
-   "area": "Needville",
-   "areaRank": 8,
-   "subdivision": "August Trails",
-   "price": 259990,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1541,
-   "year": null,
-   "dom": null,
-   "hoa": "\u2014",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new",
-    "incomplete"
-   ],
-   "highlights": [
-    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 169,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
+    },
     {
-     "date": "2026-11-22",
-     "price": 259990
+     "date": "2026-12-13",
+     "price": 284990
     }
    ]
   },
@@ -7205,32 +6265,38 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "August Trails",
-   "price": 270990,
+   "price": 264990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1617,
    "year": null,
-   "dom": null,
+   "dom": 94,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
     "new",
-    "incomplete"
+    "incomplete",
+    "price-cut"
    ],
    "highlights": [
-    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year"
+    "Year built not shown on HAR card \u2014 kept per watch rule for unknown year",
+    "Cut $6,000 (Dec 20)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 168,
+   "ppsf": 164,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 270990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 264990
     }
    ]
   },
@@ -7245,7 +6311,7 @@
    "baths": 2.0,
    "sqft": 1535,
    "year": null,
-   "dom": null,
+   "dom": 94,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7261,46 +6327,11 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 257990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6710-sleepy-orange-ct-needville-tx-77461/17658133",
-   "address": "6710 Sleepy Orange Ct, Needville 77461",
-   "area": "Needville",
-   "areaRank": 8,
-   "subdivision": "Monarch Landing",
-   "price": 272990,
-   "beds": 4,
-   "baths": 3.0,
-   "sqft": 2290,
-   "year": 2026,
-   "dom": 80,
-   "hoa": "$2,200/yr",
-   "schools": "Needville ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 119,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 272990
     }
    ]
   },
@@ -7310,32 +6341,37 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "August Trails",
-   "price": 289990,
+   "price": 279990,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2042,
    "year": null,
-   "dom": 81,
+   "dom": 116,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
     "new",
-    "incomplete"
+    "incomplete",
+    "price-cut"
    ],
    "highlights": [
     "Year built not shown on HAR card \u2014 kept per watch rule for unknown year"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 142,
+   "ppsf": 137,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 289990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 279990
     }
    ]
   },
@@ -7350,7 +6386,7 @@
    "baths": 2.0,
    "sqft": 1800,
    "year": 2026,
-   "dom": null,
+   "dom": 128,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7365,7 +6401,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7379,28 +6415,31 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 298990,
+   "price": 295990,
    "beds": 5,
    "baths": 3.0,
    "sqft": 2943,
    "year": 2026,
-   "dom": null,
+   "dom": 64,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $5,000 (Dec 2)"
+    "Up $5,000 (Dec 2)",
+    "Cut $3,000 (Dec 16)",
+    "Under Contract \u2014 verify status"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 102,
+   "ppsf": 101,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7409,6 +6448,10 @@
     {
      "date": "2026-12-02",
      "price": 298990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 295990
     }
    ]
   },
@@ -7418,28 +6461,30 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Monarch Landing",
-   "price": 277990,
+   "price": 270990,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1974,
    "year": 2026,
-   "dom": 144,
+   "dom": 156,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026",
-    "Up $20,000 (Dec 9)"
+    "Up $20,000 (Dec 9)",
+    "Cut $7,000 (Dec 16)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 141,
+   "ppsf": 137,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7448,6 +6493,10 @@
     {
      "date": "2026-12-09",
      "price": 277990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 270990
     }
    ]
   },
@@ -7462,7 +6511,7 @@
    "baths": 3.0,
    "sqft": 1984,
    "year": 2026,
-   "dom": null,
+   "dom": 147,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7475,9 +6524,9 @@
    "inspector": "Standard protocol when serious.",
    "ppsf": 140,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7496,7 +6545,7 @@
    "baths": 2.0,
    "sqft": 1214,
    "year": 2023,
-   "dom": null,
+   "dom": 221,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
@@ -7509,7 +6558,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -7528,7 +6577,7 @@
    "baths": 3.5,
    "sqft": 2620,
    "year": 2014,
-   "dom": 7,
+   "dom": 22,
    "hoa": "$335/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -7541,7 +6590,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -7560,7 +6609,7 @@
    "baths": 2.0,
    "sqft": 2061,
    "year": 2020,
-   "dom": 75,
+   "dom": 77,
    "hoa": "$730/yr",
    "schools": "\u2014",
    "flood": null,
@@ -7575,7 +6624,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -7589,31 +6638,40 @@
    "area": "Needville",
    "areaRank": 8,
    "subdivision": "Harvest Pointe",
-   "price": 299990,
+   "price": 294990,
    "beds": 4,
    "baths": 2.0,
    "sqft": 2031,
    "year": 2026,
-   "dom": null,
+   "dom": 41,
    "hoa": "\u2014",
    "schools": "Needville ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
     "New construction, built 2026"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 148,
+   "ppsf": 145,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-29",
      "price": 299990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 289990
+    },
+    {
+     "date": "2026-12-23",
+     "price": 294990
     }
    ]
   },
@@ -7628,7 +6686,7 @@
    "baths": 2.0,
    "sqft": 1854,
    "year": 2023,
-   "dom": 6,
+   "dom": 20,
    "hoa": "$117/mo",
    "schools": "Lamar CISD",
    "flood": null,
@@ -7643,7 +6701,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -7662,20 +6720,22 @@
    "baths": 2.5,
    "sqft": 1853,
    "year": 2026,
-   "dom": 116,
+   "dom": 119,
    "hoa": "$1,100/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
     "new"
    ],
-   "highlights": [],
+   "highlights": [
+    "Under Contract \u2014 verify status"
+   ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 161,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -7694,7 +6754,7 @@
    "baths": 2,
    "sqft": 1366,
    "year": 2026,
-   "dom": 4,
+   "dom": 18,
    "hoa": "$420/yr",
    "schools": "Lamar CISD",
    "flood": null,
@@ -7707,7 +6767,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -7726,20 +6786,22 @@
    "baths": 3,
    "sqft": 2668,
    "year": 2020,
-   "dom": 51,
+   "dom": 65,
    "hoa": "$680/yr",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
     "new"
    ],
-   "highlights": [],
+   "highlights": [
+    "Under Contract \u2014 verify status"
+   ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 112,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -7753,29 +6815,34 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Cottonwood Sec 3-A",
-   "price": 255000,
+   "price": 250000,
    "beds": 3,
    "baths": 3,
    "sqft": 2024,
    "year": 2014,
-   "dom": 4,
+   "dom": 18,
    "hoa": "$462/yr",
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 126,
+   "ppsf": 124,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
      "price": 255000
+    },
+    {
+     "date": "2026-12-13",
+     "price": 250000
     }
    ]
   },
@@ -7790,7 +6857,7 @@
    "baths": 2,
    "sqft": 1815,
    "year": 2010,
-   "dom": 2,
+   "dom": 17,
    "hoa": "$600/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -7803,7 +6870,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -7822,7 +6889,7 @@
    "baths": 2,
    "sqft": null,
    "year": 2014,
-   "dom": 42,
+   "dom": 56,
    "hoa": "$509/yr",
    "schools": "Fort Bend ISD",
    "flood": null,
@@ -7836,16 +6903,1498 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-09",
+   "lastVerified": "2026-12-23",
    "priceHistory": [
     {
      "date": "2026-12-06",
      "price": 300000
     }
    ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/195-copper-stream-richmond-tx-77406/10094448",
+   "address": "195 Copper Stream Ln, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Rivers Edge",
+   "price": 299900,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2443,
+   "year": 2008,
+   "dom": 15,
+   "hoa": "$750/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "Price down 4.76%",
+    "Also for rent $2,400/mo",
+    "Seller says never flooded",
+    "Under Contract \u2014 verify status"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 123,
+   "builder": null,
+   "status": "under-contract",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299900
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
+   "address": "9714 Stratton Ridge Dr, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Creekside Ranch Sec 2",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2392,
+   "year": 2017,
+   "dom": 34,
+   "hoa": "$950/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "Assumable 1st lien",
+    "Seller may contribute up to $1,000",
+    "Price down 1.64%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 125,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 300000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/26339-riley-glen-richmond-tx-77406/12353258",
+   "address": "26339 Riley Glen Dr, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Canyon Village At Westheimer Lakes Sec 6",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1900,
+   "year": 2013,
+   "dom": 60,
+   "hoa": "$969/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Price down 3.23%",
+    "Also for rent",
+    "Description conflicts: says 4bd/1,883 sqft"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 158,
+   "builder": null,
+   "status": "under-contract",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 300000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4906-hickory-deer-richmond-tx-77406/16079935",
+   "address": "4906 Hickory Deer Ln, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Deer Run Meadows Sec 2",
+   "price": 299900,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 2686,
+   "year": 2021,
+   "dom": 152,
+   "hoa": "$700/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Foreclosure",
+    "Price down 14.07%"
+   ],
+   "inspector": "Foreclosure \u2014 verify financeability and title.",
+   "ppsf": 112,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299900
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/7438-boerne-creek-richmond-tx-77407/2463452",
+   "address": "7438 Boerne Creek Dr, Richmond 77407",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Lost Creek Sec 2",
+   "price": 290000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1557,
+   "year": 2008,
+   "dom": 17,
+   "hoa": "$900/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "new-roof"
+   ],
+   "highlights": [
+    "Roof under 1 year old"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 186,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 290000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/8110-saragosa-blue-richmond-tx-77407/2439888",
+   "address": "8110 Saragosa Blue Ln, Richmond 77407",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Grand Mission Sec 14",
+   "price": 299000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1644,
+   "year": 2007,
+   "dom": 53,
+   "hoa": "$1,150/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "Price down 5.08%",
+    "$500 transfer fee",
+    "Under Contract \u2014 verify status"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 182,
+   "builder": null,
+   "status": "under-contract",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/506-arbor-green-rosenberg-tx-77469/2396580",
+   "address": "506 Arbor Green Ln, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Bonbrook Plantation North",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1796,
+   "year": 2006,
+   "dom": 7,
+   "hoa": "\u2014",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed (1 DOM)",
+    "HOA mandatory, amount not shown"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 167,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 300000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/10803-millet-richmond-tx-77469/16088175",
+   "address": "10803 Millet Ct, Richmond 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Vacek Country Meadows Sec 2",
+   "price": 268000,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1626,
+   "year": 2022,
+   "dom": 10,
+   "hoa": "$475/yr",
+   "schools": "Needville ISD",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Built 2022 by LGI Homes"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 165,
+   "builder": "LGI Homes",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 268000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/8618-henrico-rosenberg-tx-77469/2397962",
+   "address": "8618 Henrico Ln, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Bonbrook Plantation South Sec 1",
+   "price": 299000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 2092,
+   "year": 2007,
+   "dom": 43,
+   "hoa": "$800/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "new-roof"
+   ],
+   "highlights": [
+    "Under Contract - Option Pending",
+    "Price down 9.39%",
+    "Roof replaced within last few years"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 143,
+   "builder": null,
+   "status": "under-contract",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/5020-rosemary-creek-rosenberg-tx-77469/17664422",
+   "address": "5020 Rosemary Creek Dr, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Evergreen Sec 7",
+   "price": 294990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1574,
+   "year": 2026,
+   "dom": 94,
+   "hoa": "$775/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, est. completion Dec 2026",
+    "Seller may contribute to closing costs",
+    "Price down 3.38%",
+    "Cut $5,000 (Dec 20)"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 187,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 294990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4920-rosemary-creek-rosenberg-tx-77469/17661732",
+   "address": "4920 Rosemary Creek Dr, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Evergreen Sec 7",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1574,
+   "year": 2026,
+   "dom": 101,
+   "hoa": "$775/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Under Contract - Pending Continue to Show",
+    "New construction, est. completion Nov 2026",
+    "Seller may contribute to closing costs"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 191,
+   "builder": "D.R. Horton",
+   "status": "under-contract",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4610-sedgewood-dr-rosenberg-tx-77471/11318430",
+   "address": "4610 Sedgewood Dr, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Briarwood Crossing Sec 1",
+   "price": 296500,
+   "beds": 5,
+   "baths": 3.5,
+   "sqft": 4060,
+   "year": 2012,
+   "dom": 51,
+   "hoa": "$533/mo",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "4,060 sqft \u2014 largest in band this run"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 73,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 296500
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/3107-everwood-trl-rosenberg-tx-77471/17689357",
+   "address": "3107 Everwood Trl, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Briarwood Crossing",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1582,
+   "year": 2026,
+   "dom": 2,
+   "hoa": "$781/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, built 2026",
+    "Seller may contribute to closing costs",
+    "Price down 18.58%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 190,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2639-sunset-bluff-ln-rosenberg-tx-77471/17688849",
+   "address": "2639 Sunset Bluff Ln, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Holly Ridge",
+   "price": 284990,
+   "beds": 4,
+   "baths": 3.0,
+   "sqft": 2034,
+   "year": 2026,
+   "dom": 65,
+   "hoa": "$850/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, est. completion Jan 2027",
+    "Price down 1.48%",
+    "Cut $15,000 (Dec 20)"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 140,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 284990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2627-sunset-bluff-ln-rosenberg-tx-77471/17682969",
+   "address": "2627 Sunset Bluff Ln, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Holly Ridge",
+   "price": 284990,
+   "beds": 4,
+   "baths": 2.0,
+   "sqft": 2024,
+   "year": 2026,
+   "dom": 80,
+   "hoa": "$850/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, est. completion Dec 2026",
+    "Price down 5.79%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 141,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 284990
+    }
+   ]
+  },
+  {
+   "url": "https://www.redfin.com/TX/Rosenberg/1822-Weeping-Hollow-Dr-77471/home/197937449",
+   "address": "1822 Weeping Hollow Dr, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Miller's Pond",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1750,
+   "year": 2026,
+   "dom": 152,
+   "hoa": "$113/mo",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, under construction",
+    "Cut from $337,990 (Jul 2026)"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 171,
+   "builder": "M/I Homes",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/5827-micah-ln-rosenberg-tx-77471/12356402",
+   "address": "5827 Micah Ln, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Kingdom Heights Sec 2",
+   "price": 299990,
+   "beds": 4,
+   "baths": 3.0,
+   "sqft": 2480,
+   "year": 2015,
+   "dom": 215,
+   "hoa": "$57/mo",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "208 DOM",
+    "Price down 10.45%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 121,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/1014-cedar-place-ln-missouri-city-tx-77459/17684095",
+   "address": "1014 Cedar Place Ln, Missouri City 77459",
+   "area": "Missouri City",
+   "areaRank": 6,
+   "subdivision": "Parkway Commons",
+   "price": 295990,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1607,
+   "year": 2026,
+   "dom": 78,
+   "hoa": "$1,100/yr",
+   "schools": "Fort Bend ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, built 2026",
+    "Price down 2.63%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 184,
+   "builder": "Meritage Homes",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 295990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/1714-revolution-way-missouri-city-tx-77459/17427594",
+   "address": "1714 Revolution Way, Missouri City 77459",
+   "area": "Missouri City",
+   "areaRank": 6,
+   "subdivision": "Lexington Village",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1431,
+   "year": 2025,
+   "dom": 107,
+   "hoa": "$600/yr",
+   "schools": "Fort Bend ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Built 2025",
+    "Price down 3.23%"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 210,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/1814-olive-pine-dr-fresno-tx-77545/12360742",
+   "address": "1814 Olive Pine Dr, Fresno 77545",
+   "area": "Fresno",
+   "areaRank": 7,
+   "subdivision": "Winfield Lakes Sec 14",
+   "price": 270000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2271,
+   "year": 2014,
+   "dom": 10,
+   "hoa": "$515/yr",
+   "schools": "Fort Bend ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "new-mechanicals"
+   ],
+   "highlights": [
+    "Brand-new HVAC Dec 2026",
+    "Paid-off solar"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 119,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 270000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2142-vermillion-oak-st-fresno-tx-77545/2525372",
+   "address": "2142 Vermillion Oak St, Fresno 77545",
+   "area": "Fresno",
+   "areaRank": 7,
+   "subdivision": "Winfield Lakes Sec 9",
+   "price": 275000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2169,
+   "year": 2007,
+   "dom": 16,
+   "hoa": "$550/yr",
+   "schools": "Fort Bend ISD",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Built 2007"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 127,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 275000
+    }
+   ]
+  },
+  {
+   "url": "https://www.redfin.com/TX/Needville/6806-Painted-Lady-Dr-77461/home/204870470",
+   "address": "6806 Painted Lady Dr, Needville 77461",
+   "area": "Needville",
+   "areaRank": 8,
+   "subdivision": "Monarch Landing: Coastline Collection",
+   "price": 286990,
+   "beds": 4,
+   "baths": 3.0,
+   "sqft": 2290,
+   "year": 2026,
+   "dom": 3,
+   "hoa": "None",
+   "schools": "Needville ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "New construction, just listed",
+    "Cut $3,000 (Dec 16)"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 125,
+   "builder": "Village Builders",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 289990
+    },
+    {
+     "date": "2026-12-16",
+     "price": 286990
+    }
+   ]
+  },
+  {
+   "url": "https://www.redfin.com/TX/Needville/14231-Golden-Wheat-Ln-77461/home/197922414",
+   "address": "14231 Golden Wheat Ln, Needville 77461",
+   "area": "Needville",
+   "areaRank": 8,
+   "subdivision": "Harvest Pointe",
+   "price": 289990,
+   "beds": 4,
+   "baths": 2.0,
+   "sqft": 2031,
+   "year": 2026,
+   "dom": 19,
+   "hoa": "None",
+   "schools": "Needville ISD",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "New construction, built 2026"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 143,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 289990
+    }
+   ]
+  },
+  {
+   "url": "https://www.redfin.com/TX/Needville/11115-Wild-Senna-Way-77461/home/207247099",
+   "address": "11115 Wild Senna Way, Needville 77461",
+   "area": "Needville",
+   "areaRank": 8,
+   "subdivision": "August Trails",
+   "price": 272990,
+   "beds": 4,
+   "baths": 2.0,
+   "sqft": 1796,
+   "year": 2026,
+   "dom": 4,
+   "hoa": "None",
+   "schools": "Needville ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "New construction, built 2026",
+    "Cut $7,000 (Dec 20)"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 152,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-13",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 279990
+    },
+    {
+     "date": "2026-12-20",
+     "price": 272990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2930-eden-trails-ln-richmond-tx-77406/12163758",
+   "address": "2930 Eden Trails Ln, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Rivers Edge",
+   "price": 289000,
+   "beds": 4,
+   "baths": 2.0,
+   "sqft": 2187,
+   "year": 2013,
+   "dom": 5,
+   "hoa": "$745/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed",
+    "Tax rate 2.3589"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 132,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 289000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/3226-calla-lily-trl-richmond-tx-77406/15226686",
+   "address": "3226 Calla Lily Trl, Richmond 77406",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "McCrary Meadows",
+   "price": 300000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1878,
+   "year": 2020,
+   "dom": 5,
+   "hoa": "$650/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "new-roof",
+    "new-mechanicals"
+   ],
+   "highlights": [
+    "Just listed",
+    "Newer roof and AC (no ages given)",
+    "Tax rate 2.6289"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 160,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 300000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/18822-fulvetta-haven-way-richmond-tx-77407/14450924",
+   "address": "18822 Fulvetta Haven Way, Richmond 77407",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Grand Vista",
+   "price": 299900,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1829,
+   "year": 2020,
+   "dom": 4,
+   "hoa": "$950/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed",
+    "Also for rent $2,200/mo",
+    "Tax rate 1.28"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 164,
+   "builder": "Taylor Morrison",
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299900
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/8019-thorncroft-manor-ln-richmond-tx-77407/2439262",
+   "address": "8019 Thorncroft Manor Ln, Richmond 77407",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Grand Mission Sec 12",
+   "price": 298000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1647,
+   "year": 2007,
+   "dom": 59,
+   "hoa": "$1,150/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Price reduced 6.88% per HAR",
+    "Tax rate 2.1659"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 181,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 298000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/8022-pinebrook-arbor-ct-richmond-tx-77407/15224535",
+   "address": "8022 Pinebrook Arbor Court, Richmond 77407",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Grand Vista",
+   "price": 299900,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1550,
+   "year": 2021,
+   "dom": 110,
+   "hoa": "$975/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Price reduced 13.07% per HAR",
+    "Also for rent $2,200/mo",
+    "Tax rate 1.9889"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 193,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299900
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/1703-goose-island-dr-rosenberg-tx-77469/15141552",
+   "address": "1703 Goose Island Dr, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Sunset Crossing Sec 3",
+   "price": 295000,
+   "beds": 4,
+   "baths": 2.0,
+   "sqft": 2061,
+   "year": 2020,
+   "dom": 3,
+   "hoa": "$725/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "new-roof"
+   ],
+   "highlights": [
+    "Just listed",
+    "Class 4 hurricane-rated roof installed 2024",
+    "Tax rate 2.7464"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 143,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 295000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2422-heath-ridge-ln-rosenberg-tx-77469/13725204",
+   "address": "2422 Heath Ridge Ln, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Trails At Seabourne Parke Sec 4",
+   "price": 270500,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1619,
+   "year": 2017,
+   "dom": 6,
+   "hoa": "$400/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed",
+    "Tax rate 2.7607"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 167,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 270500
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4636-bartagrass-dr-rosenberg-tx-77469/16217616",
+   "address": "4636 Bartagrass Dr, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Seabourne Landing Sec 3",
+   "price": 295000,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1627,
+   "year": 2023,
+   "dom": 3,
+   "hoa": "$580/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed",
+    "Tax rate 2.7407"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 181,
+   "builder": "Chesmar",
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 295000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4917-lemon-grove-ln-rosenberg-tx-77469/17664421",
+   "address": "4917 Lemon Grove Ln, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Evergreen",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1574,
+   "year": 2026,
+   "dom": 94,
+   "hoa": "$775/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, est. completion Dec 2026",
+    "Seller may contribute to closing costs",
+    "Tax rate 2.8489"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 191,
+   "builder": "D.R. Horton",
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/5235-santa-cruz-bay-dr-richmond-tx-77469/17759541",
+   "address": "5235 Santa Cruz Bay, Richmond 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Esperanza",
+   "price": 269990,
+   "beds": 4,
+   "baths": 3.0,
+   "sqft": 2233,
+   "year": 2027,
+   "dom": 4,
+   "hoa": "$1,400/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "New construction (Lucia plan)",
+    "Just listed",
+    "Tax rate 3.4417"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 121,
+   "builder": "Lennar",
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 269990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/718-rock-creek-dr-rosenberg-tx-77469/2398737",
+   "address": "718 Rock Creek Dr, Rosenberg 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Bonbrook Plantation South Sec 1",
+   "price": 300000,
+   "beds": 5,
+   "baths": 3.0,
+   "sqft": 2758,
+   "year": 2006,
+   "dom": 16,
+   "hoa": "$780/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "Price reduced 5.96% per HAR",
+    "Seller may contribute to closing costs",
+    "Handyman/investor, needs TLC",
+    "Tax rate 2.4289"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 109,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 300000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/8015-eagle-creek-dr-richmond-tx-77469/16953696",
+   "address": "8015 Eagle Creek Dr, Richmond 77469",
+   "area": "Richmond",
+   "areaRank": 4,
+   "subdivision": "Still Creek Ranch Sec 4",
+   "price": 299990,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 2100,
+   "year": 2023,
+   "dom": 3,
+   "hoa": "$450/yr",
+   "schools": "\u2014",
+   "flood": null,
+   "flags": [
+    "new"
+   ],
+   "highlights": [
+    "Just listed",
+    "Also for rent",
+    "Tax rate 2.7689"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 143,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299990
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/4910-culver-dr-rosenberg-tx-77471/12168572",
+   "address": "4910 Culver Dr, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Briarwood Crossing Sec 2",
+   "price": 299900,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 2388,
+   "year": 2012,
+   "dom": 163,
+   "hoa": "$1,320/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Price reduced 18.92% per HAR",
+    "Seller may contribute to closing costs",
+    "Tax rate 2.9089"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 126,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299900
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/842-willow-grove-dr-rosenberg-tx-77471/17638317",
+   "address": "842 Willow Grove Dr, Rosenberg 77471",
+   "area": "Rosenberg",
+   "areaRank": 5,
+   "subdivision": "Brookewater",
+   "price": 299590,
+   "beds": 3,
+   "baths": 2.0,
+   "sqft": 1612,
+   "year": 2026,
+   "dom": 104,
+   "hoa": "$1,200/yr",
+   "schools": "Lamar CISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "New construction, Ready Now",
+    "Cut $30,000 (Dec 17)",
+    "Tax rate 3.16"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 186,
+   "builder": "Taylor Morrison",
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 299590
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/2602-fawn-mountain-dr-fresno-tx-77545/12360656",
+   "address": "2602 Fawn Mountain Dr, Fresno 77545",
+   "area": "Fresno",
+   "areaRank": 7,
+   "subdivision": "Winfield Lakes Sec 17",
+   "price": 275000,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 3213,
+   "year": 2015,
+   "dom": 179,
+   "hoa": "$900/yr",
+   "schools": "Fort Bend ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut",
+    "stale"
+   ],
+   "highlights": [
+    "Price reduced 16.67% per HAR",
+    "Tax rate 2.7374"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 86,
+   "builder": null,
+   "status": "active",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 275000
+    }
+   ]
+  },
+  {
+   "url": "https://www.har.com/homedetail/6803-painted-lady-dr-needville-tx-77461/17754016",
+   "address": "6803 Painted Lady Dr, Needville 77461",
+   "area": "Needville",
+   "areaRank": 8,
+   "subdivision": "Monarch Landing",
+   "price": 295990,
+   "beds": 5,
+   "baths": 3.0,
+   "sqft": 2649,
+   "year": 2027,
+   "dom": 23,
+   "hoa": "$2,200/yr",
+   "schools": "Needville ISD",
+   "flood": null,
+   "flags": [
+    "new",
+    "price-cut"
+   ],
+   "highlights": [
+    "New construction (Napali plan)",
+    "Tax rate 3.55",
+    "Under Contract \u2014 verify status"
+   ],
+   "inspector": "Standard protocol when serious.",
+   "ppsf": 112,
+   "builder": "Lennar",
+   "status": "under-contract",
+   "firstSeen": "2026-12-20",
+   "lastVerified": "2026-12-23",
+   "priceHistory": [
+    {
+     "date": "2026-12-20",
+     "price": 295990
+    }
+   ]
   }
  ],
- "source_note": "Mid-week light refresh 2026-12-09: HAR complete in-band sweeps all 11 ZIPs (530 cards: 77469:98, 77406:36, 77407:41, 77477:14, 77489:46, 77450:42, 77429:52, 77471:67, 77459:55, 77545:34, 77461:45), no bot block. 219 canonical listings re-verified today (219 sweep-matched + 1 detail-checked retained). All 26 sweep-flagged price/status changes detail-confirmed; 49 detail pages read, no bot check. Price changes (10): 1035 Vista Pointe Dr, Fresno 77545 $299999->$285000; 11131 Caddo Maple Way, Needville 77461 $294990->$289990; 1206 Ricasoli Dr, Richmond, TX 77406 $269900->$254900; 18231 Sorrell Oaks Ln, Richmond 77407 $299000->$275000; 2610 Starry Sky Ln, Rosenberg 77471 $299990->$284990; 2630 Starry Sky Ln, Rosenberg 77471 $294990->$284990; 2643 Cottage Step Trl, Fresno 77545 $284900->$264900; 3802 Cloudbluff Ln, Richmond, TX 77469 $270000->$257500; 4611 Monarch Blue Ln, Fresno 77545 $299800->$295500; 6615 Sleepy Orange Ct, Needville 77461 $257990->$277990. Status changes (17): 17014 Morning Dusk Dr, Richmond 77407 active->under-contract; 1702 Revolution Way, Missouri City 77459 active->under-contract; 1715 Bear Spring, Rosenberg 77469 active->under-contract; 1719 Manchester Crossing Dr, Fresno 77545 active->under-contract; 2518 Cedar Ridge Dr, Needville 77471 active->under-contract; 3227 Fairhaven Ln, Rosenberg 77471 active->under-contract; 4712 Rosemary Creek Dr, Rosenberg 77469 active->under-contract; 5002 Natchez Trce, Arcola 77545 active->under-contract; 5815 Acacia Rose Ct, Richmond 77407 active->under-contract; 6739 Canyon Breeze Dr, Rosenberg 77471 active->under-contract; 6802 Spur Creek Dr, Rosenberg 77471 active->under-contract; 6827 Canyon Breeze Dr, Rosenberg 77471 active->under-contract; 6851 Canyon Breeze Dr, Rosenberg 77471 active->under-contract; 8039 George Crest Ln, Needville 77461 active->under-contract; 11119 August Sunset Dr, Needville 77461 under-contract->active; 6615 Sleepy Orange Ct, Needville 77461 under-contract->active; 6803 Canyon Breeze Dr, Rosenberg 77471 under-contract->active. Removals (22): 10415 Melida Dawn Way, Richmond 77406 ($284990) \u2014 sold Nov 30, 2026 (HAR detail); 11427 Harmony Summit Trce, Richmond 77406 ($290000) \u2014 sold Nov 25, 2026 (HAR detail); 1710 Mountain Echo Dr, Richmond 77469 ($293000) \u2014 sold Dec 2, 2026 (HAR detail); 21126 Amber Crossing Dr, Richmond 77406 ($284900) \u2014 sold Dec 4, 2026 (HAR detail); 2639 Magnolia Meadow Ln, Rosenberg 77471 ($274990) \u2014 sold Nov 30, 2026 (HAR detail); 2650 Starry Sky Ln, Rosenberg 77471 ($284990) \u2014 sold Nov 30, 2026 (HAR detail); 4614 Coopers Hill Trl, Rosenberg 77471 ($263000) \u2014 sold Dec 3, 2026 (HAR detail); 5215 Santa Cruz Bay, Richmond 77469 ($268990) \u2014 sold Nov 30, 2026 (HAR detail; Zillow link sign-in-gated); 6210 Mason Way, Rosenberg 77471 ($259900) \u2014 sold Dec 3, 2026 (HAR detail); 6515 Little Yellow Ct, Needville 77461 ($297990) \u2014 sold Nov 30, 2026 (HAR detail); 6518 Little Yellow Ct, Needville 77461 ($252990) \u2014 sold Nov 30, 2026 (HAR detail; Zillow link sign-in-gated); 6614 Sleepy Orange Ct, Needville 77461 ($263990) \u2014 sold Nov 30, 2026 (HAR detail); 6719 Canyon Breeze Dr, Rosenberg 77471 ($289990) \u2014 sold Nov 30, 2026 (HAR detail); 6726 Canyon Breeze Dr, Rosenberg 77471 ($269990) \u2014 sold Nov 30, 2026 (HAR detail); 6902 Papillon Ln, Needville 77461 ($267990) \u2014 sold Nov 30, 2026 (HAR detail; Zillow showed Off market only); 6915 Papillon Ln, Needville 77461 ($273990) \u2014 sold Nov 30, 2026 (HAR detail); 9219 Summer Valley Ln, Richmond 77407 ($285000) \u2014 sold Dec 2, 2026 (HAR detail; Zillow showed Off market only); 11111 August Sunset Dr, Needville 77461 ($294990) \u2014 not for sale (HAR detail); 11127 Caddo Maple Way, Needville 77461 ($274990) \u2014 not for sale (HAR detail); 1312 Barton Creek Ln, Rosenberg 77471 ($279999) \u2014 not for sale (HAR detail); 2734 Sage Bluff Ave, Richmond 77469 ($299999) \u2014 not for sale (HAR detail); 2618 Starry Sky Ln, Rosenberg 77471 ($254990) \u2014 cut to $249,990 Dec 3 + under contract \u2014 below the $250K band (builder detail). Detail checks: 10415 Melida Dawn Way, Richmond 77406: sold Nov 30, 2026 (HAR detail); 11427 Harmony Summit Trce, Richmond 77406: sold Nov 25, 2026 (HAR detail); 1710 Mountain Echo Dr, Richmond 77469: sold Dec 2, 2026 (HAR detail); 21126 Amber Crossing Dr, Richmond 77406: sold Dec 4, 2026 (HAR detail); 2639 Magnolia Meadow Ln, Rosenberg 77471: sold Nov 30, 2026 (HAR detail); 2650 Starry Sky Ln, Rosenberg 77471: sold Nov 30, 2026 (HAR detail); 4614 Coopers Hill Trl, Rosenberg 77471: sold Dec 3, 2026 (HAR detail); 5215 Santa Cruz Bay, Richmond 77469: sold Nov 30, 2026 (HAR detail; Zillow link sign-in-gated); 6210 Mason Way, Rosenberg 77471: sold Dec 3, 2026 (HAR detail); 6515 Little Yellow Ct, Needville 77461: sold Nov 30, 2026 (HAR detail); 6518 Little Yellow Ct, Needville 77461: sold Nov 30, 2026 (HAR detail; Zillow link sign-in-gated); 6614 Sleepy Orange Ct, Needville 77461: sold Nov 30, 2026 (HAR detail); 6719 Canyon Breeze Dr, Rosenberg 77471: sold Nov 30, 2026 (HAR detail); 6726 Canyon Breeze Dr, Rosenberg 77471: sold Nov 30, 2026 (HAR detail); 6902 Papillon Ln, Needville 77461: sold Nov 30, 2026 (HAR detail; Zillow showed Off market only); 6915 Papillon Ln, Needville 77461: sold Nov 30, 2026 (HAR detail); 9219 Summer Valley Ln, Richmond 77407: sold Dec 2, 2026 (HAR detail; Zillow showed Off market only); 11111 August Sunset Dr, Needville 77461: not for sale (HAR detail); 11127 Caddo Maple Way, Needville 77461: not for sale (HAR detail); 1312 Barton Creek Ln, Rosenberg 77471: not for sale (HAR detail); 2734 Sage Bluff Ave, Richmond 77469: not for sale (HAR detail); 2618 Starry Sky Ln, Rosenberg 77471: cut to $249,990 Dec 3 + under contract \u2014 below the $250K band (builder detail); 3330 Brushy Marsh Dr, Richmond 77406: still for sale $299,000, FSBO, DOM 163 (Redfin detail). Notes: 4611 Monarch Blue Ln also listed for rent $2,245/mo; 18231 Sorrell Oaks Ln open house Sat Dec 12. HAR cards show no DOM; DOM carried forward except detail-verified updates. New sweep URLs (36 rows not in canonical/seen) logged to scan-2026-12-09/new-urls.txt for Sunday screening \u2014 no new matches added this run.",
+ "source_note": "Mid-week light refresh 2026-12-23: HAR complete in-band sweeps all 11 ZIPs (516 cards returned of 518; 2 Coming Soon excluded; 77477:11, 77489:44, 77450:39, 77429:43, 77406:32, 77407:40, 77469:100, 77471:75, 77459:53, 77545:34, 77461:45), no bot block. 223/232 canonical sweep-matched; 36 detail pages read (27 flagged + 9 absent), all loaded, no bot check or sign-in gate. Price changes (16): 1015 Cedar Place Ln, Missouri City 77459 $284690->$279690; 1018 Cedar Place Ln, Missouri City 77459 $269840->$259840; 1027 Cedar Place Ln, Missouri City 77459 $284790->$279790; 12627 Sunny Fields Ln, Needville 77461 $289990->$294990; 2603 Magnolia Meadow Ln, Rosenberg 77471 $259990->$264990; 4712 Rosemary Creek Dr, Rosenberg 77469 $289990->$299990; 5514 Dovish Brook Ln, Richmond 77469 $287990->$282990; 5530 Dovish Brook Ln, Richmond 77469 $285990->$280990; 5531 Dovish Brook Ln, Richmond 77469 $266990->$261990; 6706 Sleepy Orange Ct, Needville 77461 $272990->$270990; 6723 Sleepy Orange Ct, Needville 77461 $293990->$295990; 6914 Papillon Ln, Needville 77461 $277990->$272990; 6918 Papillon Ln, Needville 77461 $259990->$254990; 6919 Papillon Ln, Needville 77461 $262900->$257900; 6926 Papillon Ln, Needville 77461 $260990->$256990; 8211 Rustic Pine Trl, Richmond, TX 77469 $265990->$260990. Status changes (12): 11138 Overland Trail Dr, Richmond 77406 active->under-contract; 1335 Kane Ct, Rosenberg 77471 active->under-contract; 1719 Manchester Crossing Dr, Fresno 77545 under-contract->active; 195 Copper Stream Ln, Richmond 77406 active->under-contract; 4712 Rosemary Creek Dr, Rosenberg 77469 under-contract->active; 5412 Kindred St, Rosenberg 77471 active->under-contract; 5819 Madison Trail Dr, Richmond 77469 pending->under-contract; 5834 Madison Trail Dr, Richmond 77469 active->under-contract; 6627 Sleepy Orange Ct, Needville 77461 active->under-contract; 6803 Painted Lady Dr, Needville 77461 active->under-contract; 8110 Saragosa Blue Ln, Richmond 77407 active->under-contract; 9714 Stratton Ridge Dr, Richmond 77406 under-contract->active. Removals (7): 1006 Cove Crest Trl, Fresno 77545 ($260000) \u2014 sold Dec 22, 2026 (HAR detail); 5523 Twilight Thicket Ln, Richmond 77469 ($265990) \u2014 sold Dec 18, 2026 (Redfin detail); 5650 Pleasant Falls Dr, Richmond, TX 77407 ($298000) \u2014 sold Dec 21, 2026 (HAR detail); 5807 Cherry Meadows St, Rosenberg 77469 ($294990) \u2014 sold Dec 16, 2026 (HAR detail); 5839 Madison Trail Drive, Richmond 77469 ($254230) \u2014 HAR detail 404, absent from sweep; 7526 Tipton Meadow Way, Richmond 77469 ($254900) \u2014 not for sale (HAR detail); 8334 Vacek Crossing Way, Richmond 77469 ($288000) \u2014 sold Dec 18, 2026 (HAR detail). Absent retained: 14231 Golden Wheat Ln FOR SALE $289,990 DOM 19 (Redfin); 3330 Brushy Marsh Dr FOR SALE $299,000 FSBO (Redfin). HAR cards show no DOM; DOM carried forward except detail-verified updates. No new discovery this run \u2014 genuinely-new sweep rows held for Sunday screening.",
  "removed_over_20_years": [
   {
    "address": "12230 Meadowdale Dr, Meadows Place, TX 77477",
@@ -11998,6 +12547,228 @@
    "year": 1979,
    "price": 299000,
    "reason": "Built 1979 \u2014 pre-2006 age filter (HAR re-run sweep, Dec 6)"
+  },
+  {
+   "address": "3019 N Main St, Stafford, TX 77477",
+   "year": 1956,
+   "price": 280000,
+   "reason": "Built 1956 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "12223 Alston, Stafford",
+   "year": 1973,
+   "price": 299900,
+   "reason": "Built 1973 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "15207 Chasehill Ln, Missouri City, TX 77489",
+   "year": 1970,
+   "price": 275000,
+   "reason": "Built 1970 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "15606 Appleridge Dr, Missouri City, TX 77489",
+   "year": 2000,
+   "price": 270000,
+   "reason": "Built 2000 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "22107 Kenlake Dr, Katy, TX 77450",
+   "year": 1980,
+   "price": 289000,
+   "reason": "Built 1980 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "1330 Three Forks Dr, Katy, TX 77450",
+   "year": 1996,
+   "price": 279990,
+   "reason": "Built 1996 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "1206 Red Rock Canyon Dr, Katy, TX 77450",
+   "year": 1983,
+   "price": 299999,
+   "reason": "Built 1983 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "13303 Ravens Caw Ln, Cypress, TX 77429",
+   "year": 1984,
+   "price": 280000,
+   "reason": "Built 1984 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "18418 Austin Oak Ln, Richmond, TX 77407",
+   "year": 2005,
+   "price": 289900,
+   "reason": "Built 2005 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "20114 Longheath Dr, Richmond, TX 77407",
+   "year": 2005,
+   "price": 300000,
+   "reason": "Built 2005 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "2211 N Belmont, Richmond, TX 77469",
+   "year": 1974,
+   "price": 284990,
+   "reason": "Built 1974 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "2016 Meadow, Richmond, TX 77469",
+   "year": 1973,
+   "price": 295000,
+   "reason": "Built 1973 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "5931 Mettler, Richmond, TX 77469",
+   "year": 2002,
+   "price": 300000,
+   "reason": "Built 2002 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "2038 Quail Grove, Missouri City, TX 77459",
+   "year": 1976,
+   "price": 259900,
+   "reason": "Built 1976 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "10410 Caribou Cv, Missouri City, TX 77459",
+   "year": 2004,
+   "price": 265000,
+   "reason": "Built 2004 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "3219 Meadowview, Missouri City, TX 77459",
+   "year": 1976,
+   "price": 279000,
+   "reason": "Built 1976 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "10218 Cherry Laurel, Missouri City, TX 77459",
+   "year": 2000,
+   "price": 256500,
+   "reason": "Built 2000 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "2607 Glenn Lakes Ln, Missouri City",
+   "year": 1979,
+   "price": 255000,
+   "reason": "Built 1979 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "3114 Rimrock Dr, Missouri City",
+   "year": 1987,
+   "price": 299900,
+   "reason": "Built 1987 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "3907 Cedar Valley, Missouri City, TX 77459",
+   "year": 1984,
+   "price": 299000,
+   "reason": "Built 1984 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "426 Fern Meadow, Missouri City, TX 77459",
+   "year": 1992,
+   "price": 299900,
+   "reason": "Built 1992 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "8435 Altimore, Needville, TX 77461",
+   "year": 1960,
+   "price": 299999,
+   "reason": "Built 1960 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "12826 White Pine Village Dr, Cypress, TX",
+   "year": 1984,
+   "price": 274900,
+   "reason": "Built 1984 \u2014 pre-2006 age filter (Dec 13 scan)"
+  },
+  {
+   "address": "1703 Cobblestone Ct, Richmond 77406",
+   "year": 1983,
+   "price": 299000,
+   "reason": "Built 1983 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "18242 Mayfield Meadow Ln, Richmond 77407",
+   "year": 2004,
+   "price": 298500,
+   "reason": "Built 2004 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "4926 Lake Gladewater Ct, Richmond 77407",
+   "year": 2004,
+   "price": 298000,
+   "reason": "Built 2004 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "220 Tara Plantation Dr, Richmond 77469",
+   "year": 1983,
+   "price": 252500,
+   "reason": "Built 1983 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "7014 Gettysburg Dr, Richmond 77469",
+   "year": 1981,
+   "price": 260000,
+   "reason": "Built 1981 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "1212 Gerona Dr, Rosenberg 77471",
+   "year": 2000,
+   "price": 250000,
+   "reason": "Built 2000 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "147 Concordia Dr, Katy 77450",
+   "year": 1978,
+   "price": 270000,
+   "reason": "Built 1978 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "1122 E Red Rock Canyon St N, Katy 77450",
+   "year": 1979,
+   "price": 269750,
+   "reason": "Built 1979 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "543 Oak Dale Dr, Stafford 77477",
+   "year": 1981,
+   "price": 279000,
+   "reason": "Built 1981 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "9715 Folknoll Dr, Stafford 77477",
+   "year": 1973,
+   "price": 270000,
+   "reason": "Built 1973 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "15611 Briar Spring Ct, Missouri City 77489",
+   "year": 1979,
+   "price": 255000,
+   "reason": "Built 1979 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "18219 Valebluff Ln, Cypress 77429",
+   "year": 2005,
+   "price": 285000,
+   "reason": "Built 2005 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "14626 Hazy Ridge Ln, Cypress 77429",
+   "year": 2002,
+   "price": 280000,
+   "reason": "Built 2002 \u2014 pre-2006 age filter (Dec 20 scan)"
+  },
+  {
+   "address": "4423 Eaglewood Trail Dr, Fresno 77545",
+   "year": 1997,
+   "price": 279000,
+   "reason": "Built 1997 \u2014 pre-2006 age filter (Dec 20 scan)"
   }
  ],
  "removed_55plus": [

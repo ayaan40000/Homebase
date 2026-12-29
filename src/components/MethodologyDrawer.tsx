@@ -1,4 +1,5 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
+import { useFocusTrap } from '../lib/useFocusTrap'
 
 export default function MethodologyDrawer({
   open,
@@ -7,6 +8,12 @@ export default function MethodologyDrawer({
   open: boolean
   onClose: () => void
 }) {
+  const panelRef = useRef<HTMLDivElement>(null)
+  const closeRef = useRef<HTMLButtonElement>(null)
+  useFocusTrap(open, panelRef)
+  useEffect(() => {
+    if (open) closeRef.current?.focus()
+  }, [open])
   useEffect(() => {
     if (!open) return
     const onKey = (e: KeyboardEvent) => {
@@ -20,6 +27,7 @@ export default function MethodologyDrawer({
   return (
     <div className="drawer-backdrop" onClick={onClose}>
       <div
+        ref={panelRef}
         className="drawer"
         role="dialog"
         aria-modal="true"
@@ -30,7 +38,7 @@ export default function MethodologyDrawer({
           <h2 id="method-title" className="section-title">
             How scoring works
           </h2>
-          <button className="btn-ghost" onClick={onClose} aria-label="Close methodology">
+          <button type="button" ref={closeRef} className="btn-ghost" onClick={onClose} aria-label="Close methodology">
             Close
           </button>
         </div>

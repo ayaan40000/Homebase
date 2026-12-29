@@ -1,37 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { AREAS, AREA_COLORS } from '../lib/types'
+import { useFocusTrap } from '../lib/useFocusTrap'
 
-export type SortKey =
-  | 'composite'
-  | 'deal'
-  | 'book'
-  | 'price-asc'
-  | 'price-desc'
-  | 'ppsf'
-  | 'dom'
-  | 'year'
-
-export interface Filters {
-  query: string
-  areas: string[]
-  sort: SortKey
-  underAnchor: boolean
-  score70: boolean
-  isNew: boolean
-  priceCuts: boolean
-  schools8: boolean
-}
-
-export const DEFAULT_FILTERS: Filters = {
-  query: '',
-  areas: [],
-  sort: 'composite',
-  underAnchor: false,
-  score70: false,
-  isNew: false,
-  priceCuts: false,
-  schools8: false,
-}
+export type { Filters, SortKey } from '../lib/filter'
+export { DEFAULT_FILTERS } from '../lib/filter'
+import type { Filters, SortKey } from '../lib/filter'
+import { DEFAULT_FILTERS } from '../lib/filter'
 
 const QUICK: Array<{ key: 'underAnchor' | 'score70' | 'isNew' | 'priceCuts' | 'schools8'; label: string }> = [
   { key: 'underAnchor', label: 'Under $301K anchor' },
@@ -83,6 +57,8 @@ export default function ControlDeck({
   const [draft, setDraft] = useState<Filters>(filters)
   const filtersBtnRef = useRef<HTMLButtonElement>(null)
   const closeBtnRef = useRef<HTMLButtonElement>(null)
+  const sheetRef = useRef<HTMLDivElement>(null)
+  useFocusTrap(sheetOpen, sheetRef)
 
   const badge = activeFilterCount(filters)
   const draftCount = countFor ? countFor(draft) : shown
@@ -194,6 +170,7 @@ export default function ControlDeck({
       {sheetOpen && (
         <div className="sheet-backdrop" onClick={discard}>
           <div
+            ref={sheetRef}
             className="filter-sheet"
             role="dialog"
             aria-modal="true"

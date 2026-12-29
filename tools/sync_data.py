@@ -65,6 +65,14 @@ def main() -> int:
     if "listings" not in data or not isinstance(data["listings"], list):
         print("source has no listings array", file=sys.stderr)
         return 1
+    # Preflight everything that can fail BEFORE overwriting the published
+    # payload: a half-synced repo (new listings, stale delta) is exactly
+    # what the publish guard exists to catch, so don't create one.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from make_delta import atomic_write_text, compute_delta, update_history
+    if not data.get("generated"):
+        print("source has no 'generated' date — sync stopped", file=sys.stderr)
+        return 1
     text = json.dumps(data, indent=1)
     hits = privacy_scan(text)
     if hits:
@@ -72,21 +80,30 @@ def main() -> int:
         for h in hits:
             print(f"  {h}", file=sys.stderr)
         return 2
-    dest.parent.mkdir(parents=True, exist_ok=True)
     prev = None
+    prev_text = None
     if dest.exists():
-        prev = json.loads(dest.read_text())
-        dest.with_suffix(".json.prev").write_text(dest.read_text())
-    dest.write_text(text)
+        prev_text = dest.read_text()
+        prev = json.loads(prev_text)
+    try:
+        delta = compute_delta(prev or {"listings": []}, data,
+                              data.get("generated", ""))
+        hist_path = dest.parent / "delta-history.json"
+        if hist_path.exists():
+            json.loads(hist_path.read_text())  # corrupt history stops sync
+    except ValueError as e:
+        print(f"sync stopped before writing anything: {e}", file=sys.stderr)
+        return 1
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if prev_text is not None:
+        atomic_write_text(dest.with_suffix(".json.prev"), prev_text)
+    atomic_write_text(dest, text)
     print(f"synced {len(data['listings'])} listings -> {dest} (privacy scan clean)")
     # Phase 1: mechanical run delta vs the previous published payload.
     # Phase 2: the same delta is prepended to data/delta-history.json and
     # copied to src/data/delta.json for the app's "What changed" view.
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from make_delta import compute_delta, update_history
-    delta = compute_delta(prev or {"listings": []}, data, data.get("generated", ""))
     delta_text = json.dumps(delta, indent=1)
-    (dest.parent / "delta.json").write_text(delta_text)
+    atomic_write_text(dest.parent / "delta.json", delta_text)
     goal_copy = Path.home() / (
         "workspace/goals/houston-home-watch-250k-300k-sfh/hidden_files/delta-latest.json")
     try:
