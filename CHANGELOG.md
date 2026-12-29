@@ -52,6 +52,25 @@ with the next Wednesday bulk push (README+CHANGELOG in the same push).
   note wording fixed below-band/below-tier edges (scores unchanged on
   current data: 0 score diffs, 1 note diff). Scorer tests 5 → 8.
 
+- **Final integration pass (Dec 29, same entry):** `npm test` failed in a
+  clean shell (`cargo: not found` — rustup bin not on PATH); `test:scorer`
+  now prepends `$HOME/.cargo/bin`. Wednesday dry-run simulated from a clean
+  HEAD checkout + only the push list, running CI's exact steps (cargo build,
+  scorer regen Oct 25/128 → Dec 27/252, `npm run build`): main chunk 53.42kB,
+  vendor 221.70kB, scored data chunk 822.60kB (gzip 62.25kB), lazy
+  Changes/Charter/Coverage chunks, base `/Homebase/` in dist, bundle stamped
+  2026-12-27. The push list must include more than the usual 10 data paths
+  this once: omitting `src/data/charter.ts` fails CI typecheck
+  (CharterPanel imports `currentCycle`) and omitting `scorer/weights.json`
+  fails the scorer (`no area config for area 'Needville'` — weights gained
+  Rosenberg/Missouri City/Fresno/Needville). Full 40-path list is in
+  lean-weekly `WED-PREP-2026-12-30.md`. Not in the push: scored.json copies
+  (CI regenerates), icon PNGs (prebuild generates), `CLAUDE.md` /
+  `DEVELOPMENT-PLAN-2026-11.md` (stay local; CLAUDE.md carries a phone
+  number), and the deploy.yml retry step from the Nov 26 entry — still
+  unpushed, held out of the Wednesday bulk push until the token's workflow
+  scope is confirmed so it cannot fail the whole publish.
+
 ## 2026-12-27 — Sunday scan published same day (owner-approved exception)
 
 Owner approved publishing the Dec 27, 2026 Sunday scan immediately instead of

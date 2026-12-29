@@ -34,7 +34,7 @@ counterpart.
   section with a point-wise note — one generated bullet per Book criterion
   (size, $/sqft value tier, price band, tax) stating whether the home
   matches the Book and by how much. Explore can also sort by Book Match,
-  and `CLAUDE.md` at the repo root is the project handoff brief.
+  Explore can also sort by Book Match.
 - **What changed** — a dedicated view rendering the run delta
   (`data/delta.json`): new homes, price cuts and rises with $ and %, status
   changes and removals, newest run first (the last 12 runs are kept in
