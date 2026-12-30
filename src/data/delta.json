@@ -1,6 +1,142 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "runs": [
+  {
+   "generated": "2026-12-30",
+   "previousCount": 252,
+   "currentCount": 244,
+   "added": [],
+   "removed": [
+    {
+     "address": "1022 Cedar Place Ln, Missouri City 77459",
+     "url": "https://www.zillow.com/homedetails/1022-Cedar-Place-Ln-Missouri-City-TX-77459/461933117_zpid/",
+     "price": 264990
+    },
+    {
+     "address": "11306 Overland Trail Dr, Richmond 77406",
+     "url": "https://www.har.com/homedetail/11306-overland-trail-dr-richmond-tx-77406/2408367?lid=10959153",
+     "price": 259000
+    },
+    {
+     "address": "1702 Revolution Way, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1702-revolution-way-missouri-city-tx-77459/17427591",
+     "price": 289990
+    },
+    {
+     "address": "2622 Starry Sky Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2622-starry-sky-ln-rosenberg-tx-77471/17667524",
+     "price": 289990
+    },
+    {
+     "address": "6430 Indigo Cliff Dr, Rosenberg 77469",
+     "url": "https://www.redfin.com/TX/Rosenberg/6430-Indigo-Cliff-Dr-77469/home/169847597",
+     "price": 265000
+    },
+    {
+     "address": "6619 Canary Knoll Ct, Richmond 77469",
+     "url": "https://www.har.com/homedetail/6619-canary-knoll-ct-richmond-tx-77469/17424217",
+     "price": 299556
+    },
+    {
+     "address": "6802 Spur Creek Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6802-spur-creek-dr-rosenberg-tx-77471/17659423",
+     "price": 279990
+    },
+    {
+     "address": "6839 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6839-canyon-breeze-dr-rosenberg-tx-77471/17664569",
+     "price": 294990
+    }
+   ],
+   "priceChanged": [
+    {
+     "address": "1714 Revolution Way, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1714-revolution-way-missouri-city-tx-77459/17427594",
+     "from": 299990,
+     "to": 289990,
+     "change": -10000,
+     "pct": -3.33
+    },
+    {
+     "address": "1718 Revolution Way, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1718-revolution-way-missouri-city-tx-77459/17427595",
+     "from": 294990,
+     "to": 289990,
+     "change": -5000,
+     "pct": -1.69
+    },
+    {
+     "address": "1734 Revolution Way, Missouri City 77459",
+     "url": "https://www.har.com/homedetail/1734-revolution-way-missouri-city-tx-77459/17427599",
+     "from": 299990,
+     "to": 289990,
+     "change": -10000,
+     "pct": -3.33
+    },
+    {
+     "address": "18231 Sorrell Oaks Ln, Richmond 77407",
+     "url": "https://www.har.com/homedetail/18231-sorrell-oaks-ln-richmond-tx-77407/2510066",
+     "from": 275000,
+     "to": 250000,
+     "change": -25000,
+     "pct": -9.09
+    },
+    {
+     "address": "2643 Sunset Bluff Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2643-sunset-bluff-ln-rosenberg-tx-77471/17688814",
+     "from": 299990,
+     "to": 294990,
+     "change": -5000,
+     "pct": -1.67
+    },
+    {
+     "address": "6843 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6843-canyon-breeze-dr-rosenberg-tx-77471/17666706",
+     "from": 274990,
+     "to": 269990,
+     "change": -5000,
+     "pct": -1.82
+    }
+   ],
+   "statusChanged": [
+    {
+     "address": "11115 Wild Senna Way, Needville 77461",
+     "url": "https://www.redfin.com/TX/Needville/11115-Wild-Senna-Way-77461/home/207247099",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "1814 Olive Pine Dr, Fresno 77545",
+     "url": "https://www.har.com/homedetail/1814-olive-pine-dr-fresno-tx-77545/12360742",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "2630 Starry Sky Ln, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/2630-starry-sky-ln-rosenberg-tx-77471/17663038",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "5530 Dovish Brook Ln, Richmond 77469",
+     "url": "https://www.har.com/homedetail/5530-dovish-brook-ln-richmond-tx-77469/17690220",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6703 Sleepy Orange Ct, Needville 77461",
+     "url": "https://www.har.com/homedetail/6703-sleepy-orange-ct-needville-tx-77461/17667130",
+     "from": "active",
+     "to": "under-contract"
+    },
+    {
+     "address": "6743 Canyon Breeze Dr, Rosenberg 77471",
+     "url": "https://www.har.com/homedetail/6743-canyon-breeze-dr-rosenberg-tx-77471/17664535",
+     "from": "active",
+     "to": "under-contract"
+    }
+   ]
+  },
   {
    "generated": "2026-12-27",
    "previousCount": 225,

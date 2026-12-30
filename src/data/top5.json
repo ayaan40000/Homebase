@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "method": "Ranked by Composite Home Score desc; tie-break lower price, then lower DOM (null DOM last); 'flip'-flagged listings excluded (none in current data).",
  "top5": [
   {
@@ -13,7 +13,7 @@
    "sqft": 2301,
    "year": 2010,
    "dom": 33,
-   "ppsf": 130,
+   "ppsf": 130.0,
    "url": "https://www.har.com/homedetail/3322-aegean-dr-missouri-city-tx-77459/8533169",
    "composite_home_score": 76.8,
    "deal_score": 69.2,
@@ -35,7 +35,7 @@
    "sqft": 2198,
    "year": 2024,
    "dom": 196,
-   "ppsf": 136,
+   "ppsf": 136.0,
    "url": "https://www.har.com/homedetail/1531-noble-park-dr-missouri-city-tx-77459/16567608",
    "composite_home_score": 70.5,
    "deal_score": 58.8,
@@ -44,8 +44,8 @@
    "flags": [
     "new"
    ],
-   "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
-   "status_caution": "Under Contract \u2014 verify status (source highlight)"
+   "status_caution": "Under Contract \u2014 verify status (source highlight)",
+   "reason": "Composite 70.5 (Deal 58.8): $136/sqft; DOM 196; built 2024. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first."
   },
   {
    "rank": 3,
@@ -58,7 +58,7 @@
    "sqft": 2758,
    "year": 2006,
    "dom": 23,
-   "ppsf": 107,
+   "ppsf": 107.0,
    "url": "https://www.har.com/homedetail/718-rock-creek-dr-rosenberg-tx-77469/2398737",
    "composite_home_score": 70.3,
    "deal_score": 74.4,
@@ -81,7 +81,7 @@
    "sqft": 2443,
    "year": 2008,
    "dom": 15,
-   "ppsf": 123,
+   "ppsf": 123.0,
    "url": "https://www.har.com/homedetail/195-copper-stream-richmond-tx-77406/10094448",
    "composite_home_score": 70.3,
    "deal_score": 74.4,
@@ -91,8 +91,8 @@
     "new",
     "price-cut"
    ],
-   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; DOM 15; built 2008. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
-   "status_caution": "Under Contract \u2014 verify status (source highlight)"
+   "status_caution": "Under Contract \u2014 verify status (source highlight)",
+   "reason": "Composite 70.3 (Deal 74.4): $123/sqft; DOM 15; built 2008. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first."
   },
   {
    "rank": 5,
@@ -105,7 +105,7 @@
    "sqft": 2392,
    "year": 2017,
    "dom": 34,
-   "ppsf": 125,
+   "ppsf": 125.0,
    "url": "https://www.har.com/homedetail/9714-stratton-ridge-richmond-tx-77406/13504535",
    "composite_home_score": 70.0,
    "deal_score": 73.9,
@@ -115,8 +115,8 @@
     "new",
     "price-cut"
    ],
-   "reason": "Composite 70.0 (Deal 73.9): $125/sqft; DOM 34; built 2017. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first.",
-   "status_caution": "Under Contract \u2014 verify status (source highlight)"
+   "status_caution": "Under Contract \u2014 verify status (source highlight)",
+   "reason": "Composite 70.0 (Deal 73.9): $125/sqft; DOM 34; built 2017. \u2014 flagged 'Under Contract \u2014 verify status' in the source, so confirm availability first."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "disclaimer": "Online screen only. Tax \u22642.30%, full flood protocol, campus verification, and inspection still required before touring. DOM mixes Redfin/HAR days-on-market with Zillow days-on-Zillow. Inspector: Liju Varghese, Calv's Inspection Services LLC, TREC #27107-PI, 832-812-9675.",
- "generated": "2026-12-27",
+ "generated": "2026-12-30",
  "listings": [
   {
    "url": "https://www.zillow.com/homedetails/1027-Sweet-Pine-Dr-Katy-TX-77450/121105281_zpid/",
@@ -24,7 +24,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -54,7 +54,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -89,7 +89,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -125,7 +125,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -160,51 +160,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
      "price": 269000
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/11306-overland-trail-dr-richmond-tx-77406/2408367?lid=10959153",
-   "address": "11306 Overland Trail Dr, Richmond 77406",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Canyon Village At Westheimer Lakes Sec 1",
-   "price": 259000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1880,
-   "year": 2007,
-   "dom": 36,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "Cut $29,000 (8/31)",
-    "Cut to $259,000 (Nov 15; was $270,000)",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 138,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 270000
-    },
-    {
-     "date": "2026-11-15",
-     "price": 259000
     }
    ]
   },
@@ -237,7 +197,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -279,7 +239,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -328,7 +288,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -368,7 +328,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -402,7 +362,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -436,7 +396,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -471,7 +431,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -515,7 +475,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -551,7 +511,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -581,7 +541,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -614,7 +574,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -647,7 +607,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -683,7 +643,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -718,7 +678,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -752,7 +712,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -787,7 +747,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -819,7 +779,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -855,7 +815,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -892,7 +852,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -932,7 +892,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -974,7 +934,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1009,7 +969,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-09-28",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1045,7 +1005,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1088,7 +1048,7 @@
    "builder": "Lennar",
    "status": "under-contract",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1141,7 +1101,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1174,7 +1134,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1212,7 +1172,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1249,7 +1209,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-10-18",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1283,7 +1243,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1317,7 +1277,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1353,7 +1313,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1396,7 +1356,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1432,7 +1392,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1464,7 +1424,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1499,7 +1459,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1529,14 +1489,15 @@
    "highlights": [
     "New construction",
     "Cut $5,000 (Dec 16)",
-    "Cut $5,000 (Dec 23)"
+    "Cut $5,000 (Dec 23)",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 143,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1580,7 +1541,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1626,7 +1587,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1639,41 +1600,6 @@
     {
      "date": "2026-11-15",
      "price": 289070
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6619-canary-knoll-ct-richmond-tx-77469/17424217",
-   "address": "6619 Canary Knoll Ct, Richmond 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Arabella On the Prairie",
-   "price": 299556,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1512,
-   "year": 2026,
-   "dom": 76,
-   "hoa": "\u2014",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "price-cut"
-   ],
-   "highlights": [
-    "New construction",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 198,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-07",
-     "price": 299556
     }
    ]
   },
@@ -1699,7 +1625,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1734,7 +1660,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1772,7 +1698,7 @@
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-11-07",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-07",
@@ -1816,7 +1742,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -1854,7 +1780,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -1891,7 +1817,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -1929,7 +1855,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -1968,7 +1894,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2004,7 +1930,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2041,7 +1967,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2081,7 +2007,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2120,7 +2046,7 @@
    "builder": "KB Home",
    "status": "under-contract",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2161,7 +2087,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2197,7 +2123,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-15",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2225,7 +2151,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 118,
    "price": 266990,
    "priceHistory": [
@@ -2261,7 +2187,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 121,
    "price": 272990,
    "priceHistory": [
@@ -2297,7 +2223,7 @@
    ],
    "hoa": "$183/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 103,
    "price": 288990,
    "priceHistory": [
@@ -2334,7 +2260,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 141,
    "price": 259990,
    "priceHistory": [
@@ -2372,7 +2298,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 143,
    "price": 264990,
    "priceHistory": [
@@ -2412,7 +2338,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 151,
    "price": 269990,
    "priceHistory": [
@@ -2452,7 +2378,7 @@
    ],
    "hoa": "$71/mo",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 161,
    "price": 286990,
    "priceHistory": [
@@ -2490,7 +2416,7 @@
    ],
    "hoa": "$60/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 138,
    "price": 284995,
    "priceHistory": [
@@ -2532,7 +2458,7 @@
    ],
    "hoa": "$65/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 113,
    "price": 299900,
    "priceHistory": [
@@ -2569,7 +2495,7 @@
    ],
    "hoa": "\u2014",
    "inspector": "Thin record \u2014 verify details before touring.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 152,
    "price": 264900,
    "priceHistory": [
@@ -2610,7 +2536,7 @@
    ],
    "hoa": "$45/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 111,
    "price": 264900,
    "priceHistory": [
@@ -2650,7 +2576,7 @@
    ],
    "hoa": "$54/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 168,
    "price": 299000,
    "priceHistory": [
@@ -2686,7 +2612,7 @@
    ],
    "hoa": "$43/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 141,
    "price": 299900,
    "priceHistory": [
@@ -2722,7 +2648,7 @@
    ],
    "hoa": "$54/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 188,
    "price": 271990,
    "priceHistory": [
@@ -2762,7 +2688,7 @@
    ],
    "hoa": "$92/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 164,
    "price": 279690,
    "priceHistory": [
@@ -2814,7 +2740,7 @@
    ],
    "hoa": "$92/mo",
    "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "ppsf": 150,
    "price": 259840,
    "priceHistory": [
@@ -2847,48 +2773,6 @@
    "year": 2026
   },
   {
-   "address": "1022 Cedar Place Ln, Missouri City 77459",
-   "area": "Missouri City",
-   "areaRank": 6,
-   "baths": 2.5,
-   "beds": 3,
-   "builder": "Meritage Homes",
-   "dom": 153,
-   "firstSeen": "2026-11-18",
-   "flags": [
-    "new",
-    "price-cut"
-   ],
-   "flood": null,
-   "highlights": [
-    "Meritage Winston plan",
-    "Cumulative price drop of ~$52K per Homes.com",
-    "HOA $1,100/yr",
-    "Under Contract \u2014 verify status"
-   ],
-   "hoa": "$92/mo",
-   "inspector": "Standard protocol when serious.",
-   "lastVerified": "2026-12-27",
-   "ppsf": 165,
-   "price": 264990,
-   "priceHistory": [
-    {
-     "date": "2026-11-18",
-     "price": 259990
-    },
-    {
-     "date": "2026-11-22",
-     "price": 264990
-    }
-   ],
-   "schools": "Fort Bend ISD",
-   "sqft": 1604,
-   "status": "under-contract",
-   "subdivision": "Parkway Commons",
-   "url": "https://www.zillow.com/homedetails/1022-Cedar-Place-Ln-Missouri-City-TX-77459/461933117_zpid/",
-   "year": 2026
-  },
-  {
    "url": "https://www.har.com/homedetail/4811-evening-place-ln-richmond-tx-77469/12360537",
    "address": "4811 Evening Place Ln, Richmond 77469",
    "area": "Richmond",
@@ -2916,7 +2800,7 @@
    "ppsf": 163,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -2954,7 +2838,7 @@
    "ppsf": 112,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -2997,7 +2881,7 @@
    "ppsf": 132,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3033,7 +2917,7 @@
    "ppsf": 147,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3070,7 +2954,7 @@
    "ppsf": 185,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3108,7 +2992,7 @@
    "ppsf": 196,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3122,7 +3006,7 @@
    "area": "Richmond",
    "areaRank": 4,
    "subdivision": "Twin Oaks Village Sec 14",
-   "price": 275000,
+   "price": 250000,
    "beds": 3,
    "baths": 2.0,
    "sqft": 1619,
@@ -3136,14 +3020,15 @@
     "price-cut"
    ],
    "highlights": [
-    "Cut $24,000 (Dec 9)"
+    "Cut $24,000 (Dec 9)",
+    "Cut $25,000 (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "status": "active",
-   "ppsf": 170,
+   "ppsf": 154,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3152,6 +3037,10 @@
     {
      "date": "2026-12-09",
      "price": 275000
+    },
+    {
+     "date": "2026-12-30",
+     "price": 250000
     }
    ]
   },
@@ -3179,7 +3068,7 @@
    "ppsf": 172,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3216,7 +3105,7 @@
    "ppsf": 103,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3252,7 +3141,7 @@
    "ppsf": 108,
    "builder": null,
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3284,7 +3173,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3316,7 +3205,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3352,7 +3241,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3386,7 +3275,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3419,7 +3308,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3458,7 +3347,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3497,7 +3386,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3511,7 +3400,7 @@
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 299990,
+   "price": 294990,
    "beds": 4,
    "baths": 2.0,
    "sqft": 2024,
@@ -3521,21 +3410,27 @@
    "schools": "Lamar CISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Cut $5,000 (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 148,
+   "ppsf": 146,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 299990
+    },
+    {
+     "date": "2026-12-30",
+     "price": 294990
     }
    ]
   },
@@ -3563,7 +3458,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3599,7 +3494,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3639,7 +3534,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3677,7 +3572,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3712,7 +3607,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3748,7 +3643,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3761,46 +3656,12 @@
    ]
   },
   {
-   "url": "https://www.har.com/homedetail/2622-starry-sky-ln-rosenberg-tx-77471/17667524",
-   "address": "2622 Starry Sky Ln, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 289990,
-   "beds": 4,
-   "baths": 3.0,
-   "sqft": 2034,
-   "year": 2026,
-   "dom": 86,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 143,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 289990
-    }
-   ]
-  },
-  {
    "url": "https://www.har.com/homedetail/6843-canyon-breeze-dr-rosenberg-tx-77471/17666706",
    "address": "6843 Canyon Breeze Dr, Rosenberg 77471",
    "area": "Rosenberg",
    "areaRank": 5,
    "subdivision": "Holly Ridge",
-   "price": 274990,
+   "price": 269990,
    "beds": 4,
    "baths": 2.5,
    "sqft": 2207,
@@ -3815,14 +3676,15 @@
    ],
    "highlights": [
     "New construction, built 2026",
-    "Cut $5,000 (Dec 20)"
+    "Cut $5,000 (Dec 20)",
+    "Cut $5,000 (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 125,
+   "ppsf": 122,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3835,6 +3697,10 @@
     {
      "date": "2026-12-20",
      "price": 274990
+    },
+    {
+     "date": "2026-12-30",
+     "price": 269990
     }
    ]
   },
@@ -3865,7 +3731,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3904,7 +3770,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -3943,45 +3809,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 282990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6839-canyon-breeze-dr-rosenberg-tx-77471/17664569",
-   "address": "6839 Canyon Breeze Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 294990,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2317,
-   "year": 2026,
-   "dom": 93,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 127,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 294990
     }
    ]
   },
@@ -4012,7 +3844,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4039,14 +3871,15 @@
     "new"
    ],
    "highlights": [
-    "New construction, built 2026"
+    "New construction, built 2026",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 127,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4076,14 +3909,15 @@
    "highlights": [
     "New construction, built 2026",
     "Up $15,000 (Nov 25)",
-    "Cut $10,000 (Dec 9)"
+    "Cut $10,000 (Dec 9)",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 141,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4125,7 +3959,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4159,7 +3993,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4193,46 +4027,11 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
      "price": 269990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/6802-spur-creek-dr-rosenberg-tx-77471/17659423",
-   "address": "6802 Spur Creek Dr, Rosenberg 77471",
-   "area": "Rosenberg",
-   "areaRank": 5,
-   "subdivision": "Holly Ridge",
-   "price": 279990,
-   "beds": 4,
-   "baths": 2.5,
-   "sqft": 2207,
-   "year": 2026,
-   "dom": 107,
-   "hoa": "\u2014",
-   "schools": "Lamar CISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [
-    "New construction, built 2026",
-    "Under Contract \u2014 verify status"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 127,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 279990
     }
    ]
   },
@@ -4264,7 +4063,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4308,7 +4107,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4343,7 +4142,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4379,7 +4178,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4414,7 +4213,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4450,7 +4249,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4482,7 +4281,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4514,7 +4313,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4549,7 +4348,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4585,7 +4384,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4599,7 +4398,7 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
-   "price": 294990,
+   "price": 289990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1372,
@@ -4612,13 +4411,15 @@
     "new",
     "price-cut"
    ],
-   "highlights": [],
+   "highlights": [
+    "Cut $5,000 (Dec 30)"
+   ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 215,
+   "ppsf": 211,
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4627,44 +4428,16 @@
     {
      "date": "2026-12-13",
      "price": 294990
+    },
+    {
+     "date": "2026-12-30",
+     "price": 289990
     }
    ]
   },
   {
    "url": "https://www.har.com/homedetail/1734-revolution-way-missouri-city-tx-77459/17427599",
    "address": "1734 Revolution Way, Missouri City 77459",
-   "area": "Missouri City",
-   "areaRank": 6,
-   "subdivision": "Lexington Village",
-   "price": 299990,
-   "beds": 3,
-   "baths": 2.5,
-   "sqft": 1372,
-   "year": 2025,
-   "dom": 107,
-   "hoa": "\u2014",
-   "schools": "Fort Bend ISD",
-   "flood": null,
-   "flags": [
-    "new"
-   ],
-   "highlights": [],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 219,
-   "builder": null,
-   "status": "active",
-   "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-11-22",
-     "price": 299990
-    }
-   ]
-  },
-  {
-   "url": "https://www.har.com/homedetail/1702-revolution-way-missouri-city-tx-77459/17427591",
-   "address": "1702 Revolution Way, Missouri City 77459",
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
@@ -4678,20 +4451,25 @@
    "schools": "Fort Bend ISD",
    "flood": null,
    "flags": [
-    "new"
+    "new",
+    "price-cut"
    ],
    "highlights": [
-    "Under Contract \u2014 verify status"
+    "Cut $10,000 (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 211,
    "builder": null,
-   "status": "under-contract",
+   "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
+     "price": 299990
+    },
+    {
+     "date": "2026-12-30",
      "price": 289990
     }
    ]
@@ -4721,7 +4499,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4758,7 +4536,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4798,7 +4576,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4838,7 +4616,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4878,7 +4656,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4910,7 +4688,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4942,7 +4720,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4976,7 +4754,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5010,7 +4788,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5045,7 +4823,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5084,7 +4862,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5120,7 +4898,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5152,7 +4930,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5186,7 +4964,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5220,7 +4998,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5252,7 +5030,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5286,7 +5064,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5322,7 +5100,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5367,7 +5145,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5410,7 +5188,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5446,7 +5224,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5480,7 +5258,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5517,7 +5295,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5557,7 +5335,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5597,7 +5375,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5638,7 +5416,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5684,7 +5462,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5726,7 +5504,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5760,7 +5538,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5797,7 +5575,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5837,7 +5615,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5871,14 +5649,15 @@
    "highlights": [
     "New construction, built 2026",
     "Up $5,000 (Dec 2)",
-    "Cut $4,000 (Dec 16)"
+    "Cut $4,000 (Dec 16)",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 129,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5923,7 +5702,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5963,7 +5742,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5997,7 +5776,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6035,7 +5814,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6084,7 +5863,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6123,7 +5902,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6159,7 +5938,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6197,7 +5976,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6235,7 +6014,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6280,7 +6059,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6322,7 +6101,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6354,7 +6133,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-22",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -6386,7 +6165,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -6420,7 +6199,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -6455,7 +6234,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -6497,7 +6276,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-11-29",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -6531,7 +6310,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6563,7 +6342,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6597,7 +6376,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6630,7 +6409,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6666,7 +6445,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6699,7 +6478,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-06",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -6737,7 +6516,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6775,7 +6554,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6813,7 +6592,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6850,7 +6629,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6885,7 +6664,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6922,7 +6701,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6957,7 +6736,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -6991,7 +6770,7 @@
    "builder": "LGI Homes",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7029,7 +6808,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7068,7 +6847,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7110,7 +6889,7 @@
    "builder": "D.R. Horton",
    "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7144,7 +6923,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7182,7 +6961,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7220,7 +6999,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7261,7 +7040,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7298,7 +7077,7 @@
    "builder": "M/I Homes",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7335,7 +7114,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7372,7 +7151,7 @@
    "builder": "Meritage Homes",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7386,7 +7165,7 @@
    "area": "Missouri City",
    "areaRank": 6,
    "subdivision": "Lexington Village",
-   "price": 299990,
+   "price": 289990,
    "beds": 3,
    "baths": 2.5,
    "sqft": 1431,
@@ -7402,18 +7181,23 @@
    ],
    "highlights": [
     "Built 2025",
-    "Price down 3.23%"
+    "Price down 3.23%",
+    "Cut $10,000 (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
-   "ppsf": 210,
+   "ppsf": 203,
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
      "price": 299990
+    },
+    {
+     "date": "2026-12-30",
+     "price": 289990
     }
    ]
   },
@@ -7438,14 +7222,15 @@
    ],
    "highlights": [
     "Brand-new HVAC Dec 2026",
-    "Paid-off solar"
+    "Paid-off solar",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 119,
    "builder": null,
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7479,7 +7264,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7515,7 +7300,7 @@
    "builder": "Village Builders",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7553,7 +7338,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7582,14 +7367,15 @@
    ],
    "highlights": [
     "New construction, built 2026",
-    "Cut $7,000 (Dec 20)"
+    "Cut $7,000 (Dec 20)",
+    "Under contract (Dec 30)"
    ],
    "inspector": "Standard protocol when serious.",
    "ppsf": 152,
    "builder": "D.R. Horton",
-   "status": "active",
+   "status": "under-contract",
    "firstSeen": "2026-12-13",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-13",
@@ -7628,7 +7414,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7666,7 +7452,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7702,7 +7488,7 @@
    "builder": "Taylor Morrison",
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7739,7 +7525,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7777,7 +7563,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7814,7 +7600,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7851,7 +7637,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7890,7 +7676,7 @@
    "builder": "Chesmar",
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7928,7 +7714,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -7964,7 +7750,7 @@
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8003,7 +7789,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8043,7 +7829,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8081,7 +7867,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8119,7 +7905,7 @@
    "builder": "Taylor Morrison",
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8156,7 +7942,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8193,7 +7979,7 @@
    "builder": "Lennar",
    "status": "under-contract",
    "firstSeen": "2026-12-20",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-20",
@@ -8228,7 +8014,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8263,7 +8049,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8297,7 +8083,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8331,7 +8117,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8365,7 +8151,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8400,7 +8186,7 @@
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8436,7 +8222,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8473,7 +8259,7 @@
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8506,7 +8292,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8539,7 +8325,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8575,7 +8361,7 @@
    "builder": null,
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8609,7 +8395,7 @@
    "builder": "Lennar",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8644,7 +8430,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8680,48 +8466,11 @@
    "builder": "Starlight Homes",
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
      "price": 299990
-    }
-   ]
-  },
-  {
-   "url": "https://www.redfin.com/TX/Rosenberg/6430-Indigo-Cliff-Dr-77469/home/169847597",
-   "address": "6430 Indigo Cliff Dr, Rosenberg 77469",
-   "area": "Richmond",
-   "areaRank": 4,
-   "subdivision": "Sunset Crossing",
-   "price": 265000,
-   "beds": 3,
-   "baths": 2.0,
-   "sqft": 1465,
-   "year": 2019,
-   "dom": 97,
-   "hoa": "$63/mo",
-   "schools": "\u2014",
-   "flood": null,
-   "flags": [
-    "new",
-    "stale",
-    "price-cut"
-   ],
-   "highlights": [
-    "Pending (Dec 27)",
-    "New flooring/paint; appliances convey"
-   ],
-   "inspector": "Standard protocol when serious.",
-   "ppsf": 181,
-   "builder": null,
-   "status": "under-contract",
-   "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
-   "priceHistory": [
-    {
-     "date": "2026-12-27",
-     "price": 265000
     }
    ]
   },
@@ -8753,7 +8502,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8789,7 +8538,7 @@
    "builder": null,
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8824,7 +8573,7 @@
    "builder": "LGI Homes",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8858,7 +8607,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8892,7 +8641,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8926,7 +8675,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8960,7 +8709,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -8994,7 +8743,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9028,7 +8777,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9062,7 +8811,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9096,7 +8845,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9130,7 +8879,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9164,7 +8913,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9198,7 +8947,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9232,7 +8981,7 @@
    "builder": "D.R. Horton",
    "status": "active",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9267,7 +9016,7 @@
    "builder": "D.R. Horton",
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9302,7 +9051,7 @@
    "builder": "D.R. Horton",
    "status": "under-contract",
    "firstSeen": "2026-12-27",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-30",
    "priceHistory": [
     {
      "date": "2026-12-27",
@@ -9311,7 +9060,7 @@
    ]
   }
  ],
- "source_note": "Sunday scan 2026-12-27: HAR 509 SFH cards (all 11 ZIPs; cooldown until 11:23 AM CT, then complete), Redfin 583 rows, Zillow 358 rows (sign-in-gated full-range views; $10K buckets, subsets for 77469/77471/77459/77461) across 11 ZIPs ($250K-$300K SFH). 1,021 merged unique addresses; most not-previously-known keys were builder-plan/incomplete, Redfin/Zillow address variants, or not-live table rows (Harvest Green/Ashmore/Pebble Brook/Mulberry blocks detail-checked, no exact listing). 64 detail pages checked. Added 32 matches, removed 5 (2 sold, 1 listing removed, 2 below band). Price cuts: 718 Rock Creek Ct -$5,000, 2422 Heath Ridge Ln -$1,000. Status to under-contract: 8211 Rustic Pine Trl, 1015 Cedar Place Ln, 6646 Elks Trce, 9714 Stratton Ridge Dr, 6919 Papillon Ln. Sync only, no push (Sunday).",
+ "source_note": "Wednesday light refresh 2026-12-30 (no new discovery; new rows held for Sunday): HAR 499 unique SFH cards across all 11 ZIPs via Pi browser in $10K price bands (cloud-browser HAR was Press & Hold-blocked; Pi route complete \u2014 every ZIP/band card count matched HAR's result count), Redfin 582 homes across all 11 ZIPs (active+coming-soon+contingent+pending, pending-only cross-checks in 8 ZIPs), Zillow subset only: 77469 $10K buckets (92 results, sign-in-gated, ~8-9 cards loaded per bucket), other ZIPs not covered on Zillow. 233 known listings unchanged on Redfin, 238 seen on HAR. Removed 8 (6 sold/closed, 2 off-market). Price cuts: 18231 Sorrell Oaks Ln -$25,000 to $250,000, 1734 Revolution Way -$10,000, 1714 Revolution Way -$10,000 (HAR), 2643 Sunset Bluff Ln -$5,000, 1718 Revolution Way -$5,000, 6843 Canyon Breeze Dr -$5,000. Status to under-contract: 5530 Dovish Brook Ln, 6743 Canyon Breeze Dr, 2630 Starry Sky Ln, 6703 Sleepy Orange Ct, 11115 Wild Senna Way, 1814 Olive Pine Dr.",
  "removed_over_20_years": [
   {
    "address": "12230 Meadowdale Dr, Meadows Place, TX 77477",

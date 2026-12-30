@@ -1,9 +1,22 @@
 # Changelog
 
-## 2026-12-29 — Code audit, pipeline hardening, scripted coverage (local, unpublished)
+## 2026-12-30 — Wednesday light refresh (252 → 244)
 
-Full review/audit pass; nothing published from this entry yet — it ships
-with the next Wednesday bulk push (README+CHANGELOG in the same push).
+Light refresh, no new discovery (new rows held for Sunday). HAR 499 unique
+SFH cards across all 11 ZIPs via Pi browser in $10K bands (cloud-browser HAR
+Press & Hold-blocked; Pi route complete), Redfin 582 homes across all 11
+ZIPs, Zillow subset only (77469 $10K buckets, sign-in-gated; other ZIPs not
+covered). Removed 8 (6 sold/closed, 2 off-market). Price cuts: 18231 Sorrell
+Oaks Ln -$25,000 to $250,000, 1734/1714 Revolution Way -$10,000 each,
+2643 Sunset Bluff Ln, 1718 Revolution Way and 6843 Canyon Breeze Dr -$5,000
+each. Six homes moved to under-contract. Top 5 unchanged.
+
+## 2026-12-29 — Code audit, pipeline hardening, scripted coverage
+
+Full review/audit pass; published Dec 29, 2026 in commit d9bd58a (the exact
+40-path integration push: Dec 27 data, 252 listings, plus code/docs incl.
+README+CHANGELOG in the same push), ahead of the Wednesday Dec 30 run, which
+reverts to the standard 10-path data publish.
 
 - **Scripted coverage regeneration:** `lean.py publish-prep --apply-coverage
   --source NAME='<actuals>' …` (lean-weekly helper) derives runDate,

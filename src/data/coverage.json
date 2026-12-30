@@ -1,12 +1,12 @@
 {
- "runDate": "2026-12-27",
+ "runDate": "2026-12-30",
  "sources": {
-  "HAR": "Sunday full scan Dec 27, 2026: 509 SFH cards across all 11 ZIPs in the $250K-$300K band (cooldown until 11:23 AM CT, then complete \u2014 every ZIP covered).",
-  "Zillow": "358 rows across 11 ZIPs, but sign-in-gated full-range views: captured via $10K price buckets, subset coverage only for 77469/77471/77459/77461 \u2014 NOT complete for those ZIPs.",
-  "Redfin": "583 rows across all 11 ZIPs in the $250K-$300K SFH band."
+  "HAR": "Wednesday light refresh Dec 30, 2026 via Pi browser: 499 unique SFH cards across all 11 ZIPs in $10K price bands, complete (cloud-browser HAR Press & Hold-blocked; Pi route every ZIP/band card count matched HAR result count).",
+  "Redfin": "582 homes across all 11 ZIPs in the $250K-$300K SFH band (active+coming-soon+contingent+pending; pending-only cross-checks in 8 ZIPs).",
+  "Zillow": "Subset only Dec 30: 77469 $10K buckets, 92 results, sign-in-gated full-range views, ~8-9 cards loaded per bucket; other ZIPs NOT covered on Zillow \u2014 not complete."
  },
- "listings": 252,
- "domFilled": 250,
+ "listings": 244,
+ "domFilled": 242,
  "floodFilled": 3,
- "summary": "Sunday scan Dec 27, 2026 \u00b7 HAR 509 cards, all 11 ZIPs complete \u00b7 Redfin 583 rows \u00b7 Zillow 358 rows, sign-in-gated ($10K buckets; subsets for 77469/77471/77459/77461) \u00b7 1,021 merged unique addresses, 64 detail pages checked \u00b7 252 listings (225+32-5) \u00b7 DOM 250/252 \u00b7 Flood 3/252"
+ "summary": "Scan 2026-12-30 \u00b7 HAR: Wednesday light refresh Dec 30, 2026 via Pi browser: 499 unique SFH cards across all 11 ZIPs in $10K price bands, complete (cloud-browser HAR Press & Hold-blocked; Pi route every ZIP/band card count matched HAR result count). \u00b7 Redfin: 582 homes across all 11 ZIPs in the $250K-$300K SFH band (active+coming-soon+contingent+pending; pending-only cross-checks in 8 ZIPs). \u00b7 Zillow: Subset only Dec 30: 77469 $10K buckets, 92 results, sign-in-gated full-range views, ~8-9 cards loaded per bucket; other ZIPs NOT covered on Zillow \u2014 not complete. \u00b7 244 listings \u00b7 DOM 242/244 \u00b7 Flood 3/244"
 }
